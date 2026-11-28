@@ -680,14 +680,14 @@
     },
     {
       "serverDate": "2026-11-29",
-      "showName": "SLBS Amrita Cake Carnival with Annie",
-      "description": "SLBS Amrita Cake Carnival with Annie",
+      "showName": "Annie's Kitchen",
+      "description": "The host prepares tasty and simple dishes from different cuisines and provides easy to follow recipes for everyone to follow along.",
       "startDate": "2026-11-29T12:30:00",
       "endDate": "2026-11-29T13:00:00",
       "showTime": "12:30:00",
       "endTime": "13:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83d142354118b3e58dd91c5b497cb845.jpg"
     },
     {
       "serverDate": "2026-11-29",
@@ -1175,58 +1175,80 @@
     },
     {
       "serverDate": "2026-12-01",
-      "showName": "Comedy Master's Life",
-      "description": "Talented comedians and mimicry artists entertain the audience with humorous sketches, punchy dialogues, dubbing, and impressions, as judges evaluate their performances.",
+      "showName": "Swararchana",
+      "description": "Bringing the best in television.",
       "startDate": "2026-12-01T06:00:00",
-      "endDate": "2026-12-01T07:00:00",
+      "endDate": "2026-12-01T06:30:00",
       "showTime": "06:00:00",
+      "endTime": "06:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/056c8ab2dff64707dda7e786c112b884.jpg"
+    },
+    {
+      "serverDate": "2026-12-01",
+      "showName": "Amritodayam",
+      "description": "Amritodayam",
+      "startDate": "2026-12-01T06:30:00",
+      "endDate": "2026-12-01T07:00:00",
+      "showTime": "06:30:00",
       "endTime": "07:00:00",
-      "showCategory": "Special",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fd371ed059c93e0d16bf019a3a41e79e.jpg"
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d1f3a10560d49868ccbbc26ea5639834.jpg"
     },
     {
       "serverDate": "2026-12-01",
       "showName": "Good Morning Keralam",
       "description": "The host interacts with various eminent personalities, who shed light on their personal life and professional achievements.",
       "startDate": "2026-12-01T07:00:00",
-      "endDate": "2026-12-01T07:30:00",
+      "endDate": "2026-12-01T08:00:00",
       "showTime": "07:00:00",
-      "endTime": "07:30:00",
+      "endTime": "08:00:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7277d31202f434bc1442a5d25f3757bb.jpg"
     },
     {
       "serverDate": "2026-12-01",
-      "showName": "Meera",
-      "description": "After a hostile encounter tears them apart, a couple grapples with the profound effect the situation is having on their children.",
-      "startDate": "2026-12-01T07:30:00",
-      "endDate": "2026-12-01T08:00:00",
-      "showTime": "07:30:00",
-      "endTime": "08:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bf39fc9c57ef4d8e5a8edf40cb4c0b83.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Super Star Senior",
+      "description": "Several people take the centre stage to showcase their talents of singing and other aspects to a panel of judges and audiences.",
       "startDate": "2026-12-01T08:00:00",
-      "endDate": "2026-12-01T10:30:00",
+      "endDate": "2026-12-01T09:00:00",
       "showTime": "08:00:00",
-      "endTime": "10:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg"
+      "endTime": "09:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4456e40a97634551a4500a2b7f788cd6.jpg"
     },
     {
       "serverDate": "2026-12-01",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-01T10:30:00",
+      "showName": "Dhe Pinneem",
+      "description": "Life with Prakashan Paappadi and his family is lively, with simple daily events often creating humorous situations. Soon, arguments and misunderstandings result in stronger emotional bonds.",
+      "startDate": "2026-12-01T09:00:00",
+      "endDate": "2026-12-01T09:30:00",
+      "showTime": "09:00:00",
+      "endTime": "09:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbd3746780bbfbf4c111561e9e93db4a.jpg"
+    },
+    {
+      "serverDate": "2026-12-01",
+      "showName": "Nila",
+      "description": "Nila",
+      "startDate": "2026-12-01T09:30:00",
+      "endDate": "2026-12-01T10:00:00",
+      "showTime": "09:30:00",
+      "endTime": "10:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6802348a0d76941662c5adcd20547a4b.jpg"
+    },
+    {
+      "serverDate": "2026-12-01",
+      "showName": "Peruchazhi",
+      "description": "Jagannathan, a political advisor, is hired to help John, a politician in California. He employs various shrewd tactics to help John's party win the elections.",
+      "startDate": "2026-12-01T10:00:00",
       "endDate": "2026-12-01T13:00:00",
-      "showTime": "10:30:00",
+      "showTime": "10:00:00",
       "endTime": "13:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c93cbde9229049036cb5c4cb8a20a4dc.jpg"
     },
     {
       "serverDate": "2026-12-01",
@@ -1241,36 +1263,25 @@
     },
     {
       "serverDate": "2026-12-01",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Kadhal Sadugudu",
+      "description": "Suresh faces opposition from the father of the woman he loves, who refuses their marriage proposal. However, fate has other plans for him.",
       "startDate": "2026-12-01T13:30:00",
       "endDate": "2026-12-01T16:00:00",
       "showTime": "13:30:00",
       "endTime": "16:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ba6dec3f39e399ae084ecf584698b4e9.jpg"
     },
     {
       "serverDate": "2026-12-01",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Overtake",
+      "description": "Nandan and his family are driving to Kochi. However, they encounter a maniacal truck driver who tries to corner them in a ruthless chase.",
       "startDate": "2026-12-01T16:00:00",
-      "endDate": "2026-12-01T18:00:00",
-      "showTime": "16:00:00",
-      "endTime": "18:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-01T18:00:00",
       "endDate": "2026-12-01T18:30:00",
-      "showTime": "18:00:00",
+      "showTime": "16:00:00",
       "endTime": "18:30:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4bc008ba735be0897c608382330c2b65.jpg"
     },
     {
       "serverDate": "2026-12-01",
@@ -1285,47 +1296,47 @@
     },
     {
       "serverDate": "2026-12-01",
-      "showName": "Sathyam Shivam Sundaram",
-      "description": "Bringing the best in television.",
+      "showName": "Nila",
+      "description": "Nila",
       "startDate": "2026-12-01T19:00:00",
       "endDate": "2026-12-01T19:30:00",
       "showTime": "19:00:00",
       "endTime": "19:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6802348a0d76941662c5adcd20547a4b.jpg"
     },
     {
       "serverDate": "2026-12-01",
-      "showName": "Meera",
-      "description": "After a hostile encounter tears them apart, a couple grapples with the profound effect the situation is having on their children.",
+      "showName": "Dhe Pinneem",
+      "description": "Life with Prakashan Paappadi and his family is lively, with simple daily events often creating humorous situations. Soon, arguments and misunderstandings result in stronger emotional bonds.",
       "startDate": "2026-12-01T19:30:00",
       "endDate": "2026-12-01T20:00:00",
       "showTime": "19:30:00",
       "endTime": "20:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bf39fc9c57ef4d8e5a8edf40cb4c0b83.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbd3746780bbfbf4c111561e9e93db4a.jpg"
     },
     {
       "serverDate": "2026-12-01",
-      "showName": "Superstar",
-      "description": "Bringing the best in television.",
+      "showName": "Super Star Senior",
+      "description": "Several people take the centre stage to showcase their talents of singing and other aspects to a panel of judges and audiences.",
       "startDate": "2026-12-01T20:00:00",
       "endDate": "2026-12-01T21:00:00",
       "showTime": "20:00:00",
       "endTime": "21:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4456e40a97634551a4500a2b7f788cd6.jpg"
     },
     {
       "serverDate": "2026-12-01",
-      "showName": "Comedy Master's Life",
-      "description": "Talented comedians and mimicry artists entertain the audience with humorous sketches, punchy dialogues, dubbing, and impressions, as judges evaluate their performances.",
+      "showName": "Comedy Masters",
+      "description": "Talented comedians perform humorous acts and satirical sketches to entertain a special guest and make them burst with laughter.",
       "startDate": "2026-12-01T21:00:00",
       "endDate": "2026-12-01T22:00:00",
       "showTime": "21:00:00",
       "endTime": "22:00:00",
-      "showCategory": "Special",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fd371ed059c93e0d16bf019a3a41e79e.jpg"
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0008f414ec749d72e8de68ec445e4202.jpg"
     },
     {
       "serverDate": "2026-12-01",
@@ -1340,91 +1351,80 @@
     },
     {
       "serverDate": "2026-12-01",
-      "showName": "Superstar",
-      "description": "Bringing the best in television.",
+      "showName": "Super Star Senior",
+      "description": "Several people take the centre stage to showcase their talents of singing and other aspects to a panel of judges and audiences.",
       "startDate": "2026-12-01T23:00:00",
       "endDate": "2026-12-01T23:59:59",
       "showTime": "23:00:00",
       "endTime": "23:59:59",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4456e40a97634551a4500a2b7f788cd6.jpg"
     },
     {
       "serverDate": "2026-12-02",
-      "showName": "Gulf News",
-      "description": "The host presents a round-up of the latest social, political and economic news updates and developments from the Middle East.",
+      "showName": "Amrita News Middle East",
+      "description": "An exclusive Amrita News bulletin with the Middle East perspective.",
       "startDate": "2026-12-02T00:00:00",
       "endDate": "2026-12-02T00:30:00",
       "showTime": "00:00:00",
       "endTime": "00:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e4eceddb2a4da2cd9be134f95f28a56d.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
     },
     {
       "serverDate": "2026-12-02",
-      "showName": "Comedy Master's Life",
-      "description": "Talented comedians and mimicry artists entertain the audience with humorous sketches, punchy dialogues, dubbing, and impressions, as judges evaluate their performances.",
+      "showName": "Comedy Masters",
+      "description": "Talented comedians perform humorous acts and satirical sketches to entertain a special guest and make them burst with laughter.",
       "startDate": "2026-12-02T00:30:00",
       "endDate": "2026-12-02T01:30:00",
       "showTime": "00:30:00",
       "endTime": "01:30:00",
-      "showCategory": "Special",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fd371ed059c93e0d16bf019a3a41e79e.jpg"
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0008f414ec749d72e8de68ec445e4202.jpg"
     },
     {
       "serverDate": "2026-12-02",
-      "showName": "Meera",
-      "description": "After a hostile encounter tears them apart, a couple grapples with the profound effect the situation is having on their children.",
+      "showName": "Dhe Pinneem",
+      "description": "Life with Prakashan Paappadi and his family is lively, with simple daily events often creating humorous situations. Soon, arguments and misunderstandings result in stronger emotional bonds.",
       "startDate": "2026-12-02T01:30:00",
       "endDate": "2026-12-02T02:00:00",
       "showTime": "01:30:00",
       "endTime": "02:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bf39fc9c57ef4d8e5a8edf40cb4c0b83.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbd3746780bbfbf4c111561e9e93db4a.jpg"
     },
     {
       "serverDate": "2026-12-02",
-      "showName": "Sathyam Shivam Sundaram",
-      "description": "Bringing the best in television.",
+      "showName": "Nila",
+      "description": "Nila",
       "startDate": "2026-12-02T02:00:00",
       "endDate": "2026-12-02T02:30:00",
       "showTime": "02:00:00",
       "endTime": "02:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6802348a0d76941662c5adcd20547a4b.jpg"
     },
     {
       "serverDate": "2026-12-02",
-      "showName": "Superstar",
-      "description": "Bringing the best in television.",
+      "showName": "Peruchazhi",
+      "description": "Jagannathan, a political advisor, is hired to help John, a politician in California. He employs various shrewd tactics to help John's party win the elections.",
       "startDate": "2026-12-02T02:30:00",
-      "endDate": "2026-12-02T03:30:00",
+      "endDate": "2026-12-02T05:00:00",
       "showTime": "02:30:00",
-      "endTime": "03:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-02",
-      "showName": "Comedy Master's Life",
-      "description": "Talented comedians and mimicry artists entertain the audience with humorous sketches, punchy dialogues, dubbing, and impressions, as judges evaluate their performances.",
-      "startDate": "2026-12-02T03:30:00",
-      "endDate": "2026-12-02T04:30:00",
-      "showTime": "03:30:00",
-      "endTime": "04:30:00",
-      "showCategory": "Special",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fd371ed059c93e0d16bf019a3a41e79e.jpg"
-    },
-    {
-      "serverDate": "2026-12-02",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-02T04:30:00",
-      "endDate": "2026-12-02T05:30:00",
-      "showTime": "04:30:00",
-      "endTime": "05:30:00",
+      "endTime": "05:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c93cbde9229049036cb5c4cb8a20a4dc.jpg"
+    },
+    {
+      "serverDate": "2026-12-02",
+      "showName": "Amritodayam",
+      "description": "Amritodayam",
+      "startDate": "2026-12-02T05:00:00",
+      "endDate": "2026-12-02T05:30:00",
+      "showTime": "05:00:00",
+      "endTime": "05:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d1f3a10560d49868ccbbc26ea5639834.jpg"
     },
     {
       "serverDate": "2026-12-02",
@@ -1945,58 +1945,69 @@
     },
     {
       "serverDate": "2026-12-04",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Swararchana",
+      "description": "Bringing the best in television.",
       "startDate": "2026-12-04T06:00:00",
-      "endDate": "2026-12-04T07:00:00",
+      "endDate": "2026-12-04T06:30:00",
       "showTime": "06:00:00",
+      "endTime": "06:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/056c8ab2dff64707dda7e786c112b884.jpg"
+    },
+    {
+      "serverDate": "2026-12-04",
+      "showName": "Amritodayam",
+      "description": "Amritodayam",
+      "startDate": "2026-12-04T06:30:00",
+      "endDate": "2026-12-04T07:00:00",
+      "showTime": "06:30:00",
       "endTime": "07:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg"
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d1f3a10560d49868ccbbc26ea5639834.jpg"
     },
     {
       "serverDate": "2026-12-04",
       "showName": "Good Morning Keralam",
       "description": "The host interacts with various eminent personalities, who shed light on their personal life and professional achievements.",
       "startDate": "2026-12-04T07:00:00",
-      "endDate": "2026-12-04T07:30:00",
+      "endDate": "2026-12-04T08:00:00",
       "showTime": "07:00:00",
-      "endTime": "07:30:00",
+      "endTime": "08:00:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7277d31202f434bc1442a5d25f3757bb.jpg"
     },
     {
       "serverDate": "2026-12-04",
-      "showName": "Meera",
-      "description": "After a hostile encounter tears them apart, a couple grapples with the profound effect the situation is having on their children.",
-      "startDate": "2026-12-04T07:30:00",
-      "endDate": "2026-12-04T08:00:00",
-      "showTime": "07:30:00",
-      "endTime": "08:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bf39fc9c57ef4d8e5a8edf40cb4c0b83.jpg"
-    },
-    {
-      "serverDate": "2026-12-04",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Comedy Masters",
+      "description": "Talented comedians perform humorous acts and satirical sketches to entertain a special guest and make them burst with laughter.",
       "startDate": "2026-12-04T08:00:00",
-      "endDate": "2026-12-04T10:30:00",
+      "endDate": "2026-12-04T09:00:00",
       "showTime": "08:00:00",
-      "endTime": "10:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg"
+      "endTime": "09:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0008f414ec749d72e8de68ec445e4202.jpg"
     },
     {
       "serverDate": "2026-12-04",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-04T10:30:00",
-      "endDate": "2026-12-04T12:30:00",
-      "showTime": "10:30:00",
-      "endTime": "12:30:00",
+      "showName": "Ingane Oru Nilapakshi",
+      "description": "Uma is under the impression that Charlie, a musician, is in love with her until he introduces his lover, Manasi. However, Charlie later realises his love for Uma when he starts missing her.",
+      "startDate": "2026-12-04T09:00:00",
+      "endDate": "2026-12-04T12:00:00",
+      "showTime": "09:00:00",
+      "endTime": "12:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7ac532d3bc3e254c252a361e7fe4931d.jpg"
+    },
+    {
+      "serverDate": "2026-12-04",
+      "showName": "Vakku Maruvakku",
+      "description": "The host interviews prominent politicians from different political parties in Kerala about their ideologies and the current situation in the country.",
+      "startDate": "2026-12-04T12:00:00",
+      "endDate": "2026-12-04T12:30:00",
+      "showTime": "12:00:00",
+      "endTime": "12:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b3e70d29d2c3a0409044331100972bbd.jpg"
     },
     {
       "serverDate": "2026-12-04",
@@ -2022,25 +2033,25 @@
     },
     {
       "serverDate": "2026-12-04",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Kadha Innuvare",
+      "description": "Four couples fight against all odds and difficulties to be with their true love, while their anthology showcases passionate struggles for romance.",
       "startDate": "2026-12-04T13:30:00",
       "endDate": "2026-12-04T16:00:00",
       "showTime": "13:30:00",
       "endTime": "16:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f7eace3c20dda93c0ace2c46d6ef6bee.jpg"
     },
     {
       "serverDate": "2026-12-04",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Kaththi Sandai",
+      "description": "A small-time farmer, decides to steal and loots money from corrupt government officials in order to develop his remote village.",
       "startDate": "2026-12-04T16:00:00",
       "endDate": "2026-12-04T18:30:00",
       "showTime": "16:00:00",
       "endTime": "18:30:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a0b7347953594a63d09c7f7c00df6d2f.jpg"
     },
     {
       "serverDate": "2026-12-04",
@@ -2055,47 +2066,14 @@
     },
     {
       "serverDate": "2026-12-04",
-      "showName": "Sathyam Shivam Sundaram",
-      "description": "Bringing the best in television.",
+      "showName": "Cup",
+      "description": "A sixteen-year-old badminton player from Vellaramkunnu, a village in Kerala, dreams of representing India at the Olympics.",
       "startDate": "2026-12-04T19:00:00",
-      "endDate": "2026-12-04T19:30:00",
-      "showTime": "19:00:00",
-      "endTime": "19:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-04",
-      "showName": "Meera",
-      "description": "After a hostile encounter tears them apart, a couple grapples with the profound effect the situation is having on their children.",
-      "startDate": "2026-12-04T19:30:00",
-      "endDate": "2026-12-04T20:00:00",
-      "showTime": "19:30:00",
-      "endTime": "20:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bf39fc9c57ef4d8e5a8edf40cb4c0b83.jpg"
-    },
-    {
-      "serverDate": "2026-12-04",
-      "showName": "Annie's Kitchen",
-      "description": "The host prepares tasty and simple dishes from different cuisines and provides easy to follow recipes for everyone to follow along.",
-      "startDate": "2026-12-04T20:00:00",
-      "endDate": "2026-12-04T21:00:00",
-      "showTime": "20:00:00",
-      "endTime": "21:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83d142354118b3e58dd91c5b497cb845.jpg"
-    },
-    {
-      "serverDate": "2026-12-04",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-04T21:00:00",
       "endDate": "2026-12-04T22:00:00",
-      "showTime": "21:00:00",
+      "showTime": "19:00:00",
       "endTime": "22:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/58c197c4cd49abf5faf65a8bff78a712.jpg"
     },
     {
       "serverDate": "2026-12-04",
@@ -2121,14 +2099,14 @@
     },
     {
       "serverDate": "2026-12-04",
-      "showName": "Vakku Maruvakku",
-      "description": "The host interviews prominent politicians from different political parties in Kerala about their ideologies and the current situation in the country.",
+      "showName": "Annie's Kitchen",
+      "description": "The host prepares tasty and simple dishes from different cuisines and provides easy to follow recipes for everyone to follow along.",
       "startDate": "2026-12-04T23:30:00",
       "endDate": "2026-12-04T23:59:59",
       "showTime": "23:30:00",
       "endTime": "23:59:59",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b3e70d29d2c3a0409044331100972bbd.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83d142354118b3e58dd91c5b497cb845.jpg"
     }
   ]
 }
