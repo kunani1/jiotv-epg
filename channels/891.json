@@ -383,14 +383,14 @@
     },
     {
       "serverDate": "2026-11-30",
-      "showName": "The Ocean Race Atlantic",
-      "description": "The Ocean Race Atlantic",
+      "showName": "Sailing",
+      "description": "Coverage of sailing action from around the world.",
       "startDate": "2026-11-30T13:00:00",
       "endDate": "2026-11-30T14:00:00",
       "showTime": "13:00:00",
       "endTime": "14:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/12fca63fd1b412437a755af1158e3406.jpg"
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7e33bdba20de36e71f2233c29cb259b7.jpg"
     },
     {
       "serverDate": "2026-11-30",
@@ -441,11 +441,22 @@
       "showName": "Indian Super League Soccer",
       "description": "Various professional football teams compete against each other in the Indian Super League to win the prestigious trophy.",
       "startDate": "2026-11-30T16:30:00",
-      "endDate": "2026-11-30T19:00:00",
+      "endDate": "2026-11-30T18:30:00",
       "showTime": "16:30:00",
-      "endTime": "19:00:00",
+      "endTime": "18:30:00",
       "showCategory": "Sports event",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/43c0019a43bd8101435762e704b0f46f.jpg"
+    },
+    {
+      "serverDate": "2026-11-30",
+      "showName": "Indian Super League Highlights",
+      "description": "Highlights of professional football players competing against each other to emerge victorious and win the coveted title of Indian Super League.",
+      "startDate": "2026-11-30T18:30:00",
+      "endDate": "2026-11-30T19:00:00",
+      "showTime": "18:30:00",
+      "endTime": "19:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f8991b1f38a4b52b457845bebede5c7c.jpg"
     },
     {
       "serverDate": "2026-11-30",
