@@ -8,534 +8,6 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/DD_Gyandarshan.png",
   "programs": [
     {
-      "serverDate": "2026-11-30",
-      "showName": "Adhigam Sthanantaran",
-      "description": "A subject-matter expert delivers an informative lecture on the transfer of learning in a detailed and easy-to-understand fashion.",
-      "startDate": "2026-11-30T00:00:00",
-      "endDate": "2026-11-30T00:30:00",
-      "showTime": "00:00:00",
-      "endTime": "00:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f5e188cc290153bacdb797dfff931c05.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Linear Search And Bubble Sort: Method And Complexity Analysis",
-      "description": "A subject-matter expert expounds on linear search and bubble sort, explaining their methods and complexity analyses using relevant examples for better understanding.",
-      "startDate": "2026-11-30T00:30:00",
-      "endDate": "2026-11-30T01:00:00",
-      "showTime": "00:30:00",
-      "endTime": "01:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e50b79d4e957a7bfd80f2487caa8569f.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Panel Discussion On Machine Learning",
-      "description": "A subject-matter expert explains the topic of machine learning in a simple and easy-to-understand way, providing relevant examples.",
-      "startDate": "2026-11-30T01:00:00",
-      "endDate": "2026-11-30T01:30:00",
-      "showTime": "01:00:00",
-      "endTime": "01:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/315a795f7447a6d463a269c04bd568f8.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "History Of Hindustani Music From 13th To 18th Century",
-      "description": "A subject-matter expert delivers a detailed lecture on the history of Hindustani music from the 13th to 18th century in a simple and easy-to-understand manner.",
-      "startDate": "2026-11-30T01:30:00",
-      "endDate": "2026-11-30T02:00:00",
-      "showTime": "01:30:00",
-      "endTime": "02:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b824452173ea6cf7d132f0e61ff65e0f.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Projects And Dissertation Of Master In Anthropology Programme",
-      "description": "A subject-matter expert delivers a detailed explanation on the projects and dissertation of master's in anthropology in an easy-to-understand manner.",
-      "startDate": "2026-11-30T02:00:00",
-      "endDate": "2026-11-30T02:30:00",
-      "showTime": "02:00:00",
-      "endTime": "02:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fde48039faad7f6c45b0987fc30a537d.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "SuchnaVisphot Ke Yug Me Bharat-Bodh Yavan Shikshan Ki Bhumika",
-      "description": "A subject-matter expert delivers a detailed lecture on the role of Indian education in the age of information explosion in a simple and easy-to-understand manner.",
-      "startDate": "2026-11-30T02:30:00",
-      "endDate": "2026-11-30T03:00:00",
-      "showTime": "02:30:00",
-      "endTime": "03:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/be4da1ff1939ef2c512047bef1590fe4.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Cloud Service Delivery Models & Cloud Architecture",
-      "description": "A subject-matter expert delivers a comprehensive and detailed lecture, explaining cloud service delivery models and cloud architecture.",
-      "startDate": "2026-11-30T03:00:00",
-      "endDate": "2026-11-30T03:30:00",
-      "showTime": "03:00:00",
-      "endTime": "03:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/df043c823dbfba49f1af7c4de6aeb893.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Community Participation In Curriculam Development",
-      "description": "A subject-matter expert delivers a detailed lecture on community participation in curriculum development in a simple and easy-to-understand manner.",
-      "startDate": "2026-11-30T03:30:00",
-      "endDate": "2026-11-30T04:00:00",
-      "showTime": "03:30:00",
-      "endTime": "04:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/09a341d1c4879238485121ee4381ae46.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Functional & System - Level Requirements",
-      "description": "A subject-matter expert explains the process of defining functional and system-level requirements, focusing on key methodologies in software system design.",
-      "startDate": "2026-11-30T04:00:00",
-      "endDate": "2026-11-30T04:30:00",
-      "showTime": "04:00:00",
-      "endTime": "04:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dfd4dc0ef340f2c1553bfc1c685408b0.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Indexing And Indexing Tools",
-      "description": "A subject-matter expert delivers a detailed lecture on indexing and indexing tools in a simple and easy to understand manner.",
-      "startDate": "2026-11-30T04:30:00",
-      "endDate": "2026-11-30T05:00:00",
-      "showTime": "04:30:00",
-      "endTime": "05:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/723b0a178ce0b641b40e8c788e59ae88.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Hydrocarbon Source Rock",
-      "description": "A subject-matter expert delivers a detailed explanation and provides information on hydrocarbon source rocks in an easy-to-understand manner.",
-      "startDate": "2026-11-30T05:00:00",
-      "endDate": "2026-11-30T05:30:00",
-      "showTime": "05:00:00",
-      "endTime": "05:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4fc24adb1cd56ea7c63de235cb3ab41e.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "National Instruments Relating To Biodiversity Management",
-      "description": "A subject-matter expert delivers a lecture on the subject of the sustainable management of biodiversity in a detailed but simple and easy-to-understand manner.",
-      "startDate": "2026-11-30T05:30:00",
-      "endDate": "2026-11-30T06:00:00",
-      "showTime": "05:30:00",
-      "endTime": "06:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6554283dfb946dba29aab57c59465715.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Text Retrieval Engines",
-      "description": "A subject-matter expert elaborates on the algorithms and methods behind efficient text retrieval from vast databases, explaining how these systems find relevant information quickly and accurately.",
-      "startDate": "2026-11-30T06:00:00",
-      "endDate": "2026-11-30T06:30:00",
-      "showTime": "06:00:00",
-      "endTime": "06:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/093f9c542f31b3701b71385b1b4980fc.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Media Audience - Communicator's Prospective",
-      "description": "A subject-matter expert delivers a detailed lecture on media audiences from a communicator's perspective in a simple and easy-to-understand manner.",
-      "startDate": "2026-11-30T06:30:00",
-      "endDate": "2026-11-30T07:00:00",
-      "showTime": "06:30:00",
-      "endTime": "07:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/349cd8d4296be686570c4fc2df8bb7c4.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Panal Discussion On Machine Learning",
-      "description": "A panel of subject-matter experts has a discussion and provide a comprehensive and detailed insight into machine learning.",
-      "startDate": "2026-11-30T07:00:00",
-      "endDate": "2026-11-30T07:30:00",
-      "showTime": "07:00:00",
-      "endTime": "07:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/50a905df0e65e3081e9d6a41628fcdb6.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "History Of Hindustani Music From 13th To 18th Century",
-      "description": "A subject-matter expert delivers a detailed lecture on the history of Hindustani music from the 13th to 18th century in a simple and easy-to-understand manner.",
-      "startDate": "2026-11-30T07:30:00",
-      "endDate": "2026-11-30T08:00:00",
-      "showTime": "07:30:00",
-      "endTime": "08:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b824452173ea6cf7d132f0e61ff65e0f.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Milk Testing Programmes Of SOCE",
-      "description": "A subject-matter expert delivers a detailed lecture on milk testing programmes of SOCE in a simple and easy-to-understand manner.",
-      "startDate": "2026-11-30T08:00:00",
-      "endDate": "2026-11-30T08:30:00",
-      "showTime": "08:00:00",
-      "endTime": "08:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/eed7b89289db94d1402fa35a0dae0a65.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Anatomic Basic Of Echocardiography In Congenital Heart Disease",
-      "description": "A subject-matter expert delivers a detailed lecture on the anatomical basics of echocardiography in congenital heart disease.",
-      "startDate": "2026-11-30T08:30:00",
-      "endDate": "2026-11-30T09:00:00",
-      "showTime": "08:30:00",
-      "endTime": "09:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b33d8d85f3be621622740ac023117d71.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Gender And Migration",
-      "description": "A subject-matter expert conducts a lecture to explain how gender and migration are related to each other in a manner that is easy to understand.",
-      "startDate": "2026-11-30T09:00:00",
-      "endDate": "2026-11-30T09:30:00",
-      "showTime": "09:00:00",
-      "endTime": "09:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/eba30bb98ba3066fc503c6e89594284f.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Tribal Language, Culture And Art",
-      "description": "A subject-matter expert delivers a detailed lecture on tribal language, culture and art in a simple and easy-to-understand manner.",
-      "startDate": "2026-11-30T09:30:00",
-      "endDate": "2026-11-30T10:00:00",
-      "showTime": "09:30:00",
-      "endTime": "10:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/599db19e42b357c7962abe12f4f3009b.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "IGNOU Live",
-      "description": "A subject matter expert delivers a detailed lecture on several important concepts to students in a simple and easy-to-understand manner, live.",
-      "startDate": "2026-11-30T10:00:00",
-      "endDate": "2026-11-30T10:30:00",
-      "showTime": "10:00:00",
-      "endTime": "10:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/50abb091d9a67ed71f82fab4f809d7a5.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Swayam Prabha Live",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-11-30T10:30:00",
-      "endDate": "2026-11-30T11:00:00",
-      "showTime": "10:30:00",
-      "endTime": "11:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Swayam Prabha Live",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-11-30T11:00:00",
-      "endDate": "2026-11-30T11:30:00",
-      "showTime": "11:00:00",
-      "endTime": "11:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Swayam Prabha Live",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-11-30T11:30:00",
-      "endDate": "2026-11-30T12:00:00",
-      "showTime": "11:30:00",
-      "endTime": "12:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Swayam Prabha Live",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-11-30T12:00:00",
-      "endDate": "2026-11-30T12:30:00",
-      "showTime": "12:00:00",
-      "endTime": "12:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Swayam Prabha Live",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-11-30T12:30:00",
-      "endDate": "2026-11-30T13:00:00",
-      "showTime": "12:30:00",
-      "endTime": "13:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Swayam Prabha Live",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-11-30T13:00:00",
-      "endDate": "2026-11-30T13:30:00",
-      "showTime": "13:00:00",
-      "endTime": "13:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "History Of Hindustani Music From 13th To 18th Century",
-      "description": "A subject-matter expert delivers a detailed lecture on the history of Hindustani music from the 13th to 18th century in a simple and easy-to-understand manner.",
-      "startDate": "2026-11-30T13:30:00",
-      "endDate": "2026-11-30T14:00:00",
-      "showTime": "13:30:00",
-      "endTime": "14:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b824452173ea6cf7d132f0e61ff65e0f.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Projects And Dissertation Of Master In Anthropology Programme",
-      "description": "A subject-matter expert delivers a detailed explanation on the projects and dissertation of master's in anthropology in an easy-to-understand manner.",
-      "startDate": "2026-11-30T14:00:00",
-      "endDate": "2026-11-30T14:30:00",
-      "showTime": "14:00:00",
-      "endTime": "14:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fde48039faad7f6c45b0987fc30a537d.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "SuchnaVisphot Ke Yug Me Bharat-Bodh Yavan Shikshan Ki Bhumika",
-      "description": "A subject-matter expert delivers a detailed lecture on the role of Indian education in the age of information explosion in a simple and easy-to-understand manner.",
-      "startDate": "2026-11-30T14:30:00",
-      "endDate": "2026-11-30T15:00:00",
-      "showTime": "14:30:00",
-      "endTime": "15:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/be4da1ff1939ef2c512047bef1590fe4.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "SOITS",
-      "description": "Faculty members from SOITS present thought-provoking sessions, covering diverse subjects and providing learners with valuable knowledge through expert insights.",
-      "startDate": "2026-11-30T15:00:00",
-      "endDate": "2026-11-30T15:30:00",
-      "showTime": "15:00:00",
-      "endTime": "15:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f22296852e6fd3fd2248a71b5e7c532f.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "SOSS",
-      "description": "SOSS",
-      "startDate": "2026-11-30T15:30:00",
-      "endDate": "2026-11-30T16:00:00",
-      "showTime": "15:30:00",
-      "endTime": "16:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/45441fa7482679f54b2253952de5e2e0.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "SOH",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-11-30T16:00:00",
-      "endDate": "2026-11-30T16:30:00",
-      "showTime": "16:00:00",
-      "endTime": "16:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3bceb151a3da794ddf76249a11873fc.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "SOH",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-11-30T16:30:00",
-      "endDate": "2026-11-30T17:00:00",
-      "showTime": "16:30:00",
-      "endTime": "17:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3bceb151a3da794ddf76249a11873fc.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Hydrocarbon Source Rock",
-      "description": "A subject-matter expert delivers a detailed explanation and provides information on hydrocarbon source rocks in an easy-to-understand manner.",
-      "startDate": "2026-11-30T17:00:00",
-      "endDate": "2026-11-30T17:30:00",
-      "showTime": "17:00:00",
-      "endTime": "17:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4fc24adb1cd56ea7c63de235cb3ab41e.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "National Instruments Relating To Biodiversity Management",
-      "description": "A subject-matter expert delivers a lecture on the subject of the sustainable management of biodiversity in a detailed but simple and easy-to-understand manner.",
-      "startDate": "2026-11-30T17:30:00",
-      "endDate": "2026-11-30T18:00:00",
-      "showTime": "17:30:00",
-      "endTime": "18:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6554283dfb946dba29aab57c59465715.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Text Retrieval Engines",
-      "description": "A subject-matter expert elaborates on the algorithms and methods behind efficient text retrieval from vast databases, explaining how these systems find relevant information quickly and accurately.",
-      "startDate": "2026-11-30T18:00:00",
-      "endDate": "2026-11-30T18:30:00",
-      "showTime": "18:00:00",
-      "endTime": "18:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/093f9c542f31b3701b71385b1b4980fc.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Media Audience - Communicator's Prospective",
-      "description": "A subject-matter expert delivers a detailed lecture on media audiences from a communicator's perspective in a simple and easy-to-understand manner.",
-      "startDate": "2026-11-30T18:30:00",
-      "endDate": "2026-11-30T19:00:00",
-      "showTime": "18:30:00",
-      "endTime": "19:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/349cd8d4296be686570c4fc2df8bb7c4.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Panel Discussion",
-      "description": "Panel Discussion",
-      "startDate": "2026-11-30T19:00:00",
-      "endDate": "2026-11-30T19:30:00",
-      "showTime": "19:00:00",
-      "endTime": "19:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5061f6a59c70cd2cd6e31d57bb8c5fdf.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "History Of Hindustani Music From 13th To 18th Century",
-      "description": "A subject-matter expert delivers a detailed lecture on the history of Hindustani music from the 13th to 18th century in a simple and easy-to-understand manner.",
-      "startDate": "2026-11-30T19:30:00",
-      "endDate": "2026-11-30T20:00:00",
-      "showTime": "19:30:00",
-      "endTime": "20:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b824452173ea6cf7d132f0e61ff65e0f.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "SOITS",
-      "description": "Faculty members from SOITS present thought-provoking sessions, covering diverse subjects and providing learners with valuable knowledge through expert insights.",
-      "startDate": "2026-11-30T20:00:00",
-      "endDate": "2026-11-30T20:30:00",
-      "showTime": "20:00:00",
-      "endTime": "20:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f22296852e6fd3fd2248a71b5e7c532f.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "SOSS",
-      "description": "SOSS",
-      "startDate": "2026-11-30T20:30:00",
-      "endDate": "2026-11-30T21:00:00",
-      "showTime": "20:30:00",
-      "endTime": "21:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/45441fa7482679f54b2253952de5e2e0.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "SOH",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-11-30T21:00:00",
-      "endDate": "2026-11-30T21:30:00",
-      "showTime": "21:00:00",
-      "endTime": "21:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3bceb151a3da794ddf76249a11873fc.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "SOH",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-11-30T21:30:00",
-      "endDate": "2026-11-30T22:00:00",
-      "showTime": "21:30:00",
-      "endTime": "22:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3bceb151a3da794ddf76249a11873fc.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Korean Language Wovel",
-      "description": "A subject-matter expert delivers a detailed lecture on the vowels of the Korean language in a manner that is easy to understand.",
-      "startDate": "2026-11-30T22:00:00",
-      "endDate": "2026-11-30T22:30:00",
-      "showTime": "22:00:00",
-      "endTime": "22:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/13c5f015fc99649492f4fc1d1fb37c03.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Subject Matter Of Trips Agreement",
-      "description": "With suitable examples, an expert provides a detailed lecture to students on scope and subject of the Agreement on Trade-Related Aspects of Intellectual Property Rights.",
-      "startDate": "2026-11-30T22:30:00",
-      "endDate": "2026-11-30T23:00:00",
-      "showTime": "22:30:00",
-      "endTime": "23:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2843e398b00ea43b41c7d2efdacf3ba5.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "School Of Thoughts: Behaviourism",
-      "description": "A subject-matter expert elaborates on the core principles of behaviourism, discussing its foundational theories, key figures and how it shaped modern psychology and behavioural studies.",
-      "startDate": "2026-11-30T23:00:00",
-      "endDate": "2026-11-30T23:30:00",
-      "showTime": "23:00:00",
-      "endTime": "23:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/58c689b031eb2a47d516159a6c811f93.jpg"
-    },
-    {
-      "serverDate": "2026-11-30",
-      "showName": "Basics Of Food Safety",
-      "description": "A subject-matter expert conducts an informative lecture on the basics of food safety with suitable examples in a detailed and easy-to-understand manner.",
-      "startDate": "2026-11-30T23:30:00",
-      "endDate": "2026-11-30T23:59:59",
-      "showTime": "23:30:00",
-      "endTime": "23:59:59",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/beadaebbf22f51091c5f553e72ad25c9.jpg"
-    },
-    {
       "serverDate": "2026-12-01",
       "showName": "Biological Evolution And Speciation Generating The Biodiversity",
       "description": "A subject-matter expert explains biological evolution and speciation generating the biodiversity in a simple yet detailed lecture.",
@@ -1149,7 +621,7 @@
       "showTime": "03:30:00",
       "endTime": "04:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6d43be514dadec24a0c99c6a70fd555f.jpg"
     },
     {
       "serverDate": "2026-12-02",
@@ -1402,7 +874,7 @@
       "showTime": "15:00:00",
       "endTime": "15:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1a2eb18ca4691167f1ad58df228899f2.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/397dcc44e576deb3669460bef7d66af7.jpg"
     },
     {
       "serverDate": "2026-12-02",
@@ -1512,7 +984,7 @@
       "showTime": "20:00:00",
       "endTime": "20:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1a2eb18ca4691167f1ad58df228899f2.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/397dcc44e576deb3669460bef7d66af7.jpg"
     },
     {
       "serverDate": "2026-12-02",
@@ -2458,7 +1930,7 @@
       "showTime": "15:00:00",
       "endTime": "15:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/462a437a12f0dea2de809cf6e20d5b33.jpg"
     },
     {
       "serverDate": "2026-12-04",
@@ -2568,7 +2040,7 @@
       "showTime": "20:00:00",
       "endTime": "20:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/462a437a12f0dea2de809cf6e20d5b33.jpg"
     },
     {
       "serverDate": "2026-12-04",
@@ -3382,7 +2854,7 @@
       "showTime": "09:00:00",
       "endTime": "09:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5337ca0d5f9f28962a5c7767057874c6.jpg"
     },
     {
       "serverDate": "2026-12-06",
@@ -3837,311 +3309,916 @@
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Challenges Faced By Adolescents",
-      "description": "A subject-matter expert delivers a detailed lecture on the various challenges faced by adolescents and provides a few relevant examples.",
+      "showName": "International Instruments Relating To Biodiversity Management",
+      "description": "A subject-matter expert delivers a comprehensive lecture on international instruments relating to biodiversity management in a simple and easy-to-understand manner, providing relevant references.",
       "startDate": "2026-12-07T06:00:00",
       "endDate": "2026-12-07T06:30:00",
       "showTime": "06:00:00",
       "endTime": "06:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f21ec7b76ba18c3c8b8e55c633082bfc.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/33f4a9a04aca524a2866f8c0a8908540.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Uttar Adhunikta",
-      "description": "A subject-matter expert delivers a detailed explanation and provides information on postmodernism in an easy-to-understand manner.",
+      "showName": "Landslide Hazard Zonation An Overview Of Soits",
+      "description": "A subject-matter expert delivers a detailed and insightful lecture on landslide hazard zonation in a simple and concise manner.",
       "startDate": "2026-12-07T06:30:00",
       "endDate": "2026-12-07T07:00:00",
       "showTime": "06:30:00",
       "endTime": "07:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5e04ad1bb751c1836b0b533fe699b3e9.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/acfdb2c3508abd7cc781208b87ae3a58.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Classification Of Ore Deposits",
-      "description": "A subject-matter expert delivers an informative lecture to students on the classification of ore deposits in a simplified manner, with suitable examples.",
+      "showName": "Korean Language,Annyeong Haseyo: Lecture - 6",
+      "description": "A subject-matter expert delves into some relevant course topics and uses suitable examples to present the information in an easy-to-understand manner.",
       "startDate": "2026-12-07T07:00:00",
       "endDate": "2026-12-07T07:30:00",
       "showTime": "07:00:00",
       "endTime": "07:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b3e4370929759a4ef6b86c1978a9734b.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b3d9db1b0dcfb43964462420605a30c4.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Biographical Information Sources",
-      "description": "An expert sheds light on the basic concepts of biographical information sources and explains its importance using simple examples.",
+      "showName": "Classification Of Research",
+      "description": "A subject-matter expert delivers a detailed lecture on the classification of research in a simple and easy-to-understand manner.",
       "startDate": "2026-12-07T07:30:00",
       "endDate": "2026-12-07T08:00:00",
       "showTime": "07:30:00",
       "endTime": "08:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b9da509418ce00b29626b33719be0ee1.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/30021f6ba2847774757d51d7fdc408f8.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Preparation Of Khoa And Its Sweets",
-      "description": "A subject-matter expert delivers an informative lecture on the preparation of various types of sweets in a simple manner.",
+      "showName": "By Products : Chemistry Of Milk Sugar",
+      "description": "A subject-matter expert delivers a lecture on the by-products and the chemistry of milk sugar with appropriate examples, in an easy-to-understand manner.",
       "startDate": "2026-12-07T08:00:00",
       "endDate": "2026-12-07T08:30:00",
       "showTime": "08:00:00",
       "endTime": "08:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/aa7ea548328f8aeac3ddeb9e1de5bb77.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f8c66b5eb82c70352802eb166b2e85f2.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Need For Media And Information Literacy",
-      "description": "A subject-matter expert delivers an informative lecture to discuss the need for media and information literacy with the help of appropriate illustrations and examples.",
+      "showName": "Library Classification",
+      "description": "An expert gives information on how books are classified based on their different genres and their respective editions in a library.",
       "startDate": "2026-12-07T08:30:00",
       "endDate": "2026-12-07T09:00:00",
       "showTime": "08:30:00",
       "endTime": "09:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b299d88fffa4914dc358ad54b2720ec6.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3339fecc134afd9da7b51cd1a8cd79ac.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Can Indian's Think?",
-      "description": "A subject-matter expert elaborates on the factors that motivate the general thought process of Indian citizens to facilitate an easier understanding.",
+      "showName": "Introduction To Mobile Hardware Certificate In Apparel Merchandising",
+      "description": "A subject-matter expert explains the topic of mobile hardware certificate in apparel merchandising in a clear and concise manner with suitable examples.",
       "startDate": "2026-12-07T09:00:00",
       "endDate": "2026-12-07T09:30:00",
       "showTime": "09:00:00",
       "endTime": "09:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/65751b4436caf3c583cce642015712b5.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/16715777aeab60ac04c2a69f8f1b701f.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Mughal Land Revenue System",
-      "description": "A subject-matter expert provides an in-depth understanding of the taxation and governance practices associated with the land revenue systems prevalent in the Mughal Empire.",
+      "showName": "Stress At Workplace",
+      "description": "A subject-matter expert elaborates on the factors in the workplace that contribute to stress and talks about the measures to be taken to mitigate it.",
       "startDate": "2026-12-07T09:30:00",
       "endDate": "2026-12-07T10:00:00",
       "showTime": "09:30:00",
       "endTime": "10:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5e6b515030d968cd7af500168947879c.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5237c37535d9fa8ddc9eddee76605906.jpg"
     },
     {
       "serverDate": "2026-12-07",
       "showName": "Swayam Prabha Live",
       "description": "Bringing the best in television.",
       "startDate": "2026-12-07T10:00:00",
-      "endDate": "2026-12-07T13:30:00",
+      "endDate": "2026-12-07T10:30:00",
       "showTime": "10:00:00",
+      "endTime": "10:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
+    },
+    {
+      "serverDate": "2026-12-07",
+      "showName": "Swayam Prabha Live",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-07T10:30:00",
+      "endDate": "2026-12-07T11:00:00",
+      "showTime": "10:30:00",
+      "endTime": "11:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
+    },
+    {
+      "serverDate": "2026-12-07",
+      "showName": "Swayam Prabha Live",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-07T11:00:00",
+      "endDate": "2026-12-07T11:30:00",
+      "showTime": "11:00:00",
+      "endTime": "11:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
+    },
+    {
+      "serverDate": "2026-12-07",
+      "showName": "Swayam Prabha Live",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-07T11:30:00",
+      "endDate": "2026-12-07T12:00:00",
+      "showTime": "11:30:00",
+      "endTime": "12:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
+    },
+    {
+      "serverDate": "2026-12-07",
+      "showName": "Swayam Prabha Live",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-07T12:00:00",
+      "endDate": "2026-12-07T12:30:00",
+      "showTime": "12:00:00",
+      "endTime": "12:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
+    },
+    {
+      "serverDate": "2026-12-07",
+      "showName": "Swayam Prabha Live",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-07T12:30:00",
+      "endDate": "2026-12-07T13:00:00",
+      "showTime": "12:30:00",
+      "endTime": "13:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
+    },
+    {
+      "serverDate": "2026-12-07",
+      "showName": "Swayam Prabha Live",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-07T13:00:00",
+      "endDate": "2026-12-07T13:30:00",
+      "showTime": "13:00:00",
       "endTime": "13:30:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Technology, Media And Society",
-      "description": "A subject-matter expert delivers an informative lecture on technology, media and society with the help of appropriate illustrations and examples.",
+      "showName": "Introduction To Management System Standards",
+      "description": "A subject-matter expert introduces and explains the concept of management system standards in a simple yet detailed lecture.",
       "startDate": "2026-12-07T13:30:00",
       "endDate": "2026-12-07T14:00:00",
       "showTime": "13:30:00",
       "endTime": "14:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cae348dbebe4648cc107ce26e79f53aa.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d8d0de98b4429d8dbb506e1d287490a3.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Elements And Principles Of Design",
-      "description": "A subject-matter expert delivers an informative lecture to discuss elements and principles of design with the help of appropriate illustrations and examples.",
+      "showName": "Opac And Enhanced Opac",
+      "description": "A professional explains in detail the concept of online public access catalogue which is a database of materials available at a library to locate books and other materials.",
       "startDate": "2026-12-07T14:00:00",
       "endDate": "2026-12-07T14:30:00",
       "showTime": "14:00:00",
       "endTime": "14:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/de4dcf464241f889fc16fbb0533fd0bf.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e5750ed7497225da183295d75d225555.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Uttar Adhunikta",
-      "description": "A subject-matter expert delivers a detailed explanation and provides information on postmodernism in an easy-to-understand manner.",
+      "showName": "CDS/ISIS For Windows - An Introduction",
+      "description": "A subject-matter expert provides insights into the CDS/ISIS which is a software package that helps in the bibliographic database management system.",
       "startDate": "2026-12-07T14:30:00",
       "endDate": "2026-12-07T15:00:00",
       "showTime": "14:30:00",
       "endTime": "15:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5e04ad1bb751c1836b0b533fe699b3e9.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/41e5581c6080ba4eaddb998a8c7a6a66.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "SSC Aapka Vishwas Hamara Prayaas Live",
-      "description": "The host interacts with various experts who provide a comprehensive and detailed insight into various academic courses and opportunities related to the same, live.",
+      "showName": "SOSS",
+      "description": "SOSS",
       "startDate": "2026-12-07T15:00:00",
-      "endDate": "2026-12-07T16:00:00",
+      "endDate": "2026-12-07T15:30:00",
       "showTime": "15:00:00",
+      "endTime": "15:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/45441fa7482679f54b2253952de5e2e0.jpg"
+    },
+    {
+      "serverDate": "2026-12-07",
+      "showName": "SOSS",
+      "description": "SOSS",
+      "startDate": "2026-12-07T15:30:00",
+      "endDate": "2026-12-07T16:00:00",
+      "showTime": "15:30:00",
       "endTime": "16:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0c0d6a0be2f5f6cfcc815037109040df.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/45441fa7482679f54b2253952de5e2e0.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Dastan-E-Marsia Karbala Se Kashi Tak",
-      "description": "An expert delivers an explanation and provides information on poetry, explaining its various aspects in a detailed manner.",
+      "showName": "SOEDS",
+      "description": "SOEDS",
       "startDate": "2026-12-07T16:00:00",
       "endDate": "2026-12-07T16:30:00",
       "showTime": "16:00:00",
       "endTime": "16:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6869b7ff8bdeb058040292d3b4090aea.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f78656aae737da81d28bbaf83186b090.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Korean Language",
-      "description": "A subject-matter expert delivers a detailed lecture to discuss the history and origin of the Korean language in a simple and concise manner.",
+      "showName": "Anatomic Basic Of Echocardiography In Congenital Heart Disease",
+      "description": "A subject-matter expert delivers a detailed lecture on the anatomical basics of echocardiography in congenital heart disease.",
       "startDate": "2026-12-07T16:30:00",
       "endDate": "2026-12-07T17:00:00",
       "showTime": "16:30:00",
       "endTime": "17:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/77bc276d7772600160ce9268e9870383.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b33d8d85f3be621622740ac023117d71.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Gibbs Phase Rule",
-      "description": "A subject-matter expert delivers an informative lecture to students on the Gibbs phase rule, in a simplified manner, with suitable examples.",
+      "showName": "Introduction To Mobile Hardware",
+      "description": "A subject-matter expert delivers an introductory lecture on mobile hardware with suitable examples in a simple and easy-to-understand manner.",
       "startDate": "2026-12-07T17:00:00",
       "endDate": "2026-12-07T17:30:00",
       "showTime": "17:00:00",
       "endTime": "17:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0bf6306038ff4958a991df982eb9d422.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a560893927af031523f152932a22edda.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Procurement of Foodgrains",
-      "description": "A subject-matter expert delivers an informative lecture to students on the procurement of food grains in a simplified manner, with suitable examples.",
+      "showName": "Education Psychology Importance In Teacher Education Diploma In Creative Writing In English",
+      "description": "An expert explains the significance of educational psychology in teacher training programs, particularly for a diploma in creative writing in English.",
       "startDate": "2026-12-07T17:30:00",
       "endDate": "2026-12-07T18:00:00",
       "showTime": "17:30:00",
       "endTime": "18:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8da9d1f918417ecb51295689ed41ec84.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/846a1d843dc51b7217b66d8bacfb0b93.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Challenges Faced By Adolescents",
-      "description": "A subject-matter expert delivers a detailed lecture on the various challenges faced by adolescents and provides a few relevant examples.",
+      "showName": "International Instruments Relating To Biodiversity Management",
+      "description": "A subject-matter expert delivers a comprehensive lecture on international instruments relating to biodiversity management in a simple and easy-to-understand manner, providing relevant references.",
       "startDate": "2026-12-07T18:00:00",
       "endDate": "2026-12-07T18:30:00",
       "showTime": "18:00:00",
       "endTime": "18:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f21ec7b76ba18c3c8b8e55c633082bfc.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/33f4a9a04aca524a2866f8c0a8908540.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Uttar Adhunikta",
-      "description": "A subject-matter expert delivers a detailed explanation and provides information on postmodernism in an easy-to-understand manner.",
+      "showName": "Landslide Hazard Zonation An Overview Of Soits",
+      "description": "A subject-matter expert delivers a detailed and insightful lecture on landslide hazard zonation in a simple and concise manner.",
       "startDate": "2026-12-07T18:30:00",
       "endDate": "2026-12-07T19:00:00",
       "showTime": "18:30:00",
       "endTime": "19:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5e04ad1bb751c1836b0b533fe699b3e9.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/acfdb2c3508abd7cc781208b87ae3a58.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Classification Of Ore Deposits",
-      "description": "A subject-matter expert delivers an informative lecture to students on the classification of ore deposits in a simplified manner, with suitable examples.",
+      "showName": "Korean Language,Annyeong Haseyo: Lecture - 6",
+      "description": "A subject-matter expert delves into some relevant course topics and uses suitable examples to present the information in an easy-to-understand manner.",
       "startDate": "2026-12-07T19:00:00",
       "endDate": "2026-12-07T19:30:00",
       "showTime": "19:00:00",
       "endTime": "19:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b3e4370929759a4ef6b86c1978a9734b.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b3d9db1b0dcfb43964462420605a30c4.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Biographical Information Sources",
-      "description": "An expert sheds light on the basic concepts of biographical information sources and explains its importance using simple examples.",
+      "showName": "Classification Of Research",
+      "description": "A subject-matter expert delivers a detailed lecture on the classification of research in a simple and easy-to-understand manner.",
       "startDate": "2026-12-07T19:30:00",
       "endDate": "2026-12-07T20:00:00",
       "showTime": "19:30:00",
       "endTime": "20:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b9da509418ce00b29626b33719be0ee1.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/30021f6ba2847774757d51d7fdc408f8.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "SSC Aapka Vishwas Hamara Prayaas Live",
-      "description": "The host interacts with various experts who provide a comprehensive and detailed insight into various academic courses and opportunities related to the same, live.",
+      "showName": "SOSS",
+      "description": "SOSS",
       "startDate": "2026-12-07T20:00:00",
-      "endDate": "2026-12-07T21:00:00",
+      "endDate": "2026-12-07T20:30:00",
       "showTime": "20:00:00",
+      "endTime": "20:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/45441fa7482679f54b2253952de5e2e0.jpg"
+    },
+    {
+      "serverDate": "2026-12-07",
+      "showName": "SOSS",
+      "description": "SOSS",
+      "startDate": "2026-12-07T20:30:00",
+      "endDate": "2026-12-07T21:00:00",
+      "showTime": "20:30:00",
       "endTime": "21:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0c0d6a0be2f5f6cfcc815037109040df.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/45441fa7482679f54b2253952de5e2e0.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Can Indian's Think?",
-      "description": "A subject-matter expert elaborates on the factors that motivate the general thought process of Indian citizens to facilitate an easier understanding.",
+      "showName": "SOEDS",
+      "description": "SOEDS",
       "startDate": "2026-12-07T21:00:00",
       "endDate": "2026-12-07T21:30:00",
       "showTime": "21:00:00",
       "endTime": "21:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/65751b4436caf3c583cce642015712b5.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f78656aae737da81d28bbaf83186b090.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Mughal Land Revenue System",
-      "description": "A subject-matter expert provides an in-depth understanding of the taxation and governance practices associated with the land revenue systems prevalent in the Mughal Empire.",
+      "showName": "Korean Language Wovel",
+      "description": "A subject-matter expert delivers a detailed lecture on the vowels of the Korean language in a manner that is easy to understand.",
       "startDate": "2026-12-07T21:30:00",
       "endDate": "2026-12-07T22:00:00",
       "showTime": "21:30:00",
       "endTime": "22:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5e6b515030d968cd7af500168947879c.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/13c5f015fc99649492f4fc1d1fb37c03.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Safety And Quality Requirements For Meat And Meat Products",
-      "description": "An expert discusses safety and quality standards for meat as well as meat products, highlighting production processes, regulations and measures to ensure consumer health.",
+      "showName": "Classification Of Research",
+      "description": "A subject-matter expert delivers a detailed lecture on the classification of research in a simple and easy-to-understand manner.",
       "startDate": "2026-12-07T22:00:00",
       "endDate": "2026-12-07T22:30:00",
       "showTime": "22:00:00",
       "endTime": "22:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/02724ab4d93eb4158eee56d863295009.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/30021f6ba2847774757d51d7fdc408f8.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Information & Communication Technology (Ict) In Assessment",
-      "description": "A subject-matter expert delivers a lecture on Information and Communication Technology and its role in assessment in a detailed and easy-to-understand manner.",
+      "showName": "Process Of Questionnaire Construction",
+      "description": "A subject-matter expert delivers a detailed lecture on the process of constructing a questionnaire in a simple and easy-to-understand manner.",
       "startDate": "2026-12-07T22:30:00",
       "endDate": "2026-12-07T23:00:00",
       "showTime": "22:30:00",
       "endTime": "23:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3eea7c52af45336a935d1f8f0581fef0.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f9e95a8d6af0cfc3c00f29f769ec4330.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Communication Theories",
-      "description": "A subject-matter expert delivers an informative lecture on communication theories in a brief, simple and easy-to-understand manner.",
+      "showName": "Media Laws And Regulatory Framework",
+      "description": "A subject-matter expert delivers a detailed lecture on media laws and regulatory frameworks, using relevant examples in a simple and easy-to-understand manner.",
       "startDate": "2026-12-07T23:00:00",
       "endDate": "2026-12-07T23:30:00",
       "showTime": "23:00:00",
       "endTime": "23:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e5256990451a479067e77248b4250436.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b4a7012f1aa12ad3e892a4aa21fbe79a.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Raag Yaman",
-      "description": "An expert explores Yaman, one of the fundamental ragas in Hindustani classical music, usually performed in the evenings, sharing its rich history.",
+      "showName": "Field Work Practicum In First Sesmester Of Bswg Prog",
+      "description": "A subject-matter expert delivers a detailed lecture on the fieldwork practicum in the first semester of the BSWG programme, in a simple and easy-to-understand manner.",
       "startDate": "2026-12-07T23:30:00",
       "endDate": "2026-12-07T23:59:59",
       "showTime": "23:30:00",
       "endTime": "23:59:59",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0fc48588090709046bae12c7afdd1b90.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b630e7cea816b1442bc22f547270a194.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Concepts Of Quality Nursing",
+      "description": "A subject-matter expert delivers an informative lecture on the concepts of quality nursing in a simple and easy-to-understand manner.",
+      "startDate": "2026-12-08T00:00:00",
+      "endDate": "2026-12-08T00:30:00",
+      "showTime": "00:00:00",
+      "endTime": "00:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7b3280d6c11b4d1674befc5368f0bc9e.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Development Of Radio",
+      "description": "A subject-matter expert delivers a detailed lecture on the development of radio in a simple and easy-to-understand manner.",
+      "startDate": "2026-12-08T00:30:00",
+      "endDate": "2026-12-08T01:00:00",
+      "showTime": "00:30:00",
+      "endTime": "01:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bf2320250ea3fda7eb04419c82da47d6.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Western Thinkers Of Translation",
+      "description": "A subject-matter expert provides a comprehensive overview of Western thinkers of translation in a simple and easy-to-understand manner, using relevant examples.",
+      "startDate": "2026-12-08T01:00:00",
+      "endDate": "2026-12-08T01:30:00",
+      "showTime": "01:00:00",
+      "endTime": "01:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6505573e855a3f904cf62b00a18153e.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "An Introduction To Milk By Products",
+      "description": "A subject-matter expert delivers a comprehensive and detailed lecture on the byproducts of milk, with relevant examples.",
+      "startDate": "2026-12-08T01:30:00",
+      "endDate": "2026-12-08T02:00:00",
+      "showTime": "01:30:00",
+      "endTime": "02:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cf5bff110e234c5fa4cf1e582f1a770a.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Library Automation",
+      "description": "A subject-matter expert delivers a detailed lecture on library automation using examples in an easy-to-understand manner.",
+      "startDate": "2026-12-08T02:00:00",
+      "endDate": "2026-12-08T02:30:00",
+      "showTime": "02:00:00",
+      "endTime": "02:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dda7a2ff2690a02a5c621a9646af558b.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Use Of Content Designitors In WINSIS",
+      "description": "A subject-matter expert delivers a comprehensive and detailed lecture on the use of content designators in Winsis, in an easy to understand manner.",
+      "startDate": "2026-12-08T02:30:00",
+      "endDate": "2026-12-08T03:00:00",
+      "showTime": "02:30:00",
+      "endTime": "03:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4b4b6aab34fda14c563273e1390d014b.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Diabetes Mellitus A Silent Killer",
+      "description": "A professor invites a scientist to discuss Diabetes mellitus, a metabolic disease and explains its symptoms, causes, prevention and treatment to help students understand it in layman's terms.",
+      "startDate": "2026-12-08T03:00:00",
+      "endDate": "2026-12-08T03:30:00",
+      "showTime": "03:00:00",
+      "endTime": "03:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d808ba38aa3f7cfae69ce72e562c150.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Preparation Of Peda/Kalakand/Milk Cake",
+      "description": "An expert conducts a session on the preparation of various traditional sweets in a simple and easy-to-understand manner.",
+      "startDate": "2026-12-08T03:30:00",
+      "endDate": "2026-12-08T04:00:00",
+      "showTime": "03:30:00",
+      "endTime": "04:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5253fb01016e1418181fb7a1b8df73da.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Database Recovery",
+      "description": "A subject-matter expert conducts a lecture to explain the various techniques of database recovery in a manner that is easy to understand.",
+      "startDate": "2026-12-08T04:00:00",
+      "endDate": "2026-12-08T04:30:00",
+      "showTime": "04:00:00",
+      "endTime": "04:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/22f89e5a791b583e42813bd571c0de32.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Floods",
+      "description": "A subject-matter expert delivers a lecture explaining how floods are formed either due to heavy rains, melting snow or broken dams.",
+      "startDate": "2026-12-08T04:30:00",
+      "endDate": "2026-12-08T05:00:00",
+      "showTime": "04:30:00",
+      "endTime": "05:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d59dd9316d1ee00b5a94816cb912c449.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Deep Learning",
+      "description": "A subject-matter expert delivers a lecture on the topic of deep learning while teaching an introductory lecture on artificial intelligence.",
+      "startDate": "2026-12-08T05:00:00",
+      "endDate": "2026-12-08T05:30:00",
+      "showTime": "05:00:00",
+      "endTime": "05:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6774a9f1c8f130570e0daa3bfdfe99ed.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Gender And Gender Types",
+      "description": "A subject-matter expert delivers a comprehensive and detailed lecture on gender and its types, in an easy-to-understand manner.",
+      "startDate": "2026-12-08T05:30:00",
+      "endDate": "2026-12-08T06:00:00",
+      "showTime": "05:30:00",
+      "endTime": "06:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e4dda30b50eb3e7cb3b977f0addaffd7.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Constraints In Adoption Of Diversification",
+      "description": "A subject-matter expert breaks down the constraints in adoption of diversification and explains them in a simple yet detailed lecture.",
+      "startDate": "2026-12-08T06:00:00",
+      "endDate": "2026-12-08T06:30:00",
+      "showTime": "06:00:00",
+      "endTime": "06:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0d1aa022da06a57381f433dfdf3102a3.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Landslides",
+      "description": "A subject-matter expert examines the causes, types and impacts of landslides on the environment, highlighting prevention strategies and response measures to mitigate risks.",
+      "startDate": "2026-12-08T06:30:00",
+      "endDate": "2026-12-08T07:00:00",
+      "showTime": "06:30:00",
+      "endTime": "07:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7b4125e04fbdf2ef1d5b5a0be362df1e.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Korean Language",
+      "description": "A subject-matter expert delivers a detailed lecture to discuss the history and origin of the Korean language in a simple and concise manner.",
+      "startDate": "2026-12-08T07:00:00",
+      "endDate": "2026-12-08T07:30:00",
+      "showTime": "07:00:00",
+      "endTime": "07:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/77bc276d7772600160ce9268e9870383.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Sandhya Tandavam (Raag-Sammukh Priyam, Taal-Aditalam)",
+      "description": "A subject-matter expert delivers a comprehensive and detailed lecture on Sandhya Tandavam, in an easy-to-understand manner.",
+      "startDate": "2026-12-08T07:30:00",
+      "endDate": "2026-12-08T08:00:00",
+      "showTime": "07:30:00",
+      "endTime": "08:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23739dc2649d3c4816183ba0d1c75495.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Role of Physico Chemical Properties of Ice cream, Mix in the Quality of Ice cream",
+      "description": "A subject-matter expert provides a detailed discourse on the role of the physicochemical properties of the ice cream mix in affecting the quality of the product.",
+      "startDate": "2026-12-08T08:00:00",
+      "endDate": "2026-12-08T08:30:00",
+      "showTime": "08:00:00",
+      "endTime": "08:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8adbc977a470f0169438f45617135e02.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Library Classification Terminology",
+      "description": "A subject-matter expert explains library classification and speaks about its importance in arranging books systematically.",
+      "startDate": "2026-12-08T08:30:00",
+      "endDate": "2026-12-08T09:00:00",
+      "showTime": "08:30:00",
+      "endTime": "09:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a0242cfbf1dcd9cc4988634f47d4151b.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Deep Learning",
+      "description": "A subject-matter expert delivers a lecture on the topic of deep learning while teaching an introductory lecture on artificial intelligence.",
+      "startDate": "2026-12-08T09:00:00",
+      "endDate": "2026-12-08T09:30:00",
+      "showTime": "09:00:00",
+      "endTime": "09:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6774a9f1c8f130570e0daa3bfdfe99ed.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Good Governance Initiatives In India",
+      "description": "A subject-matter expert delivers an informative lecture on various good governance initiatives in India in a simple and easy-to-understand manner.",
+      "startDate": "2026-12-08T09:30:00",
+      "endDate": "2026-12-08T10:00:00",
+      "showTime": "09:30:00",
+      "endTime": "10:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c22bc4185011b472a528e2f80a7c3752.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Swayam Prabha Live",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-08T10:00:00",
+      "endDate": "2026-12-08T10:30:00",
+      "showTime": "10:00:00",
+      "endTime": "10:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Swayam Prabha Live",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-08T10:30:00",
+      "endDate": "2026-12-08T11:00:00",
+      "showTime": "10:30:00",
+      "endTime": "11:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Swayam Prabha Live",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-08T11:00:00",
+      "endDate": "2026-12-08T11:30:00",
+      "showTime": "11:00:00",
+      "endTime": "11:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Swayam Prabha Live",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-08T11:30:00",
+      "endDate": "2026-12-08T12:00:00",
+      "showTime": "11:30:00",
+      "endTime": "12:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Swayam Prabha Live",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-08T12:00:00",
+      "endDate": "2026-12-08T12:30:00",
+      "showTime": "12:00:00",
+      "endTime": "12:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Swayam Prabha Live",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-08T12:30:00",
+      "endDate": "2026-12-08T13:00:00",
+      "showTime": "12:30:00",
+      "endTime": "13:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Swayam Prabha Live",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-08T13:00:00",
+      "endDate": "2026-12-08T13:30:00",
+      "showTime": "13:00:00",
+      "endTime": "13:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6d5d8ee0e9da4bd3b208c52f379275b.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "An Introduction To Milk By Products",
+      "description": "A subject-matter expert delivers a comprehensive and detailed lecture on the byproducts of milk, with relevant examples.",
+      "startDate": "2026-12-08T13:30:00",
+      "endDate": "2026-12-08T14:00:00",
+      "showTime": "13:30:00",
+      "endTime": "14:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cf5bff110e234c5fa4cf1e582f1a770a.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Library Automation",
+      "description": "A subject-matter expert delivers a detailed lecture on library automation using examples in an easy-to-understand manner.",
+      "startDate": "2026-12-08T14:00:00",
+      "endDate": "2026-12-08T14:30:00",
+      "showTime": "14:00:00",
+      "endTime": "14:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dda7a2ff2690a02a5c621a9646af558b.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Use Of Content Designitors In WINSIS",
+      "description": "A subject-matter expert delivers a comprehensive and detailed lecture on the use of content designators in Winsis, in an easy to understand manner.",
+      "startDate": "2026-12-08T14:30:00",
+      "endDate": "2026-12-08T15:00:00",
+      "showTime": "14:30:00",
+      "endTime": "15:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4b4b6aab34fda14c563273e1390d014b.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "RSD, Student Support Services",
+      "description": "An expert discusses RSD and student support services, highlighting their roles, functions and impact on enhancing student welfare and academic success.",
+      "startDate": "2026-12-08T15:00:00",
+      "endDate": "2026-12-08T15:30:00",
+      "showTime": "15:00:00",
+      "endTime": "15:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/af027b9d0fc6b32184031a91b6569399.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "RSD, Student Support Services",
+      "description": "An expert discusses RSD and student support services, highlighting their roles, functions and impact on enhancing student welfare and academic success.",
+      "startDate": "2026-12-08T15:30:00",
+      "endDate": "2026-12-08T16:00:00",
+      "showTime": "15:30:00",
+      "endTime": "16:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/af027b9d0fc6b32184031a91b6569399.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "SOET, BSCAEY",
+      "description": "SOET, BSCAEY",
+      "startDate": "2026-12-08T16:00:00",
+      "endDate": "2026-12-08T16:30:00",
+      "showTime": "16:00:00",
+      "endTime": "16:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0482ae0dd8d2ed999a8781d607545024.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "SOSS",
+      "description": "SOSS",
+      "startDate": "2026-12-08T16:30:00",
+      "endDate": "2026-12-08T17:00:00",
+      "showTime": "16:30:00",
+      "endTime": "17:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/45441fa7482679f54b2253952de5e2e0.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Deep Learning",
+      "description": "A subject-matter expert delivers a lecture on the topic of deep learning while teaching an introductory lecture on artificial intelligence.",
+      "startDate": "2026-12-08T17:00:00",
+      "endDate": "2026-12-08T17:30:00",
+      "showTime": "17:00:00",
+      "endTime": "17:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6774a9f1c8f130570e0daa3bfdfe99ed.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Gender And Gender Types",
+      "description": "A subject-matter expert delivers a comprehensive and detailed lecture on gender and its types, in an easy-to-understand manner.",
+      "startDate": "2026-12-08T17:30:00",
+      "endDate": "2026-12-08T18:00:00",
+      "showTime": "17:30:00",
+      "endTime": "18:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e4dda30b50eb3e7cb3b977f0addaffd7.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Constraints In Adoption Of Diversification",
+      "description": "A subject-matter expert breaks down the constraints in adoption of diversification and explains them in a simple yet detailed lecture.",
+      "startDate": "2026-12-08T18:00:00",
+      "endDate": "2026-12-08T18:30:00",
+      "showTime": "18:00:00",
+      "endTime": "18:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0d1aa022da06a57381f433dfdf3102a3.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Landslides",
+      "description": "A subject-matter expert examines the causes, types and impacts of landslides on the environment, highlighting prevention strategies and response measures to mitigate risks.",
+      "startDate": "2026-12-08T18:30:00",
+      "endDate": "2026-12-08T19:00:00",
+      "showTime": "18:30:00",
+      "endTime": "19:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7b4125e04fbdf2ef1d5b5a0be362df1e.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Korean Language",
+      "description": "A subject-matter expert delivers a detailed lecture to discuss the history and origin of the Korean language in a simple and concise manner.",
+      "startDate": "2026-12-08T19:00:00",
+      "endDate": "2026-12-08T19:30:00",
+      "showTime": "19:00:00",
+      "endTime": "19:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/77bc276d7772600160ce9268e9870383.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Sandhya Tandavam (Raag-Sammukh Priyam, Taal-Aditalam)",
+      "description": "A subject-matter expert delivers a comprehensive and detailed lecture on Sandhya Tandavam, in an easy-to-understand manner.",
+      "startDate": "2026-12-08T19:30:00",
+      "endDate": "2026-12-08T20:00:00",
+      "showTime": "19:30:00",
+      "endTime": "20:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23739dc2649d3c4816183ba0d1c75495.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "RSD, Student Support Services",
+      "description": "An expert discusses RSD and student support services, highlighting their roles, functions and impact on enhancing student welfare and academic success.",
+      "startDate": "2026-12-08T20:00:00",
+      "endDate": "2026-12-08T20:30:00",
+      "showTime": "20:00:00",
+      "endTime": "20:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/af027b9d0fc6b32184031a91b6569399.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "RSD, Student Support Services",
+      "description": "An expert discusses RSD and student support services, highlighting their roles, functions and impact on enhancing student welfare and academic success.",
+      "startDate": "2026-12-08T20:30:00",
+      "endDate": "2026-12-08T21:00:00",
+      "showTime": "20:30:00",
+      "endTime": "21:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/af027b9d0fc6b32184031a91b6569399.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "SOET, BSCAEY",
+      "description": "SOET, BSCAEY",
+      "startDate": "2026-12-08T21:00:00",
+      "endDate": "2026-12-08T21:30:00",
+      "showTime": "21:00:00",
+      "endTime": "21:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0482ae0dd8d2ed999a8781d607545024.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "SOSS",
+      "description": "SOSS",
+      "startDate": "2026-12-08T21:30:00",
+      "endDate": "2026-12-08T22:00:00",
+      "showTime": "21:30:00",
+      "endTime": "22:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/45441fa7482679f54b2253952de5e2e0.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Sandhya Tandavam (Raag-Sammukh Priyam, Taal-Aditalam)",
+      "description": "A subject-matter expert delivers a comprehensive and detailed lecture on Sandhya Tandavam, in an easy-to-understand manner.",
+      "startDate": "2026-12-08T22:00:00",
+      "endDate": "2026-12-08T22:30:00",
+      "showTime": "22:00:00",
+      "endTime": "22:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23739dc2649d3c4816183ba0d1c75495.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Curriculum Transaction",
+      "description": "An expert explains the process of curriculum transaction, exploring how educational content is effectively delivered and implemented in classrooms.",
+      "startDate": "2026-12-08T22:30:00",
+      "endDate": "2026-12-08T23:00:00",
+      "showTime": "22:30:00",
+      "endTime": "23:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f049056a70b5ad960d9c1c2e1a23d2c6.jpg"
+    },
+    {
+      "serverDate": "2026-12-08",
+      "showName": "Copyright Law",
+      "description": "A subject-matter expert delivers an informative lecture on the copyright laws in a simple and easy-to-understand manner.",
+      "startDate": "2026-12-08T23:00:00",
+      "endDate": "2026-12-08T23:59:59",
+      "showTime": "23:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a9da94dd8faa9a41f3052dcac3f0f292.jpg"
     }
   ]
 }
