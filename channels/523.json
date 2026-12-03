@@ -8,292 +8,6 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/Ten_2.png",
   "programs": [
     {
-      "serverDate": "2026-12-01",
-      "showName": "UFC 330: Makhachev vs. Machado Garry",
-      "description": "From Xfinity Mobile Arena in Philadelphia.",
-      "startDate": "2026-12-01T00:00:00",
-      "endDate": "2026-12-01T03:00:00",
-      "showTime": "00:00:00",
-      "endTime": "03:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ab9671c178b62f72a38eaf6cc5490b04.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "UEFA Champions League Highlights",
-      "description": "Highlights and analysis of memorable moments and key plays executed by Europe's top football clubs at the UEFA Champions League.",
-      "startDate": "2026-12-01T03:00:00",
-      "endDate": "2026-12-01T04:00:00",
-      "showTime": "03:00:00",
-      "endTime": "04:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4eae3f1263cc2a2cada128b17eb3555c.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Indian Super League Soccer",
-      "description": "Various professional football teams compete against each other in the Indian Super League to win the prestigious trophy.",
-      "startDate": "2026-12-01T04:00:00",
-      "endDate": "2026-12-01T06:00:00",
-      "showTime": "04:00:00",
-      "endTime": "06:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/43c0019a43bd8101435762e704b0f46f.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "WWE: EVOLVE",
-      "description": "Fresh WWE hopefuls embark on their wrestling careers, striving to become the next iconic superstar in the high-octane world of sports entertainment.",
-      "startDate": "2026-12-01T06:00:00",
-      "endDate": "2026-12-01T07:00:00",
-      "showTime": "06:00:00",
-      "endTime": "07:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8ff98638bc5e6b3a72b824f7f10230f0.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Indian Super League Highlights",
-      "description": "Highlights of professional football players competing against each other to emerge victorious and win the coveted title of Indian Super League.",
-      "startDate": "2026-12-01T07:00:00",
-      "endDate": "2026-12-01T07:30:00",
-      "showTime": "07:00:00",
-      "endTime": "07:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f8991b1f38a4b52b457845bebede5c7c.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Indian Super League Highlights",
-      "description": "Highlights of professional football players competing against each other to emerge victorious and win the coveted title of Indian Super League.",
-      "startDate": "2026-12-01T07:30:00",
-      "endDate": "2026-12-01T08:00:00",
-      "showTime": "07:30:00",
-      "endTime": "08:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f8991b1f38a4b52b457845bebede5c7c.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Indian Super League Highlights",
-      "description": "Highlights of professional football players competing against each other to emerge victorious and win the coveted title of Indian Super League.",
-      "startDate": "2026-12-01T08:00:00",
-      "endDate": "2026-12-01T08:30:00",
-      "showTime": "08:00:00",
-      "endTime": "08:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f8991b1f38a4b52b457845bebede5c7c.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Indian Super League Highlights",
-      "description": "Highlights of professional football players competing against each other to emerge victorious and win the coveted title of Indian Super League.",
-      "startDate": "2026-12-01T08:30:00",
-      "endDate": "2026-12-01T09:00:00",
-      "showTime": "08:30:00",
-      "endTime": "09:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f8991b1f38a4b52b457845bebede5c7c.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Indian Super League Soccer",
-      "description": "Various professional football teams compete against each other in the Indian Super League to win the prestigious trophy.",
-      "startDate": "2026-12-01T09:00:00",
-      "endDate": "2026-12-01T11:00:00",
-      "showTime": "09:00:00",
-      "endTime": "11:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/43c0019a43bd8101435762e704b0f46f.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Le Mans Cup Highlights",
-      "description": "A compilation of highlights from the Michelin Le Mans Cup.",
-      "startDate": "2026-12-01T11:00:00",
-      "endDate": "2026-12-01T12:00:00",
-      "showTime": "11:00:00",
-      "endTime": "12:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/07465f9495ac5d72740fd562cb8946f0.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "UFC - Fight O'Clock",
-      "description": "UFC - Fight O'Clock",
-      "startDate": "2026-12-01T12:00:00",
-      "endDate": "2026-12-01T13:00:00",
-      "showTime": "12:00:00",
-      "endTime": "13:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b4600df81ab98f8e704f05b7ef4f1a8b.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "2026 Phygital Games of the Future",
-      "description": "Professional players compete against each other during the 2026 Games of the Future in Astana, Kazakhstan.",
-      "startDate": "2026-12-01T13:00:00",
-      "endDate": "2026-12-01T13:30:00",
-      "showTime": "13:00:00",
-      "endTime": "13:30:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cab7347f7e20370a57aa509188b6dc2b.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Racing On The Edge",
-      "description": "A compilation of footage portrays the behind the scenes events and noticeable stories of the SailGP tournament, including interviews of officials and athletes.",
-      "startDate": "2026-12-01T13:30:00",
-      "endDate": "2026-12-01T14:00:00",
-      "showTime": "13:30:00",
-      "endTime": "14:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/387d2d14623d274ec11b1f3ffef47dea.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "UEFA Champions League Highlights",
-      "description": "Highlights and analysis of memorable moments and key plays executed by Europe's top football clubs at the UEFA Champions League.",
-      "startDate": "2026-12-01T14:00:00",
-      "endDate": "2026-12-01T15:00:00",
-      "showTime": "14:00:00",
-      "endTime": "15:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4eae3f1263cc2a2cada128b17eb3555c.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Le Mans Cup Motor Racing",
-      "description": "Top-performing drivers face off against each other in the Le Mans Cup.",
-      "startDate": "2026-12-01T15:00:00",
-      "endDate": "2026-12-01T15:30:00",
-      "showTime": "15:00:00",
-      "endTime": "15:30:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cc5d6efb1e163e91be7f12118d070f5a.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Indian Super League Highlights",
-      "description": "Highlights of professional football players competing against each other to emerge victorious and win the coveted title of Indian Super League.",
-      "startDate": "2026-12-01T15:30:00",
-      "endDate": "2026-12-01T16:00:00",
-      "showTime": "15:30:00",
-      "endTime": "16:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f8991b1f38a4b52b457845bebede5c7c.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Indian Super League Highlights",
-      "description": "Highlights of professional football players competing against each other to emerge victorious and win the coveted title of Indian Super League.",
-      "startDate": "2026-12-01T16:00:00",
-      "endDate": "2026-12-01T16:30:00",
-      "showTime": "16:00:00",
-      "endTime": "16:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f8991b1f38a4b52b457845bebede5c7c.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Indian Super League Highlights",
-      "description": "Highlights of professional football players competing against each other to emerge victorious and win the coveted title of Indian Super League.",
-      "startDate": "2026-12-01T16:30:00",
-      "endDate": "2026-12-01T17:00:00",
-      "showTime": "16:30:00",
-      "endTime": "17:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f8991b1f38a4b52b457845bebede5c7c.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "UEFA Europa League Soccer",
-      "description": "Coverage of matches from UEFA's secondary European tournament.",
-      "startDate": "2026-12-01T17:00:00",
-      "endDate": "2026-12-01T19:00:00",
-      "showTime": "17:00:00",
-      "endTime": "19:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a0aeaaa5f7055ce1fd411b6e474d5f.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "UFC - Fight O'Clock",
-      "description": "UFC - Fight O'Clock",
-      "startDate": "2026-12-01T19:00:00",
-      "endDate": "2026-12-01T20:00:00",
-      "showTime": "19:00:00",
-      "endTime": "20:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b4600df81ab98f8e704f05b7ef4f1a8b.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "UEFA Champions League Highlights",
-      "description": "Highlights and analysis of memorable moments and key plays executed by Europe's top football clubs at the UEFA Champions League.",
-      "startDate": "2026-12-01T20:00:00",
-      "endDate": "2026-12-01T20:30:00",
-      "showTime": "20:00:00",
-      "endTime": "20:30:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4eae3f1263cc2a2cada128b17eb3555c.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "UEFA Champions League Highlights",
-      "description": "Highlights and analysis of memorable moments and key plays executed by Europe's top football clubs at the UEFA Champions League.",
-      "startDate": "2026-12-01T20:30:00",
-      "endDate": "2026-12-01T21:00:00",
-      "showTime": "20:30:00",
-      "endTime": "21:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4eae3f1263cc2a2cada128b17eb3555c.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "UEFA Nations League:",
-      "description": "Highlights and summaries of the UEFA Nations League matches.",
-      "startDate": "2026-12-01T21:00:00",
-      "endDate": "2026-12-01T22:00:00",
-      "showTime": "21:00:00",
-      "endTime": "22:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3ed6db16b6a81f0a019a8e82e915f7be.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "UFC - Fight O'Clock",
-      "description": "UFC - Fight O'Clock",
-      "startDate": "2026-12-01T22:00:00",
-      "endDate": "2026-12-01T23:00:00",
-      "showTime": "22:00:00",
-      "endTime": "23:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b4600df81ab98f8e704f05b7ef4f1a8b.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "UEFA Champions League Highlights",
-      "description": "Highlights and analysis of memorable moments and key plays executed by Europe's top football clubs at the UEFA Champions League.",
-      "startDate": "2026-12-01T23:00:00",
-      "endDate": "2026-12-01T23:30:00",
-      "showTime": "23:00:00",
-      "endTime": "23:30:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4eae3f1263cc2a2cada128b17eb3555c.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "UEFA Champions League Highlights",
-      "description": "Highlights and analysis of memorable moments and key plays executed by Europe's top football clubs at the UEFA Champions League.",
-      "startDate": "2026-12-01T23:30:00",
-      "endDate": "2026-12-01T23:59:59",
-      "showTime": "23:30:00",
-      "endTime": "23:59:59",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4eae3f1263cc2a2cada128b17eb3555c.jpg"
-    },
-    {
       "serverDate": "2026-12-02",
       "showName": "UFC 331: Van vs. Pantoja 2",
       "description": "From Crypto.com Arena in Los Angeles.",
@@ -351,7 +65,7 @@
     {
       "serverDate": "2026-12-02",
       "showName": "AO 2027 -Serving Sunshine",
-      "description": "AO 2027 -Serving Sunshine",
+      "description": "A whole generation of tennis stars honed their skills at the Bollettieri Tennis Academy in Bradenton, Fla.",
       "startDate": "2026-12-02T07:30:00",
       "endDate": "2026-12-02T09:00:00",
       "showTime": "07:30:00",
@@ -373,7 +87,7 @@
     {
       "serverDate": "2026-12-02",
       "showName": "European Le Mans Series",
-      "description": "European Le Mans Series",
+      "description": "Highlights of elite drivers competing in the European Le Mans Series to win the title.",
       "startDate": "2026-12-02T11:00:00",
       "endDate": "2026-12-02T12:00:00",
       "showTime": "11:00:00",
@@ -427,14 +141,14 @@
     },
     {
       "serverDate": "2026-12-02",
-      "showName": "Le Mans Cup Motor Racing",
-      "description": "Top-performing drivers face off against each other in the Le Mans Cup.",
+      "showName": "Le Mans Cup Highlights",
+      "description": "A compilation of highlights from the Michelin Le Mans Cup.",
       "startDate": "2026-12-02T15:00:00",
       "endDate": "2026-12-02T15:30:00",
       "showTime": "15:00:00",
       "endTime": "15:30:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cc5d6efb1e163e91be7f12118d070f5a.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/07465f9495ac5d72740fd562cb8946f0.jpg"
     },
     {
       "serverDate": "2026-12-02",
@@ -560,7 +274,7 @@
     {
       "serverDate": "2026-12-03",
       "showName": "AO 2027 -Serving Sunshine",
-      "description": "AO 2027 -Serving Sunshine",
+      "description": "A whole generation of tennis stars honed their skills at the Bollettieri Tennis Academy in Bradenton, Fla.",
       "startDate": "2026-12-03T02:30:00",
       "endDate": "2026-12-03T04:00:00",
       "showTime": "02:30:00",
@@ -911,14 +625,14 @@
     },
     {
       "serverDate": "2026-12-04",
-      "showName": "Le Mans Cup Motor Racing",
-      "description": "Top-performing drivers face off against each other in the Le Mans Cup.",
+      "showName": "Le Mans Cup Racing Series",
+      "description": "Highlights from a race in the Le Mans Cup series, on the best racetracks around Europe.",
       "startDate": "2026-12-04T15:00:00",
       "endDate": "2026-12-04T15:30:00",
       "showTime": "15:00:00",
       "endTime": "15:30:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cc5d6efb1e163e91be7f12118d070f5a.jpg"
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5cbb15b15552774673bf91e8aa0fa4c9.jpg"
     },
     {
       "serverDate": "2026-12-04",
@@ -1857,14 +1571,14 @@
     },
     {
       "serverDate": "2026-12-08",
-      "showName": "Le Mans Cup Motor Racing",
-      "description": "Top-performing drivers face off against each other in the Le Mans Cup.",
+      "showName": "Le Mans Cup Highlights",
+      "description": "A compilation of highlights from the Michelin Le Mans Cup.",
       "startDate": "2026-12-08T15:00:00",
       "endDate": "2026-12-08T15:30:00",
       "showTime": "15:00:00",
       "endTime": "15:30:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cc5d6efb1e163e91be7f12118d070f5a.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/07465f9495ac5d72740fd562cb8946f0.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -1986,6 +1700,259 @@
       "endTime": "23:59:59",
       "showCategory": "Sports event",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4eae3f1263cc2a2cada128b17eb3555c.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "UFC 331: Van vs. Pantoja 2",
+      "description": "From Crypto.com Arena in Los Angeles.",
+      "startDate": "2026-12-09T00:00:00",
+      "endDate": "2026-12-09T03:00:00",
+      "showTime": "00:00:00",
+      "endTime": "03:00:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/961a26d0444ea9620f161bc58f7009c7.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "UEFA Champions League Highlights",
+      "description": "Highlights and analysis of memorable moments and key plays executed by Europe's top football clubs at the UEFA Champions League.",
+      "startDate": "2026-12-09T03:00:00",
+      "endDate": "2026-12-09T04:00:00",
+      "showTime": "03:00:00",
+      "endTime": "04:00:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4eae3f1263cc2a2cada128b17eb3555c.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "Indian Super League Soccer",
+      "description": "Various professional football teams compete against each other in the Indian Super League to win the prestigious trophy.",
+      "startDate": "2026-12-09T04:00:00",
+      "endDate": "2026-12-09T06:00:00",
+      "showTime": "04:00:00",
+      "endTime": "06:00:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/43c0019a43bd8101435762e704b0f46f.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "WWE: EVOLVE",
+      "description": "Fresh WWE hopefuls embark on their wrestling careers, striving to become the next iconic superstar in the high-octane world of sports entertainment.",
+      "startDate": "2026-12-09T06:00:00",
+      "endDate": "2026-12-09T07:00:00",
+      "showTime": "06:00:00",
+      "endTime": "07:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8ff98638bc5e6b3a72b824f7f10230f0.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "UEFA Europa League Highlights",
+      "description": "Comprehensive coverage of UEFA Europa League matches, featuring key highlights, expert analysis and all the action from Europe's top football competition.",
+      "startDate": "2026-12-09T07:00:00",
+      "endDate": "2026-12-09T07:30:00",
+      "showTime": "07:00:00",
+      "endTime": "07:30:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f585293c9c1c1dfd2b076ca85424f1a3.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "AO 2027 -Serving Sunshine",
+      "description": "A whole generation of tennis stars honed their skills at the Bollettieri Tennis Academy in Bradenton, Fla.",
+      "startDate": "2026-12-09T07:30:00",
+      "endDate": "2026-12-09T09:00:00",
+      "showTime": "07:30:00",
+      "endTime": "09:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/087112d807dada50d8b4c403b155a760.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "UEFA Champions League Soccer",
+      "description": "Professional football clubs from around Europe compete against each other in the UEFA Champions League to win the prestigious trophy.",
+      "startDate": "2026-12-09T09:00:00",
+      "endDate": "2026-12-09T11:00:00",
+      "showTime": "09:00:00",
+      "endTime": "11:00:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d7471057f1a1c3d2dda2636fea8a80c9.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "European Le Mans Series",
+      "description": "Highlights of elite drivers competing in the European Le Mans Series to win the title.",
+      "startDate": "2026-12-09T11:00:00",
+      "endDate": "2026-12-09T12:00:00",
+      "showTime": "11:00:00",
+      "endTime": "12:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c99b1cf4437a63d7ed65fbe47104dcab.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "UFC - Fight O'Clock",
+      "description": "UFC - Fight O'Clock",
+      "startDate": "2026-12-09T12:00:00",
+      "endDate": "2026-12-09T13:00:00",
+      "showTime": "12:00:00",
+      "endTime": "13:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b4600df81ab98f8e704f05b7ef4f1a8b.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "The Outdoor Sports Show",
+      "description": "Enthusiasts from around the world participate in a series of exciting events including hunting, equestrian and other outdoor traditions to display their prowess.",
+      "startDate": "2026-12-09T13:00:00",
+      "endDate": "2026-12-09T13:30:00",
+      "showTime": "13:00:00",
+      "endTime": "13:30:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/62e041cbc30c90ddd5e3b42725a221d7.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "The Sports Rundown",
+      "description": "The host delivers key sports highlights and latest updates, covering diverse athletic events and breaking news in the world of sports.",
+      "startDate": "2026-12-09T13:30:00",
+      "endDate": "2026-12-09T14:00:00",
+      "showTime": "13:30:00",
+      "endTime": "14:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b3d266e1689bd8c0c8045fd0ebe9a676.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "UEFA Europa League Highlights",
+      "description": "Comprehensive coverage of UEFA Europa League matches, featuring key highlights, expert analysis and all the action from Europe's top football competition.",
+      "startDate": "2026-12-09T14:00:00",
+      "endDate": "2026-12-09T15:00:00",
+      "showTime": "14:00:00",
+      "endTime": "15:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f585293c9c1c1dfd2b076ca85424f1a3.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "Le Mans Cup Motor Racing",
+      "description": "Top-performing drivers face off against each other in the Le Mans Cup.",
+      "startDate": "2026-12-09T15:00:00",
+      "endDate": "2026-12-09T15:30:00",
+      "showTime": "15:00:00",
+      "endTime": "15:30:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cc5d6efb1e163e91be7f12118d070f5a.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "Singapore Criterium by Le Tour de France",
+      "description": "The Tour de France EFGH Singapore Criterium brings world-class cycling and the thrill of elite racing and star-studded appearances to this iconic street circuit. From the starting line to the final sprint, be there when cycling history is made.",
+      "startDate": "2026-12-09T15:30:00",
+      "endDate": "2026-12-09T16:30:00",
+      "showTime": "15:30:00",
+      "endTime": "16:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f9230b7e5de93521b50575b61bc0bd8a.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "Indian Super League Highlights",
+      "description": "Highlights of professional football players competing against each other to emerge victorious and win the coveted title of Indian Super League.",
+      "startDate": "2026-12-09T16:30:00",
+      "endDate": "2026-12-09T17:00:00",
+      "showTime": "16:30:00",
+      "endTime": "17:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f8991b1f38a4b52b457845bebede5c7c.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "UEFA Champions League Soccer",
+      "description": "Professional football clubs from around Europe compete against each other in the UEFA Champions League to win the prestigious trophy.",
+      "startDate": "2026-12-09T17:00:00",
+      "endDate": "2026-12-09T19:00:00",
+      "showTime": "17:00:00",
+      "endTime": "19:00:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d7471057f1a1c3d2dda2636fea8a80c9.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "UFC - Fight O'Clock",
+      "description": "UFC - Fight O'Clock",
+      "startDate": "2026-12-09T19:00:00",
+      "endDate": "2026-12-09T20:00:00",
+      "showTime": "19:00:00",
+      "endTime": "20:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b4600df81ab98f8e704f05b7ef4f1a8b.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "UEFA Champions League Highlights",
+      "description": "Highlights and analysis of memorable moments and key plays executed by Europe's top football clubs at the UEFA Champions League.",
+      "startDate": "2026-12-09T20:00:00",
+      "endDate": "2026-12-09T20:30:00",
+      "showTime": "20:00:00",
+      "endTime": "20:30:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4eae3f1263cc2a2cada128b17eb3555c.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "UEFA Champions League Highlights",
+      "description": "Highlights and analysis of memorable moments and key plays executed by Europe's top football clubs at the UEFA Champions League.",
+      "startDate": "2026-12-09T20:30:00",
+      "endDate": "2026-12-09T21:00:00",
+      "showTime": "20:30:00",
+      "endTime": "21:00:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4eae3f1263cc2a2cada128b17eb3555c.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "UEFA Nations League",
+      "description": "Highlights and summaries of the UEFA Nations League matches.",
+      "startDate": "2026-12-09T21:00:00",
+      "endDate": "2026-12-09T22:00:00",
+      "showTime": "21:00:00",
+      "endTime": "22:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3ed6db16b6a81f0a019a8e82e915f7be.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "UFC - Fight O'Clock",
+      "description": "UFC - Fight O'Clock",
+      "startDate": "2026-12-09T22:00:00",
+      "endDate": "2026-12-09T23:00:00",
+      "showTime": "22:00:00",
+      "endTime": "23:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b4600df81ab98f8e704f05b7ef4f1a8b.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "UEFA Champions League Highlights",
+      "description": "Highlights and analysis of memorable moments and key plays executed by Europe's top football clubs at the UEFA Champions League.",
+      "startDate": "2026-12-09T23:00:00",
+      "endDate": "2026-12-09T23:30:00",
+      "showTime": "23:00:00",
+      "endTime": "23:30:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4eae3f1263cc2a2cada128b17eb3555c.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "UEFA Europa League Highlights",
+      "description": "Comprehensive coverage of UEFA Europa League matches, featuring key highlights, expert analysis and all the action from Europe's top football competition.",
+      "startDate": "2026-12-09T23:30:00",
+      "endDate": "2026-12-09T23:59:59",
+      "showTime": "23:30:00",
+      "endTime": "23:59:59",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f585293c9c1c1dfd2b076ca85424f1a3.jpg"
     }
   ]
 }

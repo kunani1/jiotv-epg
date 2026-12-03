@@ -8,149 +8,6 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/rojatv.png",
   "programs": [
     {
-      "serverDate": "2026-12-01",
-      "showName": "12 B",
-      "description": "A young man misses his bus while on his way to a job interview. The story explores the idea on both counts; what would happen if he gets the bus and what would happen if he misses it.",
-      "startDate": "2026-12-01T00:00:00",
-      "endDate": "2026-12-01T01:00:00",
-      "showTime": "00:00:00",
-      "endTime": "01:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6663c8026d262683fd8470cbbf886a99.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Iravum Isaiyum",
-      "description": "A comprehensive compilation of peaceful melodious songs from evergreen movies is played to make the viewers fall into a blissful sleep.",
-      "startDate": "2026-12-01T01:00:00",
-      "endDate": "2026-12-01T03:30:00",
-      "showTime": "01:00:00",
-      "endTime": "03:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/44dfbb46b915df5e2db3cf9e1e82bc58.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Isai Mazhai",
-      "description": "Isai Mazhai",
-      "startDate": "2026-12-01T03:30:00",
-      "endDate": "2026-12-01T06:00:00",
-      "showTime": "03:30:00",
-      "endTime": "06:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/737e109dc84710b050eae5136a7a109a.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Anbodu Aanmeegam",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-01T06:00:00",
-      "endDate": "2026-12-01T07:00:00",
-      "showTime": "06:00:00",
-      "endTime": "07:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2cadac71b9bb9d9268a24786127fcc8c.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Kalai Thendral",
-      "description": "A compilation of melodious Tamil songs composed and performed by various renowned artists is played back to back to enthral the audience.",
-      "startDate": "2026-12-01T07:00:00",
-      "endDate": "2026-12-01T08:00:00",
-      "showTime": "07:00:00",
-      "endTime": "08:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/69c3e55e6e6b1992fb6c3c5ba06d11ed.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Rewind",
-      "description": "Rewind",
-      "startDate": "2026-12-01T08:00:00",
-      "endDate": "2026-12-01T09:00:00",
-      "showTime": "08:00:00",
-      "endTime": "09:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/456ade9032327d28e9c666fb3fbad907.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Minnale",
-      "description": "After falling in love with Reena who is engaged to Rajiv but never seen him, Rajesh impersonates Rajiv and wins her heart. The situation goes awry when the real Rajiv returns.",
-      "startDate": "2026-12-01T09:00:00",
-      "endDate": "2026-12-01T12:00:00",
-      "showTime": "09:00:00",
-      "endTime": "12:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/eae6263c79eb2d0fc1d9f4113dcac41f.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Kadhal Kadhal",
-      "description": "A comprehensive compilation of romantic songs written and composed by a number of talented artists is played back-to-back.",
-      "startDate": "2026-12-01T12:00:00",
-      "endDate": "2026-12-01T13:00:00",
-      "showTime": "12:00:00",
-      "endTime": "13:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/aa8685e6c7b77a23a125243d698d9184.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Samsaram Athu Minsaram",
-      "description": "Ammaiyappan Mudaliar fulfils every need of his four children. However, when the eldest son fights with him and leaves the house, Uma, the daughter-in-law, tries to solve their issues.",
-      "startDate": "2026-12-01T13:00:00",
-      "endDate": "2026-12-01T16:00:00",
-      "showTime": "13:00:00",
-      "endTime": "16:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f742a10cd05ef065570c1997e7f97f15.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Songs Of The Day",
-      "description": "A comprehensive compilation of movie songs is played in quick succession.",
-      "startDate": "2026-12-01T16:00:00",
-      "endDate": "2026-12-01T18:00:00",
-      "showTime": "16:00:00",
-      "endTime": "18:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/257fe64fb601e6ad0e928515c347150e.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Devotional Time",
-      "description": "30 minutes of beautiful scenery and a cappella singing to enrich your day.",
-      "startDate": "2026-12-01T18:00:00",
-      "endDate": "2026-12-01T19:00:00",
-      "showTime": "18:00:00",
-      "endTime": "19:00:00",
-      "showCategory": "Special",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/109d6de91e751cc5e7d7b580c3eeb482.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Sangamam",
-      "description": "Selvam, a rural folk artist, falls in love with Abhirami, a classical dancer. However, things become complicated when her father disapproves of their relationship.",
-      "startDate": "2026-12-01T19:00:00",
-      "endDate": "2026-12-01T22:00:00",
-      "showTime": "19:00:00",
-      "endTime": "22:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4c544a800fdf06ceae7d0d34867bd737.jpg"
-    },
-    {
-      "serverDate": "2026-12-01",
-      "showName": "Thiruda Thirudi",
-      "description": "Vasu, a youngster, is considered irresponsible by the woman he loves and his family. In order to gain their approval, he decides to mend his ways and prove his worth.",
-      "startDate": "2026-12-01T22:00:00",
-      "endDate": "2026-12-01T23:59:59",
-      "showTime": "22:00:00",
-      "endTime": "23:59:59",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1370ac88513a6920f6640f0d23d7e3a2.jpg"
-    },
-    {
       "serverDate": "2026-12-02",
       "showName": "Thiruda Thirudi",
       "description": "Vasu, a youngster, is considered irresponsible by the woman he loves and his family. In order to gain their approval, he decides to mend his ways and prove his worth.",
@@ -339,36 +196,36 @@
     },
     {
       "serverDate": "2026-12-03",
-      "showName": "Kaalai Thendral",
-      "description": "A comprehensive compilation of renowned songs from movies are played back to back.",
+      "showName": "Kalai Thendral",
+      "description": "A compilation of melodious Tamil songs composed and performed by various renowned artists is played back to back to enthral the audience.",
       "startDate": "2026-12-03T07:00:00",
       "endDate": "2026-12-03T08:00:00",
       "showTime": "07:00:00",
       "endTime": "08:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/69c3e55e6e6b1992fb6c3c5ba06d11ed.jpg"
     },
     {
       "serverDate": "2026-12-03",
-      "showName": "Kalakkal Paadalgal",
-      "description": "Kalakkal Paadalgal",
+      "showName": "Rewind",
+      "description": "Rewind",
       "startDate": "2026-12-03T08:00:00",
       "endDate": "2026-12-03T09:00:00",
       "showTime": "08:00:00",
       "endTime": "09:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d65e23688b1532348ed04dd5c9d9640d.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/456ade9032327d28e9c666fb3fbad907.jpg"
     },
     {
       "serverDate": "2026-12-03",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Kacheri Arambam",
+      "description": "Paari, a kind-hearted man who believes in doing good deeds, is always ready to help those in need. When he moves to Chennai in search of a better life, he falls in love with a young man.",
       "startDate": "2026-12-03T09:00:00",
       "endDate": "2026-12-03T12:00:00",
       "showTime": "09:00:00",
       "endTime": "12:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b29f0d76cb9b7c6c3ea9e6e50cd1d94b.jpg"
     },
     {
       "serverDate": "2026-12-03",
@@ -383,14 +240,14 @@
     },
     {
       "serverDate": "2026-12-03",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Kaalam Maripochu",
+      "description": "Sadagopan hurriedly marries his three daughters off to unworthy suitors as he views them as liabilities. But when disputes arise within the family, his views are questioned.",
       "startDate": "2026-12-03T13:00:00",
       "endDate": "2026-12-03T16:00:00",
       "showTime": "13:00:00",
       "endTime": "16:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f629fb10e767d101ba31a40eb8fffb3a.jpg"
     },
     {
       "serverDate": "2026-12-03",
@@ -416,36 +273,36 @@
     },
     {
       "serverDate": "2026-12-03",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Viswanathan Ramamoorthy",
+      "description": "A man moves to the city with his wife, wishing to be a movie director. They bank on his rich friend who lives with his actress wife. A role reversal changes things and a woman tries to woo the aspiring director.",
       "startDate": "2026-12-03T19:00:00",
       "endDate": "2026-12-03T22:00:00",
       "showTime": "19:00:00",
       "endTime": "22:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
     },
     {
       "serverDate": "2026-12-03",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Koodi Vazhnthal Kodi Nanmai",
+      "description": "Thangaraj and his wife Meenakshi take care of his brothers, Krishnan and Sivaraman. However, when the brothers get married, conflicts grow amongst the family members.",
       "startDate": "2026-12-03T22:00:00",
       "endDate": "2026-12-03T23:59:59",
       "showTime": "22:00:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/99f2574753f130de8c519419ca215bf2.jpg"
     },
     {
       "serverDate": "2026-12-04",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Koodi Vazhnthal Kodi Nanmai",
+      "description": "Thangaraj and his wife Meenakshi take care of his brothers, Krishnan and Sivaraman. However, when the brothers get married, conflicts grow amongst the family members.",
       "startDate": "2026-12-04T00:00:00",
       "endDate": "2026-12-04T01:00:00",
       "showTime": "00:00:00",
       "endTime": "01:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/99f2574753f130de8c519419ca215bf2.jpg"
     },
     {
       "serverDate": "2026-12-04",
@@ -482,36 +339,36 @@
     },
     {
       "serverDate": "2026-12-04",
-      "showName": "Kaalai Thendral",
-      "description": "A comprehensive compilation of renowned songs from movies are played back to back.",
+      "showName": "Kalai Thendral",
+      "description": "A compilation of melodious Tamil songs composed and performed by various renowned artists is played back to back to enthral the audience.",
       "startDate": "2026-12-04T07:00:00",
       "endDate": "2026-12-04T08:00:00",
       "showTime": "07:00:00",
       "endTime": "08:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/69c3e55e6e6b1992fb6c3c5ba06d11ed.jpg"
     },
     {
       "serverDate": "2026-12-04",
-      "showName": "Kalakkal Paadalgal",
-      "description": "Kalakkal Paadalgal",
+      "showName": "Rewind",
+      "description": "Rewind",
       "startDate": "2026-12-04T08:00:00",
       "endDate": "2026-12-04T09:00:00",
       "showTime": "08:00:00",
       "endTime": "09:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d65e23688b1532348ed04dd5c9d9640d.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/456ade9032327d28e9c666fb3fbad907.jpg"
     },
     {
       "serverDate": "2026-12-04",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Michael Madana Kama Rajan",
+      "description": "A wicked man separates a set of quadruplets after their birth, while one of them ends up with their biological father, the other three find new homes. However, chaos ensues when they cross paths.",
       "startDate": "2026-12-04T09:00:00",
       "endDate": "2026-12-04T12:00:00",
       "showTime": "09:00:00",
       "endTime": "12:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fdc04e9eafb19b576f9482472f5ae97a.jpg"
     },
     {
       "serverDate": "2026-12-04",
@@ -526,14 +383,14 @@
     },
     {
       "serverDate": "2026-12-04",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Gentleman",
+      "description": "While Bharath Kumar struggles with a rare sleeping disorder, a personal tragedy awaits him. He eventually falls for a beautiful dietician but encounters many problems.",
       "startDate": "2026-12-04T13:00:00",
       "endDate": "2026-12-04T16:00:00",
       "showTime": "13:00:00",
       "endTime": "16:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2189096747f323f40c8ac54d9951f0e6.jpg"
     },
     {
       "serverDate": "2026-12-04",
@@ -559,36 +416,36 @@
     },
     {
       "serverDate": "2026-12-04",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Boys",
+      "description": "A group of five friends live a carefree life until they face the struggles of adulthood. In an attempt to become independent, they start a music band and strive to become famous.",
       "startDate": "2026-12-04T19:00:00",
       "endDate": "2026-12-04T22:00:00",
       "showTime": "19:00:00",
       "endTime": "22:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5356ca50956827e32509fba2d1b69f68.jpg"
     },
     {
       "serverDate": "2026-12-04",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Arinthum Ariyamalum",
+      "description": "Sathya, a college student, struggles to accept that he is a gangster's son. Things take a turn for the worse when his father's adopted son shoots his lover.",
       "startDate": "2026-12-04T22:00:00",
       "endDate": "2026-12-04T23:59:59",
       "showTime": "22:00:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/da4b065dc8cc888f2403fb6ab60f706a.jpg"
     },
     {
       "serverDate": "2026-12-05",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Arinthum Ariyamalum",
+      "description": "Sathya, a college student, struggles to accept that he is a gangster's son. Things take a turn for the worse when his father's adopted son shoots his lover.",
       "startDate": "2026-12-05T00:00:00",
       "endDate": "2026-12-05T01:00:00",
       "showTime": "00:00:00",
       "endTime": "01:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/da4b065dc8cc888f2403fb6ab60f706a.jpg"
     },
     {
       "serverDate": "2026-12-05",
@@ -1146,6 +1003,149 @@
       "description": "Bringing the best in cinema.",
       "startDate": "2026-12-08T22:00:00",
       "endDate": "2026-12-08T23:59:59",
+      "showTime": "22:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-09T00:00:00",
+      "endDate": "2026-12-09T01:00:00",
+      "showTime": "00:00:00",
+      "endTime": "01:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "Iravum Isaiyum",
+      "description": "A comprehensive compilation of peaceful melodious songs from evergreen movies is played to make the viewers fall into a blissful sleep.",
+      "startDate": "2026-12-09T01:00:00",
+      "endDate": "2026-12-09T03:30:00",
+      "showTime": "01:00:00",
+      "endTime": "03:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/44dfbb46b915df5e2db3cf9e1e82bc58.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "Isai Mazhai",
+      "description": "Isai Mazhai",
+      "startDate": "2026-12-09T03:30:00",
+      "endDate": "2026-12-09T06:00:00",
+      "showTime": "03:30:00",
+      "endTime": "06:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/737e109dc84710b050eae5136a7a109a.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "Anbodu Aanmeegam",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-09T06:00:00",
+      "endDate": "2026-12-09T07:00:00",
+      "showTime": "06:00:00",
+      "endTime": "07:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2cadac71b9bb9d9268a24786127fcc8c.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "Kaalai Thendral",
+      "description": "A comprehensive compilation of renowned songs from movies are played back to back.",
+      "startDate": "2026-12-09T07:00:00",
+      "endDate": "2026-12-09T08:00:00",
+      "showTime": "07:00:00",
+      "endTime": "08:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "Kalakkal Paadalgal",
+      "description": "Kalakkal Paadalgal",
+      "startDate": "2026-12-09T08:00:00",
+      "endDate": "2026-12-09T09:00:00",
+      "showTime": "08:00:00",
+      "endTime": "09:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d65e23688b1532348ed04dd5c9d9640d.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-09T09:00:00",
+      "endDate": "2026-12-09T12:00:00",
+      "showTime": "09:00:00",
+      "endTime": "12:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "Kadhal Kadhal",
+      "description": "A comprehensive compilation of romantic songs written and composed by a number of talented artists is played back-to-back.",
+      "startDate": "2026-12-09T12:00:00",
+      "endDate": "2026-12-09T13:00:00",
+      "showTime": "12:00:00",
+      "endTime": "13:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/aa8685e6c7b77a23a125243d698d9184.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-09T13:00:00",
+      "endDate": "2026-12-09T16:00:00",
+      "showTime": "13:00:00",
+      "endTime": "16:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "Songs Of The Day",
+      "description": "A comprehensive compilation of movie songs is played in quick succession.",
+      "startDate": "2026-12-09T16:00:00",
+      "endDate": "2026-12-09T18:00:00",
+      "showTime": "16:00:00",
+      "endTime": "18:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/257fe64fb601e6ad0e928515c347150e.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "Devotional Time",
+      "description": "30 minutes of beautiful scenery and a cappella singing to enrich your day.",
+      "startDate": "2026-12-09T18:00:00",
+      "endDate": "2026-12-09T19:00:00",
+      "showTime": "18:00:00",
+      "endTime": "19:00:00",
+      "showCategory": "Special",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/109d6de91e751cc5e7d7b580c3eeb482.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-09T19:00:00",
+      "endDate": "2026-12-09T22:00:00",
+      "showTime": "19:00:00",
+      "endTime": "22:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+    },
+    {
+      "serverDate": "2026-12-09",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-09T22:00:00",
+      "endDate": "2026-12-09T23:59:59",
       "showTime": "22:00:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
