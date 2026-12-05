@@ -8,534 +8,6 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/Zee_SANGAM.png",
   "programs": [
     {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Tara Sitara",
-      "description": "News Hotspot + Tara Sitara",
-      "startDate": "2026-12-03T00:00:00",
-      "endDate": "2026-12-03T00:30:00",
-      "showTime": "00:00:00",
-      "endTime": "00:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + 18 Plus",
-      "description": "News Hotspot + 18 Plus",
-      "startDate": "2026-12-03T00:30:00",
-      "endDate": "2026-12-03T01:00:00",
-      "showTime": "00:30:00",
-      "endTime": "01:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Purani Files",
-      "description": "News Hotspot + Purani Files",
-      "startDate": "2026-12-03T01:00:00",
-      "endDate": "2026-12-03T01:30:00",
-      "showTime": "01:00:00",
-      "endTime": "01:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + 18 Plus",
-      "description": "News Hotspot + 18 Plus",
-      "startDate": "2026-12-03T01:30:00",
-      "endDate": "2026-12-03T02:00:00",
-      "showTime": "01:30:00",
-      "endTime": "02:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Mission UPSC",
-      "description": "News Hotspot + Mission UPSC",
-      "startDate": "2026-12-03T02:00:00",
-      "endDate": "2026-12-03T02:30:00",
-      "showTime": "02:00:00",
-      "endTime": "02:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + 18 Plus",
-      "description": "News Hotspot + 18 Plus",
-      "startDate": "2026-12-03T02:30:00",
-      "endDate": "2026-12-03T03:00:00",
-      "showTime": "02:30:00",
-      "endTime": "03:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Techlusive",
-      "description": "News Hotspot + Techlusive",
-      "startDate": "2026-12-03T03:00:00",
-      "endDate": "2026-12-03T03:30:00",
-      "showTime": "03:00:00",
-      "endTime": "03:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Office Office",
-      "description": "News Hotspot + Office Office",
-      "startDate": "2026-12-03T03:30:00",
-      "endDate": "2026-12-03T04:00:00",
-      "showTime": "03:30:00",
-      "endTime": "04:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Purani Files",
-      "description": "News Hotspot + Purani Files",
-      "startDate": "2026-12-03T04:00:00",
-      "endDate": "2026-12-03T04:30:00",
-      "showTime": "04:00:00",
-      "endTime": "04:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + 18 Plus",
-      "description": "News Hotspot + 18 Plus",
-      "startDate": "2026-12-03T04:30:00",
-      "endDate": "2026-12-03T05:00:00",
-      "showTime": "04:30:00",
-      "endTime": "05:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Spill the Chai",
-      "description": "News Hotspot + Spill the Chai",
-      "startDate": "2026-12-03T05:00:00",
-      "endDate": "2026-12-03T05:30:00",
-      "showTime": "05:00:00",
-      "endTime": "05:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Behen Show",
-      "description": "News Hotspot + Behen Show",
-      "startDate": "2026-12-03T05:30:00",
-      "endDate": "2026-12-03T06:00:00",
-      "showTime": "05:30:00",
-      "endTime": "06:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Sehat Talkies",
-      "description": "News Hotspot + Sehat Talkies",
-      "startDate": "2026-12-03T06:00:00",
-      "endDate": "2026-12-03T06:30:00",
-      "showTime": "06:00:00",
-      "endTime": "06:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Tara Sitara",
-      "description": "News Hotspot + Tara Sitara",
-      "startDate": "2026-12-03T06:30:00",
-      "endDate": "2026-12-03T07:00:00",
-      "showTime": "06:30:00",
-      "endTime": "07:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Gyan Dose",
-      "description": "News Hotspot + Gyan Dose",
-      "startDate": "2026-12-03T07:00:00",
-      "endDate": "2026-12-03T07:30:00",
-      "showTime": "07:00:00",
-      "endTime": "07:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/79bc955c64cd08b0afb84aca5b7f89f6.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Techlusive",
-      "description": "News Hotspot + Techlusive",
-      "startDate": "2026-12-03T07:30:00",
-      "endDate": "2026-12-03T08:00:00",
-      "showTime": "07:30:00",
-      "endTime": "08:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + News Laundey",
-      "description": "News Hotspot + News Laundey",
-      "startDate": "2026-12-03T08:00:00",
-      "endDate": "2026-12-03T08:30:00",
-      "showTime": "08:00:00",
-      "endTime": "08:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Dil Dimag Dosti",
-      "description": "News Hotspot + Dil Dimag Dosti",
-      "startDate": "2026-12-03T08:30:00",
-      "endDate": "2026-12-03T09:00:00",
-      "showTime": "08:30:00",
-      "endTime": "09:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Reel Wali News",
-      "description": "News Hotspot + Reel Wali News",
-      "startDate": "2026-12-03T09:00:00",
-      "endDate": "2026-12-03T09:30:00",
-      "showTime": "09:00:00",
-      "endTime": "09:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Meme Reaction",
-      "description": "News Hotspot + Meme Reaction",
-      "startDate": "2026-12-03T09:30:00",
-      "endDate": "2026-12-03T10:00:00",
-      "showTime": "09:30:00",
-      "endTime": "10:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Gyan Dose",
-      "description": "News Hotspot + Gyan Dose",
-      "startDate": "2026-12-03T10:00:00",
-      "endDate": "2026-12-03T10:30:00",
-      "showTime": "10:00:00",
-      "endTime": "10:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/79bc955c64cd08b0afb84aca5b7f89f6.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Behen Show",
-      "description": "News Hotspot + Behen Show",
-      "startDate": "2026-12-03T10:30:00",
-      "endDate": "2026-12-03T11:00:00",
-      "showTime": "10:30:00",
-      "endTime": "11:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Techlusive",
-      "description": "News Hotspot + Techlusive",
-      "startDate": "2026-12-03T11:00:00",
-      "endDate": "2026-12-03T11:30:00",
-      "showTime": "11:00:00",
-      "endTime": "11:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + News Laundey",
-      "description": "News Hotspot + News Laundey",
-      "startDate": "2026-12-03T11:30:00",
-      "endDate": "2026-12-03T12:00:00",
-      "showTime": "11:30:00",
-      "endTime": "12:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Purani Files",
-      "description": "News Hotspot + Purani Files",
-      "startDate": "2026-12-03T12:00:00",
-      "endDate": "2026-12-03T12:30:00",
-      "showTime": "12:00:00",
-      "endTime": "12:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Bol Na Bro",
-      "description": "News Hotspot + Bol Na Bro",
-      "startDate": "2026-12-03T12:30:00",
-      "endDate": "2026-12-03T13:00:00",
-      "showTime": "12:30:00",
-      "endTime": "13:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Gyan Dose",
-      "description": "News Hotspot + Gyan Dose",
-      "startDate": "2026-12-03T13:00:00",
-      "endDate": "2026-12-03T13:30:00",
-      "showTime": "13:00:00",
-      "endTime": "13:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/79bc955c64cd08b0afb84aca5b7f89f6.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Creators Day",
-      "description": "News Hotspot + Creators Day",
-      "startDate": "2026-12-03T13:30:00",
-      "endDate": "2026-12-03T14:00:00",
-      "showTime": "13:30:00",
-      "endTime": "14:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Reel Wali News",
-      "description": "News Hotspot + Reel Wali News",
-      "startDate": "2026-12-03T14:00:00",
-      "endDate": "2026-12-03T14:30:00",
-      "showTime": "14:00:00",
-      "endTime": "14:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Hangout",
-      "description": "News Hotspot + Hangout",
-      "startDate": "2026-12-03T14:30:00",
-      "endDate": "2026-12-03T15:00:00",
-      "showTime": "14:30:00",
-      "endTime": "15:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Gyan Dose",
-      "description": "News Hotspot + Gyan Dose",
-      "startDate": "2026-12-03T15:00:00",
-      "endDate": "2026-12-03T15:30:00",
-      "showTime": "15:00:00",
-      "endTime": "15:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/79bc955c64cd08b0afb84aca5b7f89f6.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Dil Dimag Dosti",
-      "description": "News Hotspot + Dil Dimag Dosti",
-      "startDate": "2026-12-03T15:30:00",
-      "endDate": "2026-12-03T16:00:00",
-      "showTime": "15:30:00",
-      "endTime": "16:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Out of The Box",
-      "description": "News Hotspot + Out of The Box",
-      "startDate": "2026-12-03T16:00:00",
-      "endDate": "2026-12-03T16:30:00",
-      "showTime": "16:00:00",
-      "endTime": "16:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Techlusive",
-      "description": "News Hotspot + Techlusive",
-      "startDate": "2026-12-03T16:30:00",
-      "endDate": "2026-12-03T17:00:00",
-      "showTime": "16:30:00",
-      "endTime": "17:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Meme Reaction",
-      "description": "News Hotspot + Meme Reaction",
-      "startDate": "2026-12-03T17:00:00",
-      "endDate": "2026-12-03T17:30:00",
-      "showTime": "17:00:00",
-      "endTime": "17:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Hangout",
-      "description": "News Hotspot + Hangout",
-      "startDate": "2026-12-03T17:30:00",
-      "endDate": "2026-12-03T18:00:00",
-      "showTime": "17:30:00",
-      "endTime": "18:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Gyan Dose",
-      "description": "News Hotspot + Gyan Dose",
-      "startDate": "2026-12-03T18:00:00",
-      "endDate": "2026-12-03T18:30:00",
-      "showTime": "18:00:00",
-      "endTime": "18:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/79bc955c64cd08b0afb84aca5b7f89f6.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Purani Files",
-      "description": "News Hotspot + Purani Files",
-      "startDate": "2026-12-03T18:30:00",
-      "endDate": "2026-12-03T19:00:00",
-      "showTime": "18:30:00",
-      "endTime": "19:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Meme Reaction",
-      "description": "News Hotspot + Meme Reaction",
-      "startDate": "2026-12-03T19:00:00",
-      "endDate": "2026-12-03T19:30:00",
-      "showTime": "19:00:00",
-      "endTime": "19:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Gyan Dose",
-      "description": "News Hotspot + Gyan Dose",
-      "startDate": "2026-12-03T19:30:00",
-      "endDate": "2026-12-03T20:00:00",
-      "showTime": "19:30:00",
-      "endTime": "20:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/79bc955c64cd08b0afb84aca5b7f89f6.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Behen Show",
-      "description": "News Hotspot + Behen Show",
-      "startDate": "2026-12-03T20:00:00",
-      "endDate": "2026-12-03T20:30:00",
-      "showTime": "20:00:00",
-      "endTime": "20:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Reel Wali News",
-      "description": "News Hotspot + Reel Wali News",
-      "startDate": "2026-12-03T20:30:00",
-      "endDate": "2026-12-03T21:00:00",
-      "showTime": "20:30:00",
-      "endTime": "21:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + News Laundey",
-      "description": "News Hotspot + News Laundey",
-      "startDate": "2026-12-03T21:00:00",
-      "endDate": "2026-12-03T21:30:00",
-      "showTime": "21:00:00",
-      "endTime": "21:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Purani Files",
-      "description": "News Hotspot + Purani Files",
-      "startDate": "2026-12-03T21:30:00",
-      "endDate": "2026-12-03T22:00:00",
-      "showTime": "21:30:00",
-      "endTime": "22:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Defence Diaries",
-      "description": "News Hotspot + Defence Diaries",
-      "startDate": "2026-12-03T22:00:00",
-      "endDate": "2026-12-03T22:30:00",
-      "showTime": "22:00:00",
-      "endTime": "22:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Spill the Chai",
-      "description": "News Hotspot + Spill the Chai",
-      "startDate": "2026-12-03T22:30:00",
-      "endDate": "2026-12-03T23:00:00",
-      "showTime": "22:30:00",
-      "endTime": "23:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Reel Wali News",
-      "description": "News Hotspot + Reel Wali News",
-      "startDate": "2026-12-03T23:00:00",
-      "endDate": "2026-12-03T23:30:00",
-      "showTime": "23:00:00",
-      "endTime": "23:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "News Hotspot + Office Office",
-      "description": "News Hotspot + Office Office",
-      "startDate": "2026-12-03T23:30:00",
-      "endDate": "2026-12-03T23:59:59",
-      "showTime": "23:30:00",
-      "endTime": "23:59:59",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
       "serverDate": "2026-12-04",
       "showName": "News Hotspot + Tara Sitara",
       "description": "News Hotspot + Tara Sitara",
@@ -2172,7 +1644,7 @@
       "showTime": "02:00:00",
       "endTime": "02:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f543a5c3b9562d032a793da0b8667939.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2205,7 +1677,7 @@
       "showTime": "03:30:00",
       "endTime": "04:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2249,7 +1721,7 @@
       "showTime": "05:30:00",
       "endTime": "06:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2260,7 +1732,7 @@
       "showTime": "06:00:00",
       "endTime": "06:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f94f6901060163eab418f6223babb157.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2304,7 +1776,7 @@
       "showTime": "08:00:00",
       "endTime": "08:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2315,7 +1787,7 @@
       "showTime": "08:30:00",
       "endTime": "09:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2337,7 +1809,7 @@
       "showTime": "09:30:00",
       "endTime": "10:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/59d545b7d0be80b4ac4887f135de667a.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2359,7 +1831,7 @@
       "showTime": "10:30:00",
       "endTime": "11:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2381,7 +1853,7 @@
       "showTime": "11:30:00",
       "endTime": "12:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2392,7 +1864,7 @@
       "showTime": "12:00:00",
       "endTime": "12:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2458,7 +1930,7 @@
       "showTime": "15:00:00",
       "endTime": "15:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2469,7 +1941,7 @@
       "showTime": "15:30:00",
       "endTime": "16:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2480,7 +1952,7 @@
       "showTime": "16:00:00",
       "endTime": "16:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2502,7 +1974,7 @@
       "showTime": "17:00:00",
       "endTime": "17:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/636b71eb90147fb855aa9de21c78d5c4.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2535,7 +2007,7 @@
       "showTime": "18:30:00",
       "endTime": "19:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f543a5c3b9562d032a793da0b8667939.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2546,7 +2018,7 @@
       "showTime": "19:00:00",
       "endTime": "19:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/636b71eb90147fb855aa9de21c78d5c4.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2568,7 +2040,7 @@
       "showTime": "20:00:00",
       "endTime": "20:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0a07ef11b4d9ddc141c30f9a5d9cb6e6.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2590,7 +2062,7 @@
       "showTime": "21:00:00",
       "endTime": "21:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2612,7 +2084,7 @@
       "showTime": "22:00:00",
       "endTime": "22:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2623,7 +2095,7 @@
       "showTime": "22:30:00",
       "endTime": "23:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -2700,7 +2172,7 @@
       "showTime": "02:00:00",
       "endTime": "02:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f543a5c3b9562d032a793da0b8667939.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -2733,7 +2205,7 @@
       "showTime": "03:30:00",
       "endTime": "04:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -2777,7 +2249,7 @@
       "showTime": "05:30:00",
       "endTime": "06:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -2788,7 +2260,7 @@
       "showTime": "06:00:00",
       "endTime": "06:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f94f6901060163eab418f6223babb157.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -2832,7 +2304,7 @@
       "showTime": "08:00:00",
       "endTime": "08:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -2843,7 +2315,7 @@
       "showTime": "08:30:00",
       "endTime": "09:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -2865,7 +2337,7 @@
       "showTime": "09:30:00",
       "endTime": "10:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/59d545b7d0be80b4ac4887f135de667a.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -2887,7 +2359,7 @@
       "showTime": "10:30:00",
       "endTime": "11:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -2909,7 +2381,7 @@
       "showTime": "11:30:00",
       "endTime": "12:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -2920,7 +2392,7 @@
       "showTime": "12:00:00",
       "endTime": "12:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -2986,7 +2458,7 @@
       "showTime": "15:00:00",
       "endTime": "15:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -2997,7 +2469,7 @@
       "showTime": "15:30:00",
       "endTime": "16:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -3008,7 +2480,7 @@
       "showTime": "16:00:00",
       "endTime": "16:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -3030,7 +2502,7 @@
       "showTime": "17:00:00",
       "endTime": "17:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/636b71eb90147fb855aa9de21c78d5c4.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -3063,7 +2535,7 @@
       "showTime": "18:30:00",
       "endTime": "19:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f543a5c3b9562d032a793da0b8667939.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -3074,7 +2546,7 @@
       "showTime": "19:00:00",
       "endTime": "19:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/636b71eb90147fb855aa9de21c78d5c4.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -3096,7 +2568,7 @@
       "showTime": "20:00:00",
       "endTime": "20:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0a07ef11b4d9ddc141c30f9a5d9cb6e6.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -3118,7 +2590,7 @@
       "showTime": "21:00:00",
       "endTime": "21:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -3140,7 +2612,7 @@
       "showTime": "22:00:00",
       "endTime": "22:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -3151,7 +2623,7 @@
       "showTime": "22:30:00",
       "endTime": "23:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -3228,7 +2700,7 @@
       "showTime": "02:00:00",
       "endTime": "02:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f543a5c3b9562d032a793da0b8667939.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3261,7 +2733,7 @@
       "showTime": "03:30:00",
       "endTime": "04:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3305,7 +2777,7 @@
       "showTime": "05:30:00",
       "endTime": "06:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3316,7 +2788,7 @@
       "showTime": "06:00:00",
       "endTime": "06:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f94f6901060163eab418f6223babb157.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3360,7 +2832,7 @@
       "showTime": "08:00:00",
       "endTime": "08:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3371,7 +2843,7 @@
       "showTime": "08:30:00",
       "endTime": "09:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3393,7 +2865,7 @@
       "showTime": "09:30:00",
       "endTime": "10:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/59d545b7d0be80b4ac4887f135de667a.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3415,7 +2887,7 @@
       "showTime": "10:30:00",
       "endTime": "11:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3437,7 +2909,7 @@
       "showTime": "11:30:00",
       "endTime": "12:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3448,7 +2920,7 @@
       "showTime": "12:00:00",
       "endTime": "12:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3514,7 +2986,7 @@
       "showTime": "15:00:00",
       "endTime": "15:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3525,7 +2997,7 @@
       "showTime": "15:30:00",
       "endTime": "16:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3536,7 +3008,7 @@
       "showTime": "16:00:00",
       "endTime": "16:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3558,7 +3030,7 @@
       "showTime": "17:00:00",
       "endTime": "17:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/636b71eb90147fb855aa9de21c78d5c4.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3591,7 +3063,7 @@
       "showTime": "18:30:00",
       "endTime": "19:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f543a5c3b9562d032a793da0b8667939.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3602,7 +3074,7 @@
       "showTime": "19:00:00",
       "endTime": "19:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/636b71eb90147fb855aa9de21c78d5c4.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3624,7 +3096,7 @@
       "showTime": "20:00:00",
       "endTime": "20:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0a07ef11b4d9ddc141c30f9a5d9cb6e6.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3646,7 +3118,7 @@
       "showTime": "21:00:00",
       "endTime": "21:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3668,7 +3140,7 @@
       "showTime": "22:00:00",
       "endTime": "22:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3679,7 +3151,7 @@
       "showTime": "22:30:00",
       "endTime": "23:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -3756,7 +3228,7 @@
       "showTime": "02:00:00",
       "endTime": "02:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f543a5c3b9562d032a793da0b8667939.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -3789,7 +3261,7 @@
       "showTime": "03:30:00",
       "endTime": "04:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -3833,7 +3305,7 @@
       "showTime": "05:30:00",
       "endTime": "06:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -3844,7 +3316,7 @@
       "showTime": "06:00:00",
       "endTime": "06:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f94f6901060163eab418f6223babb157.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -3888,7 +3360,7 @@
       "showTime": "08:00:00",
       "endTime": "08:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -3899,7 +3371,7 @@
       "showTime": "08:30:00",
       "endTime": "09:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -3921,7 +3393,7 @@
       "showTime": "09:30:00",
       "endTime": "10:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/59d545b7d0be80b4ac4887f135de667a.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -3943,7 +3415,7 @@
       "showTime": "10:30:00",
       "endTime": "11:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -3965,7 +3437,7 @@
       "showTime": "11:30:00",
       "endTime": "12:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -3976,7 +3448,7 @@
       "showTime": "12:00:00",
       "endTime": "12:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -4042,7 +3514,7 @@
       "showTime": "15:00:00",
       "endTime": "15:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -4053,7 +3525,7 @@
       "showTime": "15:30:00",
       "endTime": "16:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -4064,7 +3536,7 @@
       "showTime": "16:00:00",
       "endTime": "16:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -4086,7 +3558,7 @@
       "showTime": "17:00:00",
       "endTime": "17:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/636b71eb90147fb855aa9de21c78d5c4.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -4119,7 +3591,7 @@
       "showTime": "18:30:00",
       "endTime": "19:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f543a5c3b9562d032a793da0b8667939.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -4130,7 +3602,7 @@
       "showTime": "19:00:00",
       "endTime": "19:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/636b71eb90147fb855aa9de21c78d5c4.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -4152,7 +3624,7 @@
       "showTime": "20:00:00",
       "endTime": "20:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0a07ef11b4d9ddc141c30f9a5d9cb6e6.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -4174,7 +3646,7 @@
       "showTime": "21:00:00",
       "endTime": "21:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -4196,7 +3668,7 @@
       "showTime": "22:00:00",
       "endTime": "22:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -4207,7 +3679,7 @@
       "showTime": "22:30:00",
       "endTime": "23:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -4226,6 +3698,534 @@
       "description": "News Hotspot + 18 Plus",
       "startDate": "2026-12-10T23:30:00",
       "endDate": "2026-12-10T23:59:59",
+      "showTime": "23:30:00",
+      "endTime": "23:59:59",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Tara Sitara",
+      "description": "News Hotspot + Tara Sitara",
+      "startDate": "2026-12-11T00:00:00",
+      "endDate": "2026-12-11T00:30:00",
+      "showTime": "00:00:00",
+      "endTime": "00:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + 18 Plus",
+      "description": "News Hotspot + 18 Plus",
+      "startDate": "2026-12-11T00:30:00",
+      "endDate": "2026-12-11T01:00:00",
+      "showTime": "00:30:00",
+      "endTime": "01:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Purani Files",
+      "description": "News Hotspot + Purani Files",
+      "startDate": "2026-12-11T01:00:00",
+      "endDate": "2026-12-11T01:30:00",
+      "showTime": "01:00:00",
+      "endTime": "01:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + 18 Plus",
+      "description": "News Hotspot + 18 Plus",
+      "startDate": "2026-12-11T01:30:00",
+      "endDate": "2026-12-11T02:00:00",
+      "showTime": "01:30:00",
+      "endTime": "02:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Right Swipe",
+      "description": "News Hotspot + Right Swipe",
+      "startDate": "2026-12-11T02:00:00",
+      "endDate": "2026-12-11T02:30:00",
+      "showTime": "02:00:00",
+      "endTime": "02:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f543a5c3b9562d032a793da0b8667939.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + 18 Plus",
+      "description": "News Hotspot + 18 Plus",
+      "startDate": "2026-12-11T02:30:00",
+      "endDate": "2026-12-11T03:00:00",
+      "showTime": "02:30:00",
+      "endTime": "03:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Techlusive",
+      "description": "News Hotspot + Techlusive",
+      "startDate": "2026-12-11T03:00:00",
+      "endDate": "2026-12-11T03:30:00",
+      "showTime": "03:00:00",
+      "endTime": "03:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Mind Glich",
+      "description": "News Hotspot + Mind Glich",
+      "startDate": "2026-12-11T03:30:00",
+      "endDate": "2026-12-11T04:00:00",
+      "showTime": "03:30:00",
+      "endTime": "04:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Purani Files",
+      "description": "News Hotspot + Purani Files",
+      "startDate": "2026-12-11T04:00:00",
+      "endDate": "2026-12-11T04:30:00",
+      "showTime": "04:00:00",
+      "endTime": "04:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + 18 Plus",
+      "description": "News Hotspot + 18 Plus",
+      "startDate": "2026-12-11T04:30:00",
+      "endDate": "2026-12-11T05:00:00",
+      "showTime": "04:30:00",
+      "endTime": "05:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Hangout",
+      "description": "News Hotspot + Hangout",
+      "startDate": "2026-12-11T05:00:00",
+      "endDate": "2026-12-11T05:30:00",
+      "showTime": "05:00:00",
+      "endTime": "05:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Gossip Girl",
+      "description": "News Hotspot + Gossip Girl",
+      "startDate": "2026-12-11T05:30:00",
+      "endDate": "2026-12-11T06:00:00",
+      "showTime": "05:30:00",
+      "endTime": "06:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Fit Funda",
+      "description": "News Hotspot + Fit Funda",
+      "startDate": "2026-12-11T06:00:00",
+      "endDate": "2026-12-11T06:30:00",
+      "showTime": "06:00:00",
+      "endTime": "06:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f94f6901060163eab418f6223babb157.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Tara Sitara",
+      "description": "News Hotspot + Tara Sitara",
+      "startDate": "2026-12-11T06:30:00",
+      "endDate": "2026-12-11T07:00:00",
+      "showTime": "06:30:00",
+      "endTime": "07:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "Open Mic",
+      "description": "The host invites prominent personalities from different fields and engages in a conversation with them on various issues.",
+      "startDate": "2026-12-11T07:00:00",
+      "endDate": "2026-12-11T07:30:00",
+      "showTime": "07:00:00",
+      "endTime": "07:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Techlusive",
+      "description": "News Hotspot + Techlusive",
+      "startDate": "2026-12-11T07:30:00",
+      "endDate": "2026-12-11T08:00:00",
+      "showTime": "07:30:00",
+      "endTime": "08:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Logical Laundey",
+      "description": "News Hotspot + Logical Laundey",
+      "startDate": "2026-12-11T08:00:00",
+      "endDate": "2026-12-11T08:30:00",
+      "showTime": "08:00:00",
+      "endTime": "08:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Mind Glich",
+      "description": "News Hotspot + Mind Glich",
+      "startDate": "2026-12-11T08:30:00",
+      "endDate": "2026-12-11T09:00:00",
+      "showTime": "08:30:00",
+      "endTime": "09:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + 18 Plus",
+      "description": "News Hotspot + 18 Plus",
+      "startDate": "2026-12-11T09:00:00",
+      "endDate": "2026-12-11T09:30:00",
+      "showTime": "09:00:00",
+      "endTime": "09:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "Nenws Hotspot + Right Swipe",
+      "description": "Nenws Hotspot + Right Swipe",
+      "startDate": "2026-12-11T09:30:00",
+      "endDate": "2026-12-11T10:00:00",
+      "showTime": "09:30:00",
+      "endTime": "10:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/59d545b7d0be80b4ac4887f135de667a.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Gyan Dose",
+      "description": "News Hotspot + Gyan Dose",
+      "startDate": "2026-12-11T10:00:00",
+      "endDate": "2026-12-11T10:30:00",
+      "showTime": "10:00:00",
+      "endTime": "10:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/79bc955c64cd08b0afb84aca5b7f89f6.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Gossip Girl",
+      "description": "News Hotspot + Gossip Girl",
+      "startDate": "2026-12-11T10:30:00",
+      "endDate": "2026-12-11T11:00:00",
+      "showTime": "10:30:00",
+      "endTime": "11:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Techlusive",
+      "description": "News Hotspot + Techlusive",
+      "startDate": "2026-12-11T11:00:00",
+      "endDate": "2026-12-11T11:30:00",
+      "showTime": "11:00:00",
+      "endTime": "11:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Logical Laundey",
+      "description": "News Hotspot + Logical Laundey",
+      "startDate": "2026-12-11T11:30:00",
+      "endDate": "2026-12-11T12:00:00",
+      "showTime": "11:30:00",
+      "endTime": "12:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Nasha Mukt Bharat",
+      "description": "News Hotspot + Nasha Mukt Bharat",
+      "startDate": "2026-12-11T12:00:00",
+      "endDate": "2026-12-11T12:30:00",
+      "showTime": "12:00:00",
+      "endTime": "12:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Bol Na Bro",
+      "description": "News Hotspot + Bol Na Bro",
+      "startDate": "2026-12-11T12:30:00",
+      "endDate": "2026-12-11T13:00:00",
+      "showTime": "12:30:00",
+      "endTime": "13:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Gyan Dose",
+      "description": "News Hotspot + Gyan Dose",
+      "startDate": "2026-12-11T13:00:00",
+      "endDate": "2026-12-11T13:30:00",
+      "showTime": "13:00:00",
+      "endTime": "13:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/79bc955c64cd08b0afb84aca5b7f89f6.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "Open Mic",
+      "description": "The host invites prominent personalities from different fields and engages in a conversation with them on various issues.",
+      "startDate": "2026-12-11T13:30:00",
+      "endDate": "2026-12-11T14:00:00",
+      "showTime": "13:30:00",
+      "endTime": "14:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Reel Wali News",
+      "description": "News Hotspot + Reel Wali News",
+      "startDate": "2026-12-11T14:00:00",
+      "endDate": "2026-12-11T14:30:00",
+      "showTime": "14:00:00",
+      "endTime": "14:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Hangout",
+      "description": "News Hotspot + Hangout",
+      "startDate": "2026-12-11T14:30:00",
+      "endDate": "2026-12-11T15:00:00",
+      "showTime": "14:30:00",
+      "endTime": "15:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Gossip Girl",
+      "description": "News Hotspot + Gossip Girl",
+      "startDate": "2026-12-11T15:00:00",
+      "endDate": "2026-12-11T15:30:00",
+      "showTime": "15:00:00",
+      "endTime": "15:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Mind Glich",
+      "description": "News Hotspot + Mind Glich",
+      "startDate": "2026-12-11T15:30:00",
+      "endDate": "2026-12-11T16:00:00",
+      "showTime": "15:30:00",
+      "endTime": "16:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Nasha Mukt Bharat",
+      "description": "News Hotspot + Nasha Mukt Bharat",
+      "startDate": "2026-12-11T16:00:00",
+      "endDate": "2026-12-11T16:30:00",
+      "showTime": "16:00:00",
+      "endTime": "16:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Techlusive",
+      "description": "News Hotspot + Techlusive",
+      "startDate": "2026-12-11T16:30:00",
+      "endDate": "2026-12-11T17:00:00",
+      "showTime": "16:30:00",
+      "endTime": "17:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Campus Connect",
+      "description": "News Hotspot + Campus Connect",
+      "startDate": "2026-12-11T17:00:00",
+      "endDate": "2026-12-11T17:30:00",
+      "showTime": "17:00:00",
+      "endTime": "17:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/636b71eb90147fb855aa9de21c78d5c4.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Hangout",
+      "description": "News Hotspot + Hangout",
+      "startDate": "2026-12-11T17:30:00",
+      "endDate": "2026-12-11T18:00:00",
+      "showTime": "17:30:00",
+      "endTime": "18:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "Open Mic",
+      "description": "The host invites prominent personalities from different fields and engages in a conversation with them on various issues.",
+      "startDate": "2026-12-11T18:00:00",
+      "endDate": "2026-12-11T18:30:00",
+      "showTime": "18:00:00",
+      "endTime": "18:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Right Swipe",
+      "description": "News Hotspot + Right Swipe",
+      "startDate": "2026-12-11T18:30:00",
+      "endDate": "2026-12-11T19:00:00",
+      "showTime": "18:30:00",
+      "endTime": "19:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f543a5c3b9562d032a793da0b8667939.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Campus Connect",
+      "description": "News Hotspot + Campus Connect",
+      "startDate": "2026-12-11T19:00:00",
+      "endDate": "2026-12-11T19:30:00",
+      "showTime": "19:00:00",
+      "endTime": "19:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/636b71eb90147fb855aa9de21c78d5c4.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Gyan Dose",
+      "description": "News Hotspot + Gyan Dose",
+      "startDate": "2026-12-11T19:30:00",
+      "endDate": "2026-12-11T20:00:00",
+      "showTime": "19:30:00",
+      "endTime": "20:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/79bc955c64cd08b0afb84aca5b7f89f6.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Gossipe Girl",
+      "description": "News Hotspot + Gossipe Girl",
+      "startDate": "2026-12-11T20:00:00",
+      "endDate": "2026-12-11T20:30:00",
+      "showTime": "20:00:00",
+      "endTime": "20:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0a07ef11b4d9ddc141c30f9a5d9cb6e6.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Reel Wali News",
+      "description": "News Hotspot + Reel Wali News",
+      "startDate": "2026-12-11T20:30:00",
+      "endDate": "2026-12-11T21:00:00",
+      "showTime": "20:30:00",
+      "endTime": "21:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Nasha Mukt Bharat",
+      "description": "News Hotspot + Nasha Mukt Bharat",
+      "startDate": "2026-12-11T21:00:00",
+      "endDate": "2026-12-11T21:30:00",
+      "showTime": "21:00:00",
+      "endTime": "21:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Purani Files",
+      "description": "News Hotspot + Purani Files",
+      "startDate": "2026-12-11T21:30:00",
+      "endDate": "2026-12-11T22:00:00",
+      "showTime": "21:30:00",
+      "endTime": "22:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Logical Laundey",
+      "description": "News Hotspot + Logical Laundey",
+      "startDate": "2026-12-11T22:00:00",
+      "endDate": "2026-12-11T22:30:00",
+      "showTime": "22:00:00",
+      "endTime": "22:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Gossip Girl",
+      "description": "News Hotspot + Gossip Girl",
+      "startDate": "2026-12-11T22:30:00",
+      "endDate": "2026-12-11T23:00:00",
+      "showTime": "22:30:00",
+      "endTime": "23:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + Reel Wali News",
+      "description": "News Hotspot + Reel Wali News",
+      "startDate": "2026-12-11T23:00:00",
+      "endDate": "2026-12-11T23:30:00",
+      "showTime": "23:00:00",
+      "endTime": "23:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "News Hotspot + 18 Plus",
+      "description": "News Hotspot + 18 Plus",
+      "startDate": "2026-12-11T23:30:00",
+      "endDate": "2026-12-11T23:59:59",
       "showTime": "23:30:00",
       "endTime": "23:59:59",
       "showCategory": "Series",

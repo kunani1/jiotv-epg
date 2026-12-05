@@ -8,160 +8,6 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/Dsports.png",
   "programs": [
     {
-      "serverDate": "2026-12-03",
-      "showName": "Professional Fighters League",
-      "description": "Highlights of Professional fighters from around the world compete against each other in a prestigious tournament in a bid to win the coveted title.",
-      "startDate": "2026-12-03T00:00:00",
-      "endDate": "2026-12-03T01:00:00",
-      "showTime": "00:00:00",
-      "endTime": "01:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/64e80eeee36a3f0e671733d6ee33ec6d.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "72 The League",
-      "description": "Coverage of India's franchise-based professional golf league.",
-      "startDate": "2026-12-03T01:00:00",
-      "endDate": "2026-12-03T02:00:00",
-      "showTime": "01:00:00",
-      "endTime": "02:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "TNA Victory Road",
-      "description": "The 2014 Victory Road produced by Total Nonstop Action Wrestling takes place in the Impact Zone in Orlando, Florida, featuring professional wrestlers.",
-      "startDate": "2026-12-03T02:00:00",
-      "endDate": "2026-12-03T05:00:00",
-      "showTime": "02:00:00",
-      "endTime": "05:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/044fe0e03027dec5d2e15afe6de02904.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "World Pickleball League Highlights",
-      "description": "Highlights of professional pickleball teams competing against each other in the World Pickleball League to emerge victorious and win the coveted title.",
-      "startDate": "2026-12-03T05:00:00",
-      "endDate": "2026-12-03T05:30:00",
-      "showTime": "05:00:00",
-      "endTime": "05:30:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1b0d2bbce84c7743f7ecdc2eae41487c.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "IMPACT in 60",
-      "description": "The filmmaker highlights some of the most memorable matches, wrestlers, championships, factions and more from the 18-year history of Impact Wrestling.",
-      "startDate": "2026-12-03T05:30:00",
-      "endDate": "2026-12-03T06:30:00",
-      "showTime": "05:30:00",
-      "endTime": "06:30:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/60bc6739423c38778056a36fbb5d1915.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "AEW Dynamite",
-      "description": "Professional wrestlers compete against each other in the AEW Dynamite event in order to emerge victorious and win the title.",
-      "startDate": "2026-12-03T06:30:00",
-      "endDate": "2026-12-03T09:30:00",
-      "showTime": "06:30:00",
-      "endTime": "09:30:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e253288f0a950e0a0a098e3abba28124.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "PFL Belfast",
-      "description": "Professional mixed martial artists engage in fierce competition against one another to emerge victorious and claim the title.",
-      "startDate": "2026-12-03T09:30:00",
-      "endDate": "2026-12-03T10:30:00",
-      "showTime": "09:30:00",
-      "endTime": "10:30:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/76147c14abe6dcaadb6de266abe58881.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "TNA Sacrifice",
-      "description": "Professional wrestlers compete against each other to emerge victorious in TNA Sacrifice, a wrestling pay-per-view tournament.",
-      "startDate": "2026-12-03T10:30:00",
-      "endDate": "2026-12-03T13:30:00",
-      "showTime": "10:30:00",
-      "endTime": "13:30:00",
-      "showCategory": "Special",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fcc47cc60e855cae869e17f8ebae30e0.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "Women's Big Bash League Cricket",
-      "description": "Coverage of matches in the Women's Big Bash League cricket competition.",
-      "startDate": "2026-12-03T13:30:00",
-      "endDate": "2026-12-03T17:15:00",
-      "showTime": "13:30:00",
-      "endTime": "17:15:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/38b6547ed85d56e45e161670f802e5b9.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "TNA Impact",
-      "description": "Professional wrestlers compete against some of the renowned names in one of the most recognised wrestling competitions in order to win.",
-      "startDate": "2026-12-03T17:15:00",
-      "endDate": "2026-12-03T19:15:00",
-      "showTime": "17:15:00",
-      "endTime": "19:15:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b8b953fa1df7180f6617abb07c677a0f.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "TNA Wrestling: Legends",
-      "description": "A look back at the icons of TNA wrestling.",
-      "startDate": "2026-12-03T19:15:00",
-      "endDate": "2026-12-03T20:15:00",
-      "showTime": "19:15:00",
-      "endTime": "20:15:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f5934ab110cb91da3cca4dad70982d85.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "One-Day International Cricket",
-      "description": "An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.",
-      "startDate": "2026-12-03T20:15:00",
-      "endDate": "2026-12-03T20:45:00",
-      "showTime": "20:15:00",
-      "endTime": "20:45:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "Showtime with Rohit Sharma",
-      "description": "The host has a conversation with professional cricketer Rohit Sharma regarding his history and fondest memories with the franchise of Mumbai Indians.",
-      "startDate": "2026-12-03T20:45:00",
-      "endDate": "2026-12-03T21:00:00",
-      "showTime": "20:45:00",
-      "endTime": "21:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8d731e73153914fb448bcf98c6cb0973.jpg"
-    },
-    {
-      "serverDate": "2026-12-03",
-      "showName": "AEW Dynamite",
-      "description": "Professional wrestlers compete against each other in the AEW Dynamite event in order to emerge victorious and win the title.",
-      "startDate": "2026-12-03T21:00:00",
-      "endDate": "2026-12-03T23:59:59",
-      "showTime": "21:00:00",
-      "endTime": "23:59:59",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e253288f0a950e0a0a098e3abba28124.jpg"
-    },
-    {
       "serverDate": "2026-12-04",
       "showName": "2026 Tokyo Marathon",
       "description": "2026 Tokyo Marathon",
@@ -1249,6 +1095,116 @@
       "endTime": "23:59:59",
       "showCategory": "Sports event",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/641b9330a67e0f15fd888df2e6b2a70c.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "T20 Cricket",
+      "description": "A comprehensive and detailed insight into Twenty20 cricket, where professional cricketing teams from across the globe compete to win.",
+      "startDate": "2026-12-11T00:00:00",
+      "endDate": "2026-12-11T01:30:00",
+      "showTime": "00:00:00",
+      "endTime": "01:30:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/641b9330a67e0f15fd888df2e6b2a70c.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "Eredivisie Soccer",
+      "description": "Professional football teams compete against each other in order to emerge victorious in the Eredivisie, a premier football tournament in the Netherlands.",
+      "startDate": "2026-12-11T01:30:00",
+      "endDate": "2026-12-11T03:30:00",
+      "showTime": "01:30:00",
+      "endTime": "03:30:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7c42ec8ca139cb99d6d70a363a8ee46f.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "FIH Pro League",
+      "description": "Professional teams compete against each other in the Men's FIH Pro League to emerge victorious and win the prestigious title.",
+      "startDate": "2026-12-11T03:30:00",
+      "endDate": "2026-12-11T05:00:00",
+      "showTime": "03:30:00",
+      "endTime": "05:00:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8d101815e840dbe2019e362f6481f277.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "TNA Wrestling: Greatest Matches",
+      "description": "TNA Wrestling: Greatest Matches",
+      "startDate": "2026-12-11T05:00:00",
+      "endDate": "2026-12-11T06:00:00",
+      "showTime": "05:00:00",
+      "endTime": "06:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4b5769d79865a15b7d73c69e70de78a0.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "Women's FIH Pro League",
+      "description": "Professional hockey teams compete against each other to emerge victorious and win the coveted trophy of the Women's FIH Pro League.",
+      "startDate": "2026-12-11T06:00:00",
+      "endDate": "2026-12-11T07:15:00",
+      "showTime": "06:00:00",
+      "endTime": "07:15:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a52fbb9678634adf396269ab8f520af3.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "Test Cricket",
+      "description": "Professional players from two cricket teams compete against each other to emerge victorious in a Test match to win the title.",
+      "startDate": "2026-12-11T07:15:00",
+      "endDate": "2026-12-11T15:45:00",
+      "showTime": "07:15:00",
+      "endTime": "15:45:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ee23bb5a1e43b7c9ec23806e4492e003.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "TNA Wrestling: Pehalwani Patakha",
+      "description": "Highlights from the IMPACT wrestling series of TNA Wrestling, where professional wrestlers compete against each other for victory, in Hindi.",
+      "startDate": "2026-12-11T15:45:00",
+      "endDate": "2026-12-11T16:30:00",
+      "showTime": "15:45:00",
+      "endTime": "16:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b513751135ee37fd96b2f29eb568c57d.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "IMPACT in 60",
+      "description": "The filmmaker highlights some of the most memorable matches, wrestlers, championships, factions and more from the 18-year history of Impact Wrestling.",
+      "startDate": "2026-12-11T16:30:00",
+      "endDate": "2026-12-11T17:30:00",
+      "showTime": "16:30:00",
+      "endTime": "17:30:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/60bc6739423c38778056a36fbb5d1915.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "BWF World Tour Badminton",
+      "description": "Elite shuttlers compete in international competitions across the BWF World Tour, vying for ranking points and prestigious titles.",
+      "startDate": "2026-12-11T17:30:00",
+      "endDate": "2026-12-11T19:30:00",
+      "showTime": "17:30:00",
+      "endTime": "19:30:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ccf4822f49a919f73b0f61ceb94337a0.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "PFL MENA 12",
+      "description": "From Dhahran Expo in Al Khobar, Saudi Arabia.",
+      "startDate": "2026-12-11T19:30:00",
+      "endDate": "2026-12-11T23:59:59",
+      "showTime": "19:30:00",
+      "endTime": "23:59:59",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
     }
   ]
 }
