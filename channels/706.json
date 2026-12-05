@@ -551,33 +551,55 @@
       "showName": "Cosmic Sin",
       "description": "In the year 2524, a hostile alien fleet attacks human soldiers. General James Ford is called back in service to lead a team of elite soldiers and stop these attacks before it is too late.",
       "startDate": "2026-12-05T21:00:00",
-      "endDate": "2026-12-05T23:00:00",
+      "endDate": "2026-12-05T23:59:59",
       "showTime": "21:00:00",
-      "endTime": "23:00:00",
+      "endTime": "23:59:59",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d2467009f81fcc766b1e2ff7aeb8c6d0.jpg"
     },
     {
-      "serverDate": "2026-12-05",
-      "showName": "Dharma Sandehalu",
-      "description": "The host invites profound religious scholars to shed light on ancient Hindu scriptures and reflect on the religious significance of rituals.",
-      "startDate": "2026-12-05T23:00:00",
-      "endDate": "2026-12-05T23:59:59",
-      "showTime": "23:00:00",
-      "endTime": "23:59:59",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a47032c9b4574c05d26057f90e70fdf1.jpg"
+      "serverDate": "2026-12-06",
+      "showName": "Cosmic Sin",
+      "description": "In the year 2524, a hostile alien fleet attacks human soldiers. General James Ford is called back in service to lead a team of elite soldiers and stop these attacks before it is too late.",
+      "startDate": "2026-12-06T00:00:00",
+      "endDate": "2026-12-06T05:00:00",
+      "showTime": "00:00:00",
+      "endTime": "05:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d2467009f81fcc766b1e2ff7aeb8c6d0.jpg"
     },
     {
       "serverDate": "2026-12-06",
-      "showName": "Dharma Sandehalu",
-      "description": "The host invites profound religious scholars to shed light on ancient Hindu scriptures and reflect on the religious significance of rituals.",
-      "startDate": "2026-12-06T00:00:00",
+      "showName": "Vandemataram Song",
+      "description": "A compilation of patriotic songs glorifying the greatness and unity of India and performed by various artists is played back to back.",
+      "startDate": "2026-12-06T05:00:00",
+      "endDate": "2026-12-06T05:03:00",
+      "showTime": "05:00:00",
+      "endTime": "05:03:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/520d42365460c6be10cfc9144676a85e.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "Nadaswaram",
+      "description": "Professional musicians play classical compositions on the nadaswaram, a traditional South Indian wind instrument, and enthrall the viewers.",
+      "startDate": "2026-12-06T05:03:00",
+      "endDate": "2026-12-06T05:30:00",
+      "showTime": "05:03:00",
+      "endTime": "05:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2c6b52dfc8daf97c257425dc3c3f7663.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "Devotional Songs",
+      "description": "Devotional Songs",
+      "startDate": "2026-12-06T05:30:00",
       "endDate": "2026-12-06T11:00:00",
-      "showTime": "00:00:00",
+      "showTime": "05:30:00",
       "endTime": "11:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a47032c9b4574c05d26057f90e70fdf1.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/87f0114b388cbe8592615eb48dfe9fd7.jpg"
     },
     {
       "serverDate": "2026-12-06",
@@ -753,7 +775,7 @@
       "showTime": "19:30:00",
       "endTime": "20:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6f63842755ffbf26ba62405845361822.jpg"
     },
     {
       "serverDate": "2026-12-06",
@@ -808,7 +830,7 @@
       "showTime": "23:00:00",
       "endTime": "23:59:59",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0992a0ef5776b3e5c18a083ebe793638.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -819,7 +841,7 @@
       "showTime": "00:00:00",
       "endTime": "00:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0992a0ef5776b3e5c18a083ebe793638.jpg"
     },
     {
       "serverDate": "2026-12-07",
