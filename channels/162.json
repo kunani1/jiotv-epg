@@ -702,14 +702,25 @@
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Asia Cup Rising Stars Cricket Highlights",
-      "description": "Asia Cup Rising Stars Cricket Highlights",
+      "showName": "Prime Volleyball League Highlights",
+      "description": "Highlights of the Prime Volleyball League, a professional men's volleyball competition in which teams compete to win the coveted title.",
       "startDate": "2026-12-07T04:00:00",
-      "endDate": "2026-12-07T05:00:00",
+      "endDate": "2026-12-07T04:30:00",
       "showTime": "04:00:00",
+      "endTime": "04:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7f494ed716bba188c1aa36e86dae618f.jpg"
+    },
+    {
+      "serverDate": "2026-12-07",
+      "showName": "Prime Volleyball League Highlights",
+      "description": "Highlights of the Prime Volleyball League, a professional men's volleyball competition in which teams compete to win the coveted title.",
+      "startDate": "2026-12-07T04:30:00",
+      "endDate": "2026-12-07T05:00:00",
+      "showTime": "04:30:00",
       "endTime": "05:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5b420c76266a2c72095523b4f22fb1cc.jpg"
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7f494ed716bba188c1aa36e86dae618f.jpg"
     },
     {
       "serverDate": "2026-12-07",
