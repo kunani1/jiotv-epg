@@ -8,160 +8,6 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/mh1_Music.png",
   "programs": [
     {
-      "serverDate": "2026-12-04",
-      "showName": "Har Har Mahadev",
-      "description": "Lord Shiva, an ascetic, and Goddess Shakti create the cosmos together. They separate for creation's sake, but reunite when she is reborn as Goddess Parvati.",
-      "startDate": "2026-12-04T00:00:00",
-      "endDate": "2026-12-04T03:45:00",
-      "showTime": "00:00:00",
-      "endTime": "03:45:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b250e8523882ab01a1fd080048535000.jpg"
-    },
-    {
-      "serverDate": "2026-12-04",
-      "showName": "Paath Shri Sukhmani Sahib",
-      "description": "Paath Shri Sukhmani Sahib",
-      "startDate": "2026-12-04T03:45:00",
-      "endDate": "2026-12-04T05:00:00",
-      "showTime": "03:45:00",
-      "endTime": "05:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e8d42aea5c2eeac93d0999888ad39eb7.jpg"
-    },
-    {
-      "serverDate": "2026-12-04",
-      "showName": "Sarab Sanjhi Gurbani",
-      "description": "A curated compilation of Sikh religious and sacred songs, performed in devotion to praising the Almighty, is played back to back.",
-      "startDate": "2026-12-04T05:00:00",
-      "endDate": "2026-12-04T06:00:00",
-      "showTime": "05:00:00",
-      "endTime": "06:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3395234dccbdcbb7a95a3c1d4ae70b61.jpg"
-    },
-    {
-      "serverDate": "2026-12-04",
-      "showName": "Devotional Songs / Mantra",
-      "description": "A curated collection of various devotional songs and prayers, performed by devotees to praise the Almighty and seek blessings.",
-      "startDate": "2026-12-04T06:00:00",
-      "endDate": "2026-12-04T06:20:00",
-      "showTime": "06:00:00",
-      "endTime": "06:20:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9735609763cd753038617e8cf06ca1dc.jpg"
-    },
-    {
-      "serverDate": "2026-12-04",
-      "showName": "Aarti From Maa Vaishno Devi Darbar",
-      "description": "Hindu priests perform ceremonial rituals as an act of worship and devotion amidst sacred chants at the shrine of Maa Vaishno Devi, seeking divine blessings for a fulfilled life.",
-      "startDate": "2026-12-04T06:20:00",
-      "endDate": "2026-12-04T08:00:00",
-      "showTime": "06:20:00",
-      "endTime": "08:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/258947e9dc60a0a6998f035c454e840a.jpg"
-    },
-    {
-      "serverDate": "2026-12-04",
-      "showName": "Back to Back Songs",
-      "description": "A comprehensive compilation of some of the most popular and foot-tapping songs and compositions is played back to back to entertain the audience.",
-      "startDate": "2026-12-04T08:00:00",
-      "endDate": "2026-12-04T09:00:00",
-      "showTime": "08:00:00",
-      "endTime": "09:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bea5bab5cac2745a26cc8db8f83718b6.jpg"
-    },
-    {
-      "serverDate": "2026-12-04",
-      "showName": "Assi Haan Star",
-      "description": "A collection of songs by Punjabi singers, artists and musicians accompanied by dubbed video clips of people lip-syncing to the lyrics.",
-      "startDate": "2026-12-04T09:00:00",
-      "endDate": "2026-12-04T10:00:00",
-      "showTime": "09:00:00",
-      "endTime": "10:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/77b2cf451ecf8970eb23c5df54f22afb.jpg"
-    },
-    {
-      "serverDate": "2026-12-04",
-      "showName": "Back to Back Songs",
-      "description": "A comprehensive compilation of some of the most popular and foot-tapping songs and compositions is played back to back to entertain the audience.",
-      "startDate": "2026-12-04T10:00:00",
-      "endDate": "2026-12-04T11:00:00",
-      "showTime": "10:00:00",
-      "endTime": "11:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bea5bab5cac2745a26cc8db8f83718b6.jpg"
-    },
-    {
-      "serverDate": "2026-12-04",
-      "showName": "Back to Back Songs",
-      "description": "A comprehensive compilation of some of the most popular and foot-tapping songs and compositions is played back to back to entertain the audience.",
-      "startDate": "2026-12-04T11:00:00",
-      "endDate": "2026-12-04T12:00:00",
-      "showTime": "11:00:00",
-      "endTime": "12:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bea5bab5cac2745a26cc8db8f83718b6.jpg"
-    },
-    {
-      "serverDate": "2026-12-04",
-      "showName": "Gol Gappe",
-      "description": "Due to a cross connection, three friends who own a fast-food restaurant get a ransom call from an infamous don. However, hilarity ensues when they decide to demand a double ransom.",
-      "startDate": "2026-12-04T12:00:00",
-      "endDate": "2026-12-04T15:00:00",
-      "showTime": "12:00:00",
-      "endTime": "15:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/79b9c6547f519a15d5f45b1a5b2b597b.jpg"
-    },
-    {
-      "serverDate": "2026-12-04",
-      "showName": "Back to Back Songs",
-      "description": "A comprehensive compilation of some of the most popular and foot-tapping songs and compositions is played back to back to entertain the audience.",
-      "startDate": "2026-12-04T15:00:00",
-      "endDate": "2026-12-04T17:00:00",
-      "showTime": "15:00:00",
-      "endTime": "17:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bea5bab5cac2745a26cc8db8f83718b6.jpg"
-    },
-    {
-      "serverDate": "2026-12-04",
-      "showName": "Shinda Shinda No Papa",
-      "description": "To correct his son's unruly and spoiled behaviour, a father brings him from Canada to India so he can learn manners and respect the old-school way.",
-      "startDate": "2026-12-04T17:00:00",
-      "endDate": "2026-12-04T20:00:00",
-      "showTime": "17:00:00",
-      "endTime": "20:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c75f1903ad97ac1392de5c01518b36c3.jpg"
-    },
-    {
-      "serverDate": "2026-12-04",
-      "showName": "Back to Back Songs",
-      "description": "A comprehensive compilation of some of the most popular and foot-tapping songs and compositions is played back to back to entertain the audience.",
-      "startDate": "2026-12-04T20:00:00",
-      "endDate": "2026-12-04T21:00:00",
-      "showTime": "20:00:00",
-      "endTime": "21:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bea5bab5cac2745a26cc8db8f83718b6.jpg"
-    },
-    {
-      "serverDate": "2026-12-04",
-      "showName": "Har Har Mahadev",
-      "description": "Lord Shiva, an ascetic, and Goddess Shakti create the cosmos together. They separate for creation's sake, but reunite when she is reborn as Goddess Parvati.",
-      "startDate": "2026-12-04T21:00:00",
-      "endDate": "2026-12-04T23:59:59",
-      "showTime": "21:00:00",
-      "endTime": "23:59:59",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b250e8523882ab01a1fd080048535000.jpg"
-    },
-    {
       "serverDate": "2026-12-05",
       "showName": "Har Har Mahadev",
       "description": "Lord Shiva, an ascetic, and Goddess Shakti create the cosmos together. They separate for creation's sake, but reunite when she is reborn as Goddess Parvati.",
@@ -1249,6 +1095,160 @@
       "endTime": "23:59:59",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b250e8523882ab01a1fd080048535000.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Har Har Mahadev",
+      "description": "Lord Shiva, an ascetic, and Goddess Shakti create the cosmos together. They separate for creation's sake, but reunite when she is reborn as Goddess Parvati.",
+      "startDate": "2026-12-12T00:00:00",
+      "endDate": "2026-12-12T03:45:00",
+      "showTime": "00:00:00",
+      "endTime": "03:45:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b250e8523882ab01a1fd080048535000.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Paath Shri Sukhmani Sahib",
+      "description": "Paath Shri Sukhmani Sahib",
+      "startDate": "2026-12-12T03:45:00",
+      "endDate": "2026-12-12T05:00:00",
+      "showTime": "03:45:00",
+      "endTime": "05:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e8d42aea5c2eeac93d0999888ad39eb7.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Sarab Sanjhi Gurbani",
+      "description": "A curated compilation of Sikh religious and sacred songs, performed in devotion to praising the Almighty, is played back to back.",
+      "startDate": "2026-12-12T05:00:00",
+      "endDate": "2026-12-12T06:00:00",
+      "showTime": "05:00:00",
+      "endTime": "06:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3395234dccbdcbb7a95a3c1d4ae70b61.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Devotional Songs / Mantra",
+      "description": "A curated collection of various devotional songs and prayers, performed by devotees to praise the Almighty and seek blessings.",
+      "startDate": "2026-12-12T06:00:00",
+      "endDate": "2026-12-12T06:20:00",
+      "showTime": "06:00:00",
+      "endTime": "06:20:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9735609763cd753038617e8cf06ca1dc.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Aarti From Maa Vaishno Devi Darbar",
+      "description": "Hindu priests perform ceremonial rituals as an act of worship and devotion amidst sacred chants at the shrine of Maa Vaishno Devi, seeking divine blessings for a fulfilled life.",
+      "startDate": "2026-12-12T06:20:00",
+      "endDate": "2026-12-12T08:00:00",
+      "showTime": "06:20:00",
+      "endTime": "08:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/258947e9dc60a0a6998f035c454e840a.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Back to Back Songs",
+      "description": "A comprehensive compilation of some of the most popular and foot-tapping songs and compositions is played back to back to entertain the audience.",
+      "startDate": "2026-12-12T08:00:00",
+      "endDate": "2026-12-12T09:00:00",
+      "showTime": "08:00:00",
+      "endTime": "09:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bea5bab5cac2745a26cc8db8f83718b6.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Assi Haan Star",
+      "description": "A collection of songs by Punjabi singers, artists and musicians accompanied by dubbed video clips of people lip-syncing to the lyrics.",
+      "startDate": "2026-12-12T09:00:00",
+      "endDate": "2026-12-12T10:00:00",
+      "showTime": "09:00:00",
+      "endTime": "10:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/77b2cf451ecf8970eb23c5df54f22afb.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Back to Back Songs",
+      "description": "A comprehensive compilation of some of the most popular and foot-tapping songs and compositions is played back to back to entertain the audience.",
+      "startDate": "2026-12-12T10:00:00",
+      "endDate": "2026-12-12T11:00:00",
+      "showTime": "10:00:00",
+      "endTime": "11:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bea5bab5cac2745a26cc8db8f83718b6.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Back to Back Songs",
+      "description": "A comprehensive compilation of some of the most popular and foot-tapping songs and compositions is played back to back to entertain the audience.",
+      "startDate": "2026-12-12T11:00:00",
+      "endDate": "2026-12-12T12:00:00",
+      "showTime": "11:00:00",
+      "endTime": "12:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bea5bab5cac2745a26cc8db8f83718b6.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Shaadaa",
+      "description": "Chadta's parents desperately want him to get married and are relieved when he finally meets a girl. However, things take a turn when the girl says she does not believe in marriage.",
+      "startDate": "2026-12-12T12:00:00",
+      "endDate": "2026-12-12T15:00:00",
+      "showTime": "12:00:00",
+      "endTime": "15:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ddc80b3464b17c132bedb08ab972914b.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Back to Back Songs",
+      "description": "A comprehensive compilation of some of the most popular and foot-tapping songs and compositions is played back to back to entertain the audience.",
+      "startDate": "2026-12-12T15:00:00",
+      "endDate": "2026-12-12T17:00:00",
+      "showTime": "15:00:00",
+      "endTime": "17:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bea5bab5cac2745a26cc8db8f83718b6.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Nikka Zaildar 3",
+      "description": "Nikka's life takes a hilarious turn when his grandfather, who is a miser, dies after being pickpocketed and his soul enters Nikka's body.",
+      "startDate": "2026-12-12T17:00:00",
+      "endDate": "2026-12-12T20:00:00",
+      "showTime": "17:00:00",
+      "endTime": "20:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/012e686ac19a7f20b59de0f0a7c80581.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Back to Back Songs",
+      "description": "A comprehensive compilation of some of the most popular and foot-tapping songs and compositions is played back to back to entertain the audience.",
+      "startDate": "2026-12-12T20:00:00",
+      "endDate": "2026-12-12T21:00:00",
+      "showTime": "20:00:00",
+      "endTime": "21:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bea5bab5cac2745a26cc8db8f83718b6.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Canteeni Mandeer",
+      "description": "In various colleges, the presenter hosts fun cultural events and activities for youths that showcase their diversity and talent.",
+      "startDate": "2026-12-12T21:00:00",
+      "endDate": "2026-12-12T23:59:59",
+      "showTime": "21:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e782d38eaffc69f7cb4bc806dd7a42be.jpg"
     }
   ]
 }
