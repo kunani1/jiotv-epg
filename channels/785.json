@@ -8,6 +8,94 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/ColorsSuper.png",
   "programs": [
     {
+      "serverDate": "2026-12-06",
+      "showName": "Moorkha",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-06T00:00:00",
+      "endDate": "2026-12-06T03:00:00",
+      "showTime": "00:00:00",
+      "endTime": "03:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/921e262fb3fe2d2ede4aadc67741a0d2.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "Geetha Bangle Store",
+      "description": "Geetha leads a simple life with her mother who makes her living selling bangles. However, after she falls in love with a man, Veera, she realises that she cannot be with him due to their families.",
+      "startDate": "2026-12-06T03:00:00",
+      "endDate": "2026-12-06T06:00:00",
+      "showTime": "03:00:00",
+      "endTime": "06:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/eb21200883a926ba1427687dd00972f4.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "Maryade Ramanna",
+      "description": "With the hope of beginning anew, a man returns to his village to sell a piece of his land. On the way, he falls in love with a young woman, only to find out later that her parents want him dead.",
+      "startDate": "2026-12-06T06:00:00",
+      "endDate": "2026-12-06T09:00:00",
+      "showTime": "06:00:00",
+      "endTime": "09:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8b88afb76d0c31e8941e3b0bf19e854e.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "Mungaru Male 2",
+      "description": "Preetham, the son of Suryakanth, a millionaire, is driven by excitement and easily gets bored when it comes to relationships. He understands love after he meets Nandini.",
+      "startDate": "2026-12-06T09:00:00",
+      "endDate": "2026-12-06T12:00:00",
+      "showTime": "09:00:00",
+      "endTime": "12:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cfb147e0da7831ee30ae0090dac16532.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "Balaga",
+      "description": "A young man in severe debt believes that the only way to pay it off is through the dowry from his impending marriage. However, the death of his grandfather puts his plan on hold.",
+      "startDate": "2026-12-06T12:00:00",
+      "endDate": "2026-12-06T15:00:00",
+      "showTime": "12:00:00",
+      "endTime": "15:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ebd9e40ece9a4c4789493614eddc3d70.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "Hettavara Kanasu",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-06T15:00:00",
+      "endDate": "2026-12-06T18:00:00",
+      "showTime": "15:00:00",
+      "endTime": "18:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b037cd407cd9f2fb5863be7800ee490d.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "Maha Purusha",
+      "description": "A man's helpful nature causes a rift in his domestic life when his wife questions his motives and raises doubts over his honesty.",
+      "startDate": "2026-12-06T18:00:00",
+      "endDate": "2026-12-06T21:00:00",
+      "showTime": "18:00:00",
+      "endTime": "21:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a339781e152275199c3e02601ec90558.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "Neer Dose",
+      "description": "A retired government worker, a van driver, a sex worker and the owner of a milk stall lead an odd friendship as they try to navigate through their lives.",
+      "startDate": "2026-12-06T21:00:00",
+      "endDate": "2026-12-06T23:59:59",
+      "showTime": "21:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ef62e45bbd566bcdd2376c6c0588c7c4.jpg"
+    },
+    {
       "serverDate": "2026-12-07",
       "showName": "Sneha",
       "description": "Murali saves Lakshmi from an abusive marriage and shelters her at his house. However, all hell breaks loose when Murali's girlfriend finds out about their living situation.",

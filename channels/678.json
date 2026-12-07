@@ -8,6 +8,116 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/Udaya_Movies.png",
   "programs": [
     {
+      "serverDate": "2026-12-06",
+      "showName": "Makkala Rajya",
+      "description": "A scientist takes the children from their kingdom on an adventure to another unknown planet, leading to the formation of a children's democratic republic.",
+      "startDate": "2026-12-06T00:00:00",
+      "endDate": "2026-12-06T03:00:00",
+      "showTime": "00:00:00",
+      "endTime": "03:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/758419032ba3438face820101cc5c534.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "Sthree",
+      "description": "A single mother raises her daughter while facing injustice from society. However, things take a turn when her husband returns after 25 years.",
+      "startDate": "2026-12-06T03:00:00",
+      "endDate": "2026-12-06T06:00:00",
+      "showTime": "03:00:00",
+      "endTime": "06:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/407b9ef94b9355ca76c33a7ccf6e411d.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "Movie Filler",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-06T06:00:00",
+      "endDate": "2026-12-06T06:30:00",
+      "showTime": "06:00:00",
+      "endTime": "06:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3b0d83256b08203921aee9b4c3bb2d5.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "The Lord's Challenge",
+      "description": "Joshua Daniel of Laymen's Evangelical Fellowship reads biblical passages, explains their significance and encourages devotees to have a personal relationship with the Almighty.",
+      "startDate": "2026-12-06T06:30:00",
+      "endDate": "2026-12-06T07:00:00",
+      "showTime": "06:30:00",
+      "endTime": "07:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d7b64fb82992d34dbc823cadc4e87e92.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "Lady Police",
+      "description": "A competent policewoman strives to maintain peace and order in society. However, when she is handed over the case of a village girl who commits suicide, she decides to find the truth behind her death.",
+      "startDate": "2026-12-06T07:00:00",
+      "endDate": "2026-12-06T10:00:00",
+      "showTime": "07:00:00",
+      "endTime": "10:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2ab5b2c454089581e23c49c90f310565.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "Aatagara",
+      "description": "Ten strangers are invited to an isolated island for a reality show, only to find themselves being killed one by one. With no one to trust, they must uncover the murderer to survive.",
+      "startDate": "2026-12-06T10:00:00",
+      "endDate": "2026-12-06T13:00:00",
+      "showTime": "10:00:00",
+      "endTime": "13:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a29c331e182eedea4ea7df0b32a15a96.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "Nandi",
+      "description": "Intending to start a new life, a dreaded murderer joins a law college to complete his graduation. However, his past returns to haunt him as he embarks on a path towards reformation.",
+      "startDate": "2026-12-06T13:00:00",
+      "endDate": "2026-12-06T16:00:00",
+      "showTime": "13:00:00",
+      "endTime": "16:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/34e7845366d5d5c6147fbda06c786a20.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "Vande Mataram",
+      "description": "Gayathri, a police officer, is entrusted with the responsibility of eliminating terrorists. When her younger brother is lured into terrorism, she has to overcome personal loss and save the country.",
+      "startDate": "2026-12-06T16:00:00",
+      "endDate": "2026-12-06T19:00:00",
+      "showTime": "16:00:00",
+      "endTime": "19:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c0d92db5c292b1603f1ca431149949a5.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "Ravimama",
+      "description": "Ravi, a young individual, murders his brother-in-law after learning of his evil reason behind tying the knot with his sister.",
+      "startDate": "2026-12-06T19:00:00",
+      "endDate": "2026-12-06T22:00:00",
+      "showTime": "19:00:00",
+      "endTime": "22:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a7a82774b5900e8cb1630f614d2d1341.jpg"
+    },
+    {
+      "serverDate": "2026-12-06",
+      "showName": "Ranatantra",
+      "description": "A couple from diverse economic background elopes, as the girl's father opposes their relationship. However, things go awry when they arrive at a remote island in a secluded house and the woman feels a spectral presence.",
+      "startDate": "2026-12-06T22:00:00",
+      "endDate": "2026-12-06T23:59:59",
+      "showTime": "22:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c5bd69b1dee3274046f148540379593f.jpg"
+    },
+    {
       "serverDate": "2026-12-07",
       "showName": "Galaate Maduve",
       "description": "Bringing the best in cinema.",
@@ -224,8 +334,8 @@
       "endDate": "2026-12-08T23:59:59",
       "showTime": "22:00:00",
       "endTime": "23:59:59",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/439afde57386cfe35ef7a0604dd5e652.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -669,69 +779,91 @@
     },
     {
       "serverDate": "2026-12-13",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Movie Filler",
+      "description": "Bringing the best in television.",
       "startDate": "2026-12-13T06:00:00",
-      "endDate": "2026-12-13T09:00:00",
+      "endDate": "2026-12-13T06:30:00",
       "showTime": "06:00:00",
-      "endTime": "09:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "endTime": "06:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3b0d83256b08203921aee9b4c3bb2d5.jpg"
     },
     {
       "serverDate": "2026-12-13",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-13T09:00:00",
-      "endDate": "2026-12-13T12:00:00",
-      "showTime": "09:00:00",
-      "endTime": "12:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "showName": "The Lord's Challenge",
+      "description": "Joshua Daniel of Laymen's Evangelical Fellowship reads biblical passages, explains their significance and encourages devotees to have a personal relationship with the Almighty.",
+      "startDate": "2026-12-13T06:30:00",
+      "endDate": "2026-12-13T07:00:00",
+      "showTime": "06:30:00",
+      "endTime": "07:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d7b64fb82992d34dbc823cadc4e87e92.jpg"
     },
     {
       "serverDate": "2026-12-13",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-13T12:00:00",
-      "endDate": "2026-12-13T15:00:00",
-      "showTime": "12:00:00",
-      "endTime": "15:00:00",
+      "showName": "Shailoo",
+      "description": "Manja is imprisoned, while his lover, Shyloo, is engaged to be married to another man. While he strives to get out of prison and marry his lover, he faces numerous challenges.",
+      "startDate": "2026-12-13T07:00:00",
+      "endDate": "2026-12-13T10:00:00",
+      "showTime": "07:00:00",
+      "endTime": "10:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b8afc633f23f0dc3229ef0858e57744f.jpg"
     },
     {
       "serverDate": "2026-12-13",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-13T15:00:00",
-      "endDate": "2026-12-13T18:00:00",
-      "showTime": "15:00:00",
-      "endTime": "18:00:00",
+      "showName": "Kitturina Huli",
+      "description": "When Vijay falls for Bharathi, an admirable college student who fights for justice, he gets transformed. However, their families, who have a history of rivalry between them, create obstacles for them.",
+      "startDate": "2026-12-13T10:00:00",
+      "endDate": "2026-12-13T13:00:00",
+      "showTime": "10:00:00",
+      "endTime": "13:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3fab9a57383a5637f0c5fb2229024fa7.jpg"
     },
     {
       "serverDate": "2026-12-13",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-13T18:00:00",
-      "endDate": "2026-12-13T21:00:00",
-      "showTime": "18:00:00",
-      "endTime": "21:00:00",
+      "showName": "Dhruva",
+      "description": "Dhruva, a college student, lives with his mother and sister. During the college elections, he locks horns with powerful politicians and unleashes violence.",
+      "startDate": "2026-12-13T13:00:00",
+      "endDate": "2026-12-13T16:00:00",
+      "showTime": "13:00:00",
+      "endTime": "16:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/62003cad28a22051ee21c7cd351acf5e.jpg"
     },
     {
       "serverDate": "2026-12-13",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-13T21:00:00",
+      "showName": "Gokula Krishna",
+      "description": "Gokula falls in love with Aishwarya, his colleague and a widow. However, he must change her family's views on widow remarriage in order to marry her.",
+      "startDate": "2026-12-13T16:00:00",
+      "endDate": "2026-12-13T19:00:00",
+      "showTime": "16:00:00",
+      "endTime": "19:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5f825f744f49c78f7dae3d29c9ae1654.jpg"
+    },
+    {
+      "serverDate": "2026-12-13",
+      "showName": "Mythri",
+      "description": "Siddarama is one step away from winning a sum of INR one crore in a game show hosted by his favourite actor Puneeth Rajkumar. However, scientist Mahadev Godke attempts to ruin his plans.",
+      "startDate": "2026-12-13T19:00:00",
+      "endDate": "2026-12-13T22:00:00",
+      "showTime": "19:00:00",
+      "endTime": "22:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/546de3aef404ee63546225cc543752a6.jpg"
+    },
+    {
+      "serverDate": "2026-12-13",
+      "showName": "Jimmy Gallu",
+      "description": "After losing her parents in an accident at a young age, Sudha is adopted by her father's friend. She becomes a lawyer and takes up a special interest in a case that involves Jimmy, a do-gooder.",
+      "startDate": "2026-12-13T22:00:00",
       "endDate": "2026-12-13T23:59:59",
-      "showTime": "21:00:00",
+      "showTime": "22:00:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bbb3f86e4d46075d807a275cb811032b.jpg"
     }
   ]
 }
