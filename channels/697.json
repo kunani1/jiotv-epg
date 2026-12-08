@@ -8,235 +8,26 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/SonyAATH.png",
   "programs": [
     {
-      "serverDate": "2026-12-06",
-      "showName": "Randhuni Na Kanduni",
-      "description": "Randhuni Na Kanduni",
-      "startDate": "2026-12-06T00:00:00",
-      "endDate": "2026-12-06T00:30:00",
-      "showTime": "00:00:00",
-      "endTime": "00:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/10be9fbd0c2d7b1c0c17173bcad96060.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Crime Patrol Satark (Bangla)",
-      "description": "Crime Patrol attempts to look at the signs, the signals that are always there before these mindless crimes are committed.",
-      "startDate": "2026-12-06T00:30:00",
-      "endDate": "2026-12-06T01:00:00",
-      "showTime": "00:30:00",
-      "endTime": "01:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2e1865b65c1ad5211ba7309d2249668f.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "CID (Bangla)",
-      "description": "Gambler Siddharth is murdered in a bungalow. As Ranbir, Pritam and Vikrant claim losses, cops probe red dye on the body and motive.",
-      "startDate": "2026-12-06T01:00:00",
-      "endDate": "2026-12-06T02:00:00",
-      "showTime": "01:00:00",
-      "endTime": "02:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/607881e41fdf31b0d30ba110bf643de9.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Crime Patrol Satark (Bangla)",
-      "description": "Crime Patrol attempts to look at the signs, the signals that are always there before these mindless crimes are committed.",
-      "startDate": "2026-12-06T02:00:00",
-      "endDate": "2026-12-06T04:00:00",
-      "showTime": "02:00:00",
-      "endTime": "04:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b112f1b93569d038d238055534d69000.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Nut Boltu",
-      "description": "Good friends Nut and Boltu, two 10-year-old boys, get involved in many comical adventures where they use their intelligence to outwit many criminals.",
-      "startDate": "2026-12-06T04:00:00",
-      "endDate": "2026-12-06T05:00:00",
-      "showTime": "04:00:00",
-      "endTime": "05:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2435d32e573ec26ade94f771b7c0d5cf.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Crime Patrol Dial 100 - Bangla",
-      "description": "Riya is brutally murdered at home by those she trusted. The case centers on an extra-marital affair.",
-      "startDate": "2026-12-06T05:00:00",
-      "endDate": "2026-12-06T08:00:00",
-      "showTime": "05:00:00",
-      "endTime": "08:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8fd296b2047149160495ebde1c2ccf9c.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Gopal Bhar",
-      "description": "Montri decides to start a scam business that promises to send people to the moon. Will his plan be a success?",
-      "startDate": "2026-12-06T08:00:00",
-      "endDate": "2026-12-06T09:00:00",
-      "showTime": "08:00:00",
-      "endTime": "09:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f99aa23da929b058cab0b7d17a0ccb3a.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Gopal Bhar",
-      "description": "Montri thinks of a way to take advantage of people's greed and make some side income. Can Gopal stop him?",
-      "startDate": "2026-12-06T09:00:00",
-      "endDate": "2026-12-06T10:00:00",
-      "showTime": "09:00:00",
-      "endTime": "10:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9f7aa16b27ca445bb551efbedc1167f2.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Gopal Bhar",
-      "description": "The kingdom is facing a shortage of water. Will Gopal and Maharaj find a solution?",
-      "startDate": "2026-12-06T10:00:00",
-      "endDate": "2026-12-06T11:00:00",
-      "showTime": "10:00:00",
-      "endTime": "11:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1fcbbfb770cbe88e4f6f44bdedcfbd33.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Gopal Bhar",
-      "description": "Montri thinks of a way to take advantage of people's greed and make some side income. Can Gopal stop him?",
-      "startDate": "2026-12-06T11:00:00",
-      "endDate": "2026-12-06T11:30:00",
-      "showTime": "11:00:00",
-      "endTime": "11:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9f7aa16b27ca445bb551efbedc1167f2.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Amader Thakurmar Jhuli",
-      "description": "An elderly lady enthrals a congregation of children with fantastic tales of the mysterious, the divine and the vices and virtues committed by the many motivations of the human spirit.",
-      "startDate": "2026-12-06T11:30:00",
-      "endDate": "2026-12-06T12:00:00",
-      "showTime": "11:30:00",
-      "endTime": "12:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3906f09717204af92792fed6eff2e0ae.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Dear 90's",
-      "description": "Shankha finally joins Aparajita’s school, leaving her shocked to find him among her classmates.",
-      "startDate": "2026-12-06T12:00:00",
-      "endDate": "2026-12-06T13:00:00",
-      "showTime": "12:00:00",
-      "endTime": "13:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d47f8ab129618bb655e82925d6fbcbee.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Raandhuni Na Kaanduni\t",
-      "description": "The finalists return to the kitchen for one last challenge, cooking to impress the mentors and win the trophy. Which pair will triumph?",
-      "startDate": "2026-12-06T13:00:00",
-      "endDate": "2026-12-06T16:00:00",
-      "showTime": "13:00:00",
-      "endTime": "16:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f0f0f4dc954494a0c91a6edbab41627d.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Gopal Bhar",
-      "description": "The kingdom is facing a shortage of water. Will Gopal and Maharaj find a solution?",
-      "startDate": "2026-12-06T16:00:00",
-      "endDate": "2026-12-06T17:00:00",
-      "showTime": "16:00:00",
-      "endTime": "17:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1fcbbfb770cbe88e4f6f44bdedcfbd33.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Bade Achhe Lagte Hai",
-      "description": "Ram and Priya's arranged marriage faces familial pressures and early conflicts. They struggle to adapt to each other's contrasting lifestyles and cultural expectations.",
-      "startDate": "2026-12-06T17:00:00",
-      "endDate": "2026-12-06T18:00:00",
-      "showTime": "17:00:00",
-      "endTime": "18:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b9efdbccd09b07b540802d75f4d7e2b0.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Kailasher Mahagatha",
-      "description": "Karkati's boon turns into a disaster as her endless hunger grows uncontrollable. Can Earth be saved from her wrath?",
-      "startDate": "2026-12-06T18:00:00",
-      "endDate": "2026-12-06T19:00:00",
-      "showTime": "18:00:00",
-      "endTime": "19:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83b06fc38f26955fd7614bf3df2fc54a.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Bhoot Ginni Jilipilata From 1942",
-      "description": "Jilipilata spies on Avani, suspecting her childhood friend married her husband, while the terrified family seeks a way to banish the spirit.",
-      "startDate": "2026-12-06T19:00:00",
-      "endDate": "2026-12-06T20:00:00",
-      "showTime": "19:00:00",
-      "endTime": "20:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2247007df59ed307eea63e8513a94b06.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Bagheera",
-      "description": "In a lawless land plagued by injustice and corruption, a police officer becomes a vigilante, protecting the innocent and punishing the guilty.",
-      "startDate": "2026-12-06T20:00:00",
-      "endDate": "2026-12-06T23:00:00",
-      "showTime": "20:00:00",
-      "endTime": "23:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cf955994aa0465a10c6ce10432edd0da.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Raandhuni Na Kaanduni\t",
-      "description": "The finalists return to the kitchen for one last challenge, cooking to impress the mentors and win the trophy. Which pair will triumph?",
-      "startDate": "2026-12-06T23:00:00",
-      "endDate": "2026-12-06T23:59:59",
-      "showTime": "23:00:00",
-      "endTime": "23:59:59",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f0f0f4dc954494a0c91a6edbab41627d.jpg"
-    },
-    {
       "serverDate": "2026-12-07",
-      "showName": "Randhuni Na Kanduni",
-      "description": "Randhuni Na Kanduni",
+      "showName": "Raandhuni Na Kaanduni\t",
+      "description": "Heartfelt messages from their mothers and a challenging Shahi Gajarer Laddoo task make for an emotional and delicious day in the kitchen.",
       "startDate": "2026-12-07T00:00:00",
       "endDate": "2026-12-07T00:30:00",
       "showTime": "00:00:00",
       "endTime": "00:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/10be9fbd0c2d7b1c0c17173bcad96060.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8169e0e004e00983b7ef93d4e5950332.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Crime Patrol",
-      "description": "The host presents dramatised re-enactments of real-life crime cases that revolve around harassment, kidnapping and murder.",
+      "showName": "Crime Patrol Satark (Bangla)",
+      "description": "Crime Patrol attempts to look at the signs, the signals that are always there before these mindless crimes are committed.",
       "startDate": "2026-12-07T00:30:00",
       "endDate": "2026-12-07T01:00:00",
       "showTime": "00:30:00",
       "endTime": "01:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fd080cd4aa45adfe06ea36bee86b0afb.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9ff153a11324a15971c6125f98a01f9c.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -251,14 +42,14 @@
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Crime Patrol",
-      "description": "The host presents dramatised re-enactments of real-life crime cases that revolve around harassment, kidnapping and murder.",
+      "showName": "Crime Patrol Satark (Bangla)",
+      "description": "Crime Patrol examines the signs and signals that warn of crime before it happens, then haunt us after it is committed.",
       "startDate": "2026-12-07T02:00:00",
       "endDate": "2026-12-07T04:00:00",
       "showTime": "02:00:00",
       "endTime": "04:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fd080cd4aa45adfe06ea36bee86b0afb.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ebc6d397cf7f748f00a8a757a6f72e5b.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -285,68 +76,68 @@
     {
       "serverDate": "2026-12-07",
       "showName": "Gopal Bhar",
-      "description": "Gopal Bhar is appointed as a jester in Raja Krishnachandra's court in medieval Bengal. His wit and humour are well-known in the region and his exploits always have a significant social message.",
+      "description": "Montri decides to start a scam business that promises to send people to the moon. Will his plan be a success?",
       "startDate": "2026-12-07T08:00:00",
       "endDate": "2026-12-07T09:00:00",
       "showTime": "08:00:00",
       "endTime": "09:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dafbbcb55c707bd3042702d5dfe94c62.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f99aa23da929b058cab0b7d17a0ccb3a.jpg"
     },
     {
       "serverDate": "2026-12-07",
       "showName": "Gopal Bhar",
-      "description": "Gopal Bhar is appointed as a jester in Raja Krishnachandra's court in medieval Bengal. His wit and humour are well-known in the region and his exploits always have a significant social message.",
+      "description": "Montri thinks of a way to take advantage of people's greed and make some side income. Can Gopal stop him?",
       "startDate": "2026-12-07T09:00:00",
       "endDate": "2026-12-07T10:00:00",
       "showTime": "09:00:00",
       "endTime": "10:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dafbbcb55c707bd3042702d5dfe94c62.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9f7aa16b27ca445bb551efbedc1167f2.jpg"
     },
     {
       "serverDate": "2026-12-07",
       "showName": "Gopal Bhar",
-      "description": "Gopal Bhar is appointed as a jester in Raja Krishnachandra's court in medieval Bengal. His wit and humour are well-known in the region and his exploits always have a significant social message.",
+      "description": "The kingdom is facing a shortage of water. Will Gopal and Maharaj find a solution?",
       "startDate": "2026-12-07T10:00:00",
       "endDate": "2026-12-07T11:00:00",
       "showTime": "10:00:00",
       "endTime": "11:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dafbbcb55c707bd3042702d5dfe94c62.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1fcbbfb770cbe88e4f6f44bdedcfbd33.jpg"
     },
     {
       "serverDate": "2026-12-07",
       "showName": "Gopal Bhar",
-      "description": "Gopal Bhar is appointed as a jester in Raja Krishnachandra's court in medieval Bengal. His wit and humour are well-known in the region and his exploits always have a significant social message.",
+      "description": "Maharaj decides to go on a tour but worries about who will look after the kingdom in his absence. Gopal has a solution. Will Maharaj agree?",
       "startDate": "2026-12-07T11:00:00",
       "endDate": "2026-12-07T11:30:00",
       "showTime": "11:00:00",
       "endTime": "11:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dafbbcb55c707bd3042702d5dfe94c62.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b7df86f6489529a423161d6b7b9ceaaf.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Hastinapur",
-      "description": "Hastinapur",
+      "showName": "Hastinapurer Beer",
+      "description": "Duryodhan's deceit leads the Pandavas into a deadly forest, where a fierce Pichhach attack puts their lives at risk.",
       "startDate": "2026-12-07T11:30:00",
       "endDate": "2026-12-07T12:00:00",
       "showTime": "11:30:00",
       "endTime": "12:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b95135a0d5f469d8bc3027e4fd02ac6e.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/87e56b2378ec1c979903ec4738e244a4.jpg"
     },
     {
       "serverDate": "2026-12-07",
       "showName": "Gopal Bhar",
-      "description": "Gopal Bhar is appointed as a jester in Raja Krishnachandra's court in medieval Bengal. His wit and humour are well-known in the region and his exploits always have a significant social message.",
+      "description": "The kingdom is facing a shortage of water. Will Gopal and Maharaj find a solution?",
       "startDate": "2026-12-07T12:00:00",
       "endDate": "2026-12-07T13:00:00",
       "showTime": "12:00:00",
       "endTime": "13:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dafbbcb55c707bd3042702d5dfe94c62.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1fcbbfb770cbe88e4f6f44bdedcfbd33.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -362,13 +153,13 @@
     {
       "serverDate": "2026-12-07",
       "showName": "Gopal Bhar",
-      "description": "Gopal Bhar is appointed as a jester in Raja Krishnachandra's court in medieval Bengal. His wit and humour are well-known in the region and his exploits always have a significant social message.",
+      "description": "Maharaj decides to go on a tour but worries about who will look after the kingdom in his absence. Gopal has a solution. Will Maharaj agree?",
       "startDate": "2026-12-07T16:00:00",
       "endDate": "2026-12-07T17:00:00",
       "showTime": "16:00:00",
       "endTime": "17:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dafbbcb55c707bd3042702d5dfe94c62.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b7df86f6489529a423161d6b7b9ceaaf.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -384,90 +175,90 @@
     {
       "serverDate": "2026-12-07",
       "showName": "Kailasher Mahagatha",
-      "description": "Amidst divine challenges, Lord Shiva and Goddess Parvati navigate love, sacrifice, and family bonds alongside their sons, Lord Ganesha and Lord Kartikeya.",
+      "description": "Lord Ganesh saves the villagers, while Visuchika realizes her mistake and repents. Will Ganesh forgive her, or will she face his wrath?",
       "startDate": "2026-12-07T18:00:00",
       "endDate": "2026-12-07T18:30:00",
       "showTime": "18:00:00",
       "endTime": "18:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0903104c4652c149e3f72eac4080c93b.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b5912a4ba4efa368840b751ea3ba7241.jpg"
     },
     {
       "serverDate": "2026-12-07",
       "showName": "Bhoot Ginni Jilipilata From 1942",
-      "description": "Jilipilata, a 1942 child spectre, seeks her spouse in a modern household. Consequently, her archaic norms clash with contemporary family life.",
+      "description": "Jilipilata spies on Avani, suspecting her childhood friend married her husband, while the terrified family seeks a way to banish the spirit.",
       "startDate": "2026-12-07T18:30:00",
       "endDate": "2026-12-07T19:00:00",
       "showTime": "18:30:00",
       "endTime": "19:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5859fba59efcbc002ca646532ba13123.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2247007df59ed307eea63e8513a94b06.jpg"
     },
     {
       "serverDate": "2026-12-07",
       "showName": "Dear 90's",
-      "description": "A mother revisits her 1990s school days, recalling innocent first love, cherished friendships and unforgettable childhood memories from a simpler era.",
+      "description": "Aparajita’s family meets the headmaster to find out who sent the love letter to Aparajita, determined to catch the culprit. Will he be caught?",
       "startDate": "2026-12-07T19:00:00",
       "endDate": "2026-12-07T19:30:00",
       "showTime": "19:00:00",
       "endTime": "19:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7643a3d74f9fed41d1dd5496229d462f.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/552e62211766b4dd12a695ee67534383.jpg"
     },
     {
       "serverDate": "2026-12-07",
       "showName": "Hastinapurer Beer",
-      "description": "Hastinapurer Beer",
+      "description": "Ashwathama is punished for leaving the Gurukul as Duryodhan tries to turn him against the Pandavas.",
       "startDate": "2026-12-07T19:30:00",
       "endDate": "2026-12-07T20:30:00",
       "showTime": "19:30:00",
       "endTime": "20:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/10118b513d1e4824d66be69e7511ffbc.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/073b23470ba8685de985a38558d685f4.jpg"
     },
     {
       "serverDate": "2026-12-07",
       "showName": "Bhoot Ginni Jilipilata From 1942",
-      "description": "Jilipilata, a 1942 child spectre, seeks her spouse in a modern household. Consequently, her archaic norms clash with contemporary family life.",
+      "description": "Jilipilata grows suspicious of Chandmohan’s explanation about his second wife and decides to confront her to uncover the truth.",
       "startDate": "2026-12-07T20:30:00",
       "endDate": "2026-12-07T21:00:00",
       "showTime": "20:30:00",
       "endTime": "21:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5859fba59efcbc002ca646532ba13123.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b731b48e3989703ef3b0631da7bbde46.jpg"
     },
     {
       "serverDate": "2026-12-07",
       "showName": "Dear 90's",
-      "description": "A mother revisits her 1990s school days, recalling innocent first love, cherished friendships and unforgettable childhood memories from a simpler era.",
+      "description": "Shankha finally joins Aparajita’s school, leaving her shocked to find him among her classmates.",
       "startDate": "2026-12-07T21:00:00",
       "endDate": "2026-12-07T21:30:00",
       "showTime": "21:00:00",
       "endTime": "21:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7643a3d74f9fed41d1dd5496229d462f.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d47f8ab129618bb655e82925d6fbcbee.jpg"
     },
     {
       "serverDate": "2026-12-07",
-      "showName": "Premik Premika Aar Petnee",
-      "description": "Premik Premika Aar Petnee",
+      "showName": "Premik Premika aar Petnee ",
+      "description": "Jaldiram writes his will as he plans to burn down the haunted painting. CP meets Jijaji as she wants to fulfill her promise.",
       "startDate": "2026-12-07T21:30:00",
       "endDate": "2026-12-07T22:00:00",
       "showTime": "21:30:00",
       "endTime": "22:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9869a1dc17d19442aec5dd2cab32d6d9.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b9162c587badb921f59d94a28ef91b35.jpg"
     },
     {
       "serverDate": "2026-12-07",
       "showName": "CID Kolkata Bureau",
-      "description": "Senior ACP Ekalavya and his elite team of officers work for the CID in Kolkata to investigate and solve complex criminal cases.",
+      "description": "Senior ACP Ekalavya and his CID team in Kolkata solve complex crimes with hard work and wit.",
       "startDate": "2026-12-07T22:00:00",
       "endDate": "2026-12-07T23:00:00",
       "showTime": "22:00:00",
       "endTime": "23:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c8b07b5906d0b5029f8ac987ae9751af.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a87bdec2f6607886d1fb9231eac304f0.jpg"
     },
     {
       "serverDate": "2026-12-07",
@@ -482,14 +273,14 @@
     },
     {
       "serverDate": "2026-12-08",
-      "showName": "Raandhuni Na Kaanduni\t",
-      "description": "Laughter fills the translation round before Chef Priyam's Shile Bata Chingri challenge raises the stakes. Can the contestants deliver?",
+      "showName": "Randhuni Na Kanduni",
+      "description": "Randhuni Na Kanduni",
       "startDate": "2026-12-08T00:00:00",
       "endDate": "2026-12-08T00:30:00",
       "showTime": "00:00:00",
       "endTime": "00:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a4b4b3de87d3e6a369afea2733427b06.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/10be9fbd0c2d7b1c0c17173bcad96060.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -505,13 +296,13 @@
     {
       "serverDate": "2026-12-08",
       "showName": "Crime Patrol Dial 100 - Bangla",
-      "description": "Crime Patrol Dial 100 episode 2 follows the mystery of Sagar's murder and Abhishek's missing case after Sagar's body is found.",
+      "description": "In this Crime Patrol Dial 100 episode, an extremist group hijacks a school bus and holds students captive.",
       "startDate": "2026-12-08T01:00:00",
       "endDate": "2026-12-08T02:00:00",
       "showTime": "01:00:00",
       "endTime": "02:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9ea98d7c4907064139fcc3f5da73a265.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/aab5288e66b5eeb86b0da5d374bd9262.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -538,13 +329,13 @@
     {
       "serverDate": "2026-12-08",
       "showName": "CID (Bangla)",
-      "description": "A helicopter crashes into the sea. Team CID investigates Vishal's role and finds dead fishermen in a boat while rescuing survivors.",
+      "description": "A decomposed woman's body is found in the jungle. Salunkhe uncovers a 12-day maggot ruse, proving CID faces a clever killer.",
       "startDate": "2026-12-08T05:00:00",
       "endDate": "2026-12-08T08:00:00",
       "showTime": "05:00:00",
       "endTime": "08:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/36c58e57221a1796f89c45ba76f19557.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/eaf5f76631a4da1294d244615a609e04.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -614,14 +405,14 @@
     },
     {
       "serverDate": "2026-12-08",
-      "showName": "Randhuni Na Kanduni",
-      "description": "Randhuni Na Kanduni",
+      "showName": "Raandhuni Na Kaanduni\t",
+      "description": "The finalists return to the kitchen for one last challenge, cooking to impress the mentors and win the trophy. Which pair will triumph?",
       "startDate": "2026-12-08T13:00:00",
       "endDate": "2026-12-08T16:00:00",
       "showTime": "13:00:00",
       "endTime": "16:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/10be9fbd0c2d7b1c0c17173bcad96060.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f0f0f4dc954494a0c91a6edbab41627d.jpg"
     },
     {
       "serverDate": "2026-12-08",
@@ -769,13 +560,13 @@
     {
       "serverDate": "2026-12-09",
       "showName": "Crime Patrol Dial 100 - Bangla",
-      "description": "Rajat and Preeti are attacked by goons on the way to a wedding. Rajat is killed, Preeti raped, and police hunt the killers.",
+      "description": "A beauty pageant winner and her dark history. How does the police crack this double murder?",
       "startDate": "2026-12-09T01:00:00",
       "endDate": "2026-12-09T02:00:00",
       "showTime": "01:00:00",
       "endTime": "02:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/51a5ce510af2757b93ed05a0a4ff2c08.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/62aef387c025fc2e007d01da3b64c518.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -802,13 +593,13 @@
     {
       "serverDate": "2026-12-09",
       "showName": "CID (Bangla)",
-      "description": "Rahul collapses while jogging and dies. CID finds he was shot from above, with no witness to the gunman.",
+      "description": "A couple hides in a hotel, but the wife's father searches for her and finds a girl hanging from a ceiling fan. CID solves the case.",
       "startDate": "2026-12-09T05:00:00",
       "endDate": "2026-12-09T08:00:00",
       "showTime": "05:00:00",
       "endTime": "08:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0761008171d5ca9118eef15bfcfbb2de.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1130cda53176e113c37a6abe41914bf8.jpg"
     },
     {
       "serverDate": "2026-12-09",
@@ -1949,6 +1740,270 @@
       "description": "Randhuni Na Kanduni",
       "startDate": "2026-12-13T23:00:00",
       "endDate": "2026-12-13T23:59:59",
+      "showTime": "23:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/10be9fbd0c2d7b1c0c17173bcad96060.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Randhuni Na Kanduni",
+      "description": "Randhuni Na Kanduni",
+      "startDate": "2026-12-14T00:00:00",
+      "endDate": "2026-12-14T00:30:00",
+      "showTime": "00:00:00",
+      "endTime": "00:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/10be9fbd0c2d7b1c0c17173bcad96060.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Crime Patrol",
+      "description": "The host presents dramatised re-enactments of real-life crime cases that revolve around harassment, kidnapping and murder.",
+      "startDate": "2026-12-14T00:30:00",
+      "endDate": "2026-12-14T01:00:00",
+      "showTime": "00:30:00",
+      "endTime": "01:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fd080cd4aa45adfe06ea36bee86b0afb.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Teleshopping",
+      "description": "The host showcases the features of a variety of products manufactured by renowned brands that can be purchased from the comfort of one's home.",
+      "startDate": "2026-12-14T01:00:00",
+      "endDate": "2026-12-14T02:00:00",
+      "showTime": "01:00:00",
+      "endTime": "02:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/10edd05cd04dae61ac518c56caaacd4d.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Crime Patrol",
+      "description": "The host presents dramatised re-enactments of real-life crime cases that revolve around harassment, kidnapping and murder.",
+      "startDate": "2026-12-14T02:00:00",
+      "endDate": "2026-12-14T04:00:00",
+      "showTime": "02:00:00",
+      "endTime": "04:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fd080cd4aa45adfe06ea36bee86b0afb.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Nut Boltu",
+      "description": "Good friends Nut and Boltu, two 10-year-old boys, get involved in many comical adventures where they use their intelligence to outwit many criminals.",
+      "startDate": "2026-12-14T04:00:00",
+      "endDate": "2026-12-14T05:00:00",
+      "showTime": "04:00:00",
+      "endTime": "05:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2435d32e573ec26ade94f771b7c0d5cf.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Teleshopping",
+      "description": "The host showcases the features of a variety of products manufactured by renowned brands that can be purchased from the comfort of one's home.",
+      "startDate": "2026-12-14T05:00:00",
+      "endDate": "2026-12-14T08:00:00",
+      "showTime": "05:00:00",
+      "endTime": "08:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/10edd05cd04dae61ac518c56caaacd4d.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Gopal Bhar",
+      "description": "Gopal Bhar is appointed as a jester in Raja Krishnachandra's court in medieval Bengal. His wit and humour are well-known in the region and his exploits always have a significant social message.",
+      "startDate": "2026-12-14T08:00:00",
+      "endDate": "2026-12-14T09:00:00",
+      "showTime": "08:00:00",
+      "endTime": "09:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dafbbcb55c707bd3042702d5dfe94c62.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Gopal Bhar",
+      "description": "Gopal Bhar is appointed as a jester in Raja Krishnachandra's court in medieval Bengal. His wit and humour are well-known in the region and his exploits always have a significant social message.",
+      "startDate": "2026-12-14T09:00:00",
+      "endDate": "2026-12-14T10:00:00",
+      "showTime": "09:00:00",
+      "endTime": "10:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dafbbcb55c707bd3042702d5dfe94c62.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Gopal Bhar",
+      "description": "Gopal Bhar is appointed as a jester in Raja Krishnachandra's court in medieval Bengal. His wit and humour are well-known in the region and his exploits always have a significant social message.",
+      "startDate": "2026-12-14T10:00:00",
+      "endDate": "2026-12-14T11:00:00",
+      "showTime": "10:00:00",
+      "endTime": "11:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dafbbcb55c707bd3042702d5dfe94c62.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Gopal Bhar",
+      "description": "Gopal Bhar is appointed as a jester in Raja Krishnachandra's court in medieval Bengal. His wit and humour are well-known in the region and his exploits always have a significant social message.",
+      "startDate": "2026-12-14T11:00:00",
+      "endDate": "2026-12-14T11:30:00",
+      "showTime": "11:00:00",
+      "endTime": "11:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dafbbcb55c707bd3042702d5dfe94c62.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Hastinapur",
+      "description": "Hastinapur",
+      "startDate": "2026-12-14T11:30:00",
+      "endDate": "2026-12-14T12:00:00",
+      "showTime": "11:30:00",
+      "endTime": "12:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b95135a0d5f469d8bc3027e4fd02ac6e.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Gopal Bhar",
+      "description": "Gopal Bhar is appointed as a jester in Raja Krishnachandra's court in medieval Bengal. His wit and humour are well-known in the region and his exploits always have a significant social message.",
+      "startDate": "2026-12-14T12:00:00",
+      "endDate": "2026-12-14T13:00:00",
+      "showTime": "12:00:00",
+      "endTime": "13:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dafbbcb55c707bd3042702d5dfe94c62.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Randhuni Na Kanduni",
+      "description": "Randhuni Na Kanduni",
+      "startDate": "2026-12-14T13:00:00",
+      "endDate": "2026-12-14T16:00:00",
+      "showTime": "13:00:00",
+      "endTime": "16:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/10be9fbd0c2d7b1c0c17173bcad96060.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Gopal Bhar",
+      "description": "Gopal Bhar is appointed as a jester in Raja Krishnachandra's court in medieval Bengal. His wit and humour are well-known in the region and his exploits always have a significant social message.",
+      "startDate": "2026-12-14T16:00:00",
+      "endDate": "2026-12-14T17:00:00",
+      "showTime": "16:00:00",
+      "endTime": "17:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dafbbcb55c707bd3042702d5dfe94c62.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Bade Achhe Lagte Hai",
+      "description": "Ram and Priya's arranged marriage faces familial pressures and early conflicts. They struggle to adapt to each other's contrasting lifestyles and cultural expectations.",
+      "startDate": "2026-12-14T17:00:00",
+      "endDate": "2026-12-14T18:00:00",
+      "showTime": "17:00:00",
+      "endTime": "18:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b9efdbccd09b07b540802d75f4d7e2b0.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Kailasher Mahagatha",
+      "description": "Amidst divine challenges, Lord Shiva and Goddess Parvati navigate love, sacrifice, and family bonds alongside their sons, Lord Ganesha and Lord Kartikeya.",
+      "startDate": "2026-12-14T18:00:00",
+      "endDate": "2026-12-14T18:30:00",
+      "showTime": "18:00:00",
+      "endTime": "18:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0903104c4652c149e3f72eac4080c93b.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Bhoot Ginni Jilipilata From 1942",
+      "description": "Jilipilata, a 1942 child spectre, seeks her spouse in a modern household. Consequently, her archaic norms clash with contemporary family life.",
+      "startDate": "2026-12-14T18:30:00",
+      "endDate": "2026-12-14T19:00:00",
+      "showTime": "18:30:00",
+      "endTime": "19:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5859fba59efcbc002ca646532ba13123.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Dear 90's",
+      "description": "A mother revisits her 1990s school days, recalling innocent first love, cherished friendships and unforgettable childhood memories from a simpler era.",
+      "startDate": "2026-12-14T19:00:00",
+      "endDate": "2026-12-14T19:30:00",
+      "showTime": "19:00:00",
+      "endTime": "19:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7643a3d74f9fed41d1dd5496229d462f.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Hastinapurer Beer",
+      "description": "Hastinapurer Beer",
+      "startDate": "2026-12-14T19:30:00",
+      "endDate": "2026-12-14T20:30:00",
+      "showTime": "19:30:00",
+      "endTime": "20:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/10118b513d1e4824d66be69e7511ffbc.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Bhoot Ginni Jilipilata From 1942",
+      "description": "Jilipilata, a 1942 child spectre, seeks her spouse in a modern household. Consequently, her archaic norms clash with contemporary family life.",
+      "startDate": "2026-12-14T20:30:00",
+      "endDate": "2026-12-14T21:00:00",
+      "showTime": "20:30:00",
+      "endTime": "21:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5859fba59efcbc002ca646532ba13123.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Dear 90's",
+      "description": "A mother revisits her 1990s school days, recalling innocent first love, cherished friendships and unforgettable childhood memories from a simpler era.",
+      "startDate": "2026-12-14T21:00:00",
+      "endDate": "2026-12-14T21:30:00",
+      "showTime": "21:00:00",
+      "endTime": "21:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7643a3d74f9fed41d1dd5496229d462f.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Premik Premika Aar Petnee",
+      "description": "Premik Premika Aar Petnee",
+      "startDate": "2026-12-14T21:30:00",
+      "endDate": "2026-12-14T22:00:00",
+      "showTime": "21:30:00",
+      "endTime": "22:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9869a1dc17d19442aec5dd2cab32d6d9.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "CID Kolkata Bureau",
+      "description": "Senior ACP Ekalavya and his elite team of officers work for the CID in Kolkata to investigate and solve complex criminal cases.",
+      "startDate": "2026-12-14T22:00:00",
+      "endDate": "2026-12-14T23:00:00",
+      "showTime": "22:00:00",
+      "endTime": "23:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c8b07b5906d0b5029f8ac987ae9751af.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Randhuni Na Kanduni",
+      "description": "Randhuni Na Kanduni",
+      "startDate": "2026-12-14T23:00:00",
+      "endDate": "2026-12-14T23:59:59",
       "showTime": "23:00:00",
       "endTime": "23:59:59",
       "showCategory": "Series",

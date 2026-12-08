@@ -8,138 +8,6 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Cinema.png",
   "programs": [
     {
-      "serverDate": "2026-12-06",
-      "showName": "Boys Hostel",
-      "description": "Boys Hostel",
-      "startDate": "2026-12-06T00:00:00",
-      "endDate": "2026-12-06T01:00:00",
-      "showTime": "00:00:00",
-      "endTime": "01:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8e3309e8ea92ab31c1e236316b264935.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Swathi Kiranam",
-      "description": "Gangadhar, inspired by a celebrated musician, Anantha Rama Sharma, aspires to become a singer. Meanwhile, his idol, insecure about the young talent's growth, conspires against him.",
-      "startDate": "2026-12-06T01:00:00",
-      "endDate": "2026-12-06T04:00:00",
-      "showTime": "01:00:00",
-      "endTime": "04:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/15af813b44db91c5501f586ba84bf7e2.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Songs",
-      "description": "A comprehensive compilation of popular songs, performed by gifted artists and musicians, is played in rapid succession.",
-      "startDate": "2026-12-06T04:00:00",
-      "endDate": "2026-12-06T06:00:00",
-      "showTime": "04:00:00",
-      "endTime": "06:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/db0c5006ecaefecf06ea1ecea2a7239b.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Yoga Based Programme",
-      "description": "Yoga experts showcase various postures and meditation methods, offering practical tools for managing everyday stress and improving wellbeing.",
-      "startDate": "2026-12-06T06:00:00",
-      "endDate": "2026-12-06T06:30:00",
-      "showTime": "06:00:00",
-      "endTime": "06:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/da965292be0bc199409f051da787a7e7.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Madhurimalu",
-      "description": "A chef shares some kitchen secrets, simple dessert recipes and demonstrates how to whip up mouthwatering treats in an easy-to-understand manner.",
-      "startDate": "2026-12-06T06:30:00",
-      "endDate": "2026-12-06T07:00:00",
-      "showTime": "06:30:00",
-      "endTime": "07:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7f28e329e24e76a857892055f5ce6811.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Sita Ramulu",
-      "description": "Ram falls in love with Sita, his employer, and marries her. However, chaos ensues, when her manager tries to create misunderstandings between them.",
-      "startDate": "2026-12-06T07:00:00",
-      "endDate": "2026-12-06T09:35:00",
-      "showTime": "07:00:00",
-      "endTime": "09:35:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0d5c3cdfb4d6755421e51f28525f2415.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Telugu Hits",
-      "description": "A compilation of some of the most trending Telugu hits composed by famous artists is played back-to-back to enthrall the audience.",
-      "startDate": "2026-12-06T09:35:00",
-      "endDate": "2026-12-06T13:00:00",
-      "showTime": "09:35:00",
-      "endTime": "13:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/06c20f83de74209bd1d7bf469ab03f8d.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Chaala Bagundi",
-      "description": "Sivaji and Vamsi share an unbreakable bond while taking care of their father's business. However, things change when Vamsi marries Seetha who tries to separate them in whichever way possible.",
-      "startDate": "2026-12-06T13:00:00",
-      "endDate": "2026-12-06T16:00:00",
-      "showTime": "13:00:00",
-      "endTime": "16:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6c0c3e5d25eeb1a1d1a83aaf50863923.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Adirindi Alludu",
-      "description": "A young man pretends to be a Brahmin in order to earn money for his mother's operation. However, things get complicated when he falls in love with a woman who belongs to an orthodox family.",
-      "startDate": "2026-12-06T16:00:00",
-      "endDate": "2026-12-06T19:00:00",
-      "showTime": "16:00:00",
-      "endTime": "19:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b128fc2dc10d5ba31ce729c60958fa30.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Mayabazar",
-      "description": "Alok, the owner of an advertisement agency, is attracted to his company's model, Reshma. However, when she is mysteriously found dead, Alok, his wife and his sister-in-law become the prime suspects.",
-      "startDate": "2026-12-06T19:00:00",
-      "endDate": "2026-12-06T22:00:00",
-      "showTime": "19:00:00",
-      "endTime": "22:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/235d7f2d56b1f77321affc9c5e71f0dc.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Kalki",
-      "description": "In a post-apocalyptic world, a group of people set out to save a woman pregnant with Lord Vishnu's 10th and final avatar, Kalki, from an evil supreme god-king, Yaskin.",
-      "startDate": "2026-12-06T22:00:00",
-      "endDate": "2026-12-06T22:20:00",
-      "showTime": "22:00:00",
-      "endTime": "22:20:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5c4dfe86590331f246c66054b3b39ea2.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Sri Venkateswara Mahatyam",
-      "description": "At the beginning of the Kaliyuga, with the earth in turmoil from various threats, Lord Vishnu takes form on earth as Lord Venkateswara along with his spouse, Goddess Lakshmi.",
-      "startDate": "2026-12-06T22:20:00",
-      "endDate": "2026-12-06T23:59:59",
-      "showTime": "22:20:00",
-      "endTime": "23:59:59",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1c13199da4c53e7a876a5eff9fd32894.jpg"
-    },
-    {
       "serverDate": "2026-12-07",
       "showName": "Sri Venkateswara Mahatyam",
       "description": "At the beginning of the Kaliyuga, with the earth in turmoil from various threats, Lord Vishnu takes form on earth as Lord Venkateswara along with his spouse, Goddess Lakshmi.",
@@ -1084,6 +952,94 @@
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6064edbe590cea1cc4b5f913fe4ef6ce.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Saindhav",
+      "description": "A man with a traumatic past is compelled to encounter a crime boss so that he can rescue his daughter from a health problem.",
+      "startDate": "2026-12-14T00:00:00",
+      "endDate": "2026-12-14T01:00:00",
+      "showTime": "00:00:00",
+      "endTime": "01:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6064edbe590cea1cc4b5f913fe4ef6ce.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Ajeyudu",
+      "description": "Murali's world comes tumbling down when he discovers that his adopted father has ruined the lives of his biological parents. Soon, he tries to make a tough choice between his two sets of parents.",
+      "startDate": "2026-12-14T01:00:00",
+      "endDate": "2026-12-14T04:00:00",
+      "showTime": "01:00:00",
+      "endTime": "04:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5e70b1552cfecb4b3c0c3c5ba7eb799c.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Songs",
+      "description": "A comprehensive compilation of popular songs, performed by gifted artists and musicians, is played in rapid succession.",
+      "startDate": "2026-12-14T04:00:00",
+      "endDate": "2026-12-14T06:00:00",
+      "showTime": "04:00:00",
+      "endTime": "06:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/db0c5006ecaefecf06ea1ecea2a7239b.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-14T06:00:00",
+      "endDate": "2026-12-14T10:00:00",
+      "showTime": "06:00:00",
+      "endTime": "10:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-14T10:00:00",
+      "endDate": "2026-12-14T14:00:00",
+      "showTime": "10:00:00",
+      "endTime": "14:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-14T14:00:00",
+      "endDate": "2026-12-14T18:00:00",
+      "showTime": "14:00:00",
+      "endTime": "18:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-14T18:00:00",
+      "endDate": "2026-12-14T22:00:00",
+      "showTime": "18:00:00",
+      "endTime": "22:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-14T22:00:00",
+      "endDate": "2026-12-14T23:59:59",
+      "showTime": "22:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
     }
   ]
 }

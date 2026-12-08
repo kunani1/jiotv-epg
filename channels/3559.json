@@ -8,72 +8,6 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Music.png",
   "programs": [
     {
-      "serverDate": "2026-12-06",
-      "showName": "Anandamanandamaye",
-      "description": "While on a train journey, Kiran, an engineer, meets Bhuvana and falls in love with her. Bhuavana's family agrees to their marriage, but mistaken identities lead to the cancellation of the wedding.",
-      "startDate": "2026-12-06T00:00:00",
-      "endDate": "2026-12-06T03:30:00",
-      "showTime": "00:00:00",
-      "endTime": "03:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b7391a036007718675bbc8e8edec0516.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Padutha Theeyaga",
-      "description": "The judges welcome various contestants from Andhra Pradesh and Telangana who showcase their unique singing skills in front of them.",
-      "startDate": "2026-12-06T03:30:00",
-      "endDate": "2026-12-06T08:00:00",
-      "showTime": "03:30:00",
-      "endTime": "08:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/58753b8de4d5edc0c2e8e013207488eb.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Chitram",
-      "description": "Janaki comes to India from US and joins a college. Here she meets Ramana and the two fall in love. Soon, she gets pregnant which results in further complications.",
-      "startDate": "2026-12-06T08:00:00",
-      "endDate": "2026-12-06T11:30:00",
-      "showTime": "08:00:00",
-      "endTime": "11:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6f5842ee6bdbd23ce48d9d4dcecc3e3.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Dasara Bullollu",
-      "description": "Renowned actors enact the Ramleela, the story of Lord Rama's victory over Ravana, the ten-headed demon, and celebrate the festival of Dussehra by setting a statue of Ravana on fire.",
-      "startDate": "2026-12-06T11:30:00",
-      "endDate": "2026-12-06T16:00:00",
-      "showTime": "11:30:00",
-      "endTime": "16:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a2e01d7abba1ef2bd6ff486f3669e457.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Chitram",
-      "description": "Janaki comes to India from US and joins a college. Here she meets Ramana and the two fall in love. Soon, she gets pregnant which results in further complications.",
-      "startDate": "2026-12-06T16:00:00",
-      "endDate": "2026-12-06T19:30:00",
-      "showTime": "16:00:00",
-      "endTime": "19:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6f5842ee6bdbd23ce48d9d4dcecc3e3.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Dasara Bullollu",
-      "description": "Renowned actors enact the Ramleela, the story of Lord Rama's victory over Ravana, the ten-headed demon, and celebrate the festival of Dussehra by setting a statue of Ravana on fire.",
-      "startDate": "2026-12-06T19:30:00",
-      "endDate": "2026-12-06T23:59:59",
-      "showTime": "19:30:00",
-      "endTime": "23:59:59",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a2e01d7abba1ef2bd6ff486f3669e457.jpg"
-    },
-    {
       "serverDate": "2026-12-07",
       "showName": "Chitram",
       "description": "Janaki comes to India from US and joins a college. Here she meets Ramana and the two fall in love. Soon, she gets pregnant which results in further complications.",
@@ -537,36 +471,80 @@
     },
     {
       "serverDate": "2026-12-12",
-      "showName": "To Be Announced",
-      "description": "Bringing the best in television.",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
       "startDate": "2026-12-12T08:01:00",
-      "endDate": "2026-12-12T20:01:00",
+      "endDate": "2026-12-12T11:31:00",
       "showTime": "08:01:00",
-      "endTime": "20:01:00",
-      "showCategory": "TBA",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg"
+      "endTime": "11:31:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
     },
     {
       "serverDate": "2026-12-12",
-      "showName": "To Be Announced",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-12T20:01:00",
+      "showName": "Padutha Theeyaga",
+      "description": "The judges welcome various contestants from Andhra Pradesh and Telangana who showcase their unique singing skills in front of them.",
+      "startDate": "2026-12-12T11:31:00",
+      "endDate": "2026-12-12T16:01:00",
+      "showTime": "11:31:00",
+      "endTime": "16:01:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/58753b8de4d5edc0c2e8e013207488eb.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-12T16:01:00",
+      "endDate": "2026-12-12T19:31:00",
+      "showTime": "16:01:00",
+      "endTime": "19:31:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Padutha Theeyaga",
+      "description": "The judges welcome various contestants from Andhra Pradesh and Telangana who showcase their unique singing skills in front of them.",
+      "startDate": "2026-12-12T19:31:00",
       "endDate": "2026-12-12T23:59:59",
-      "showTime": "20:01:00",
+      "showTime": "19:31:00",
       "endTime": "23:59:59",
-      "showCategory": "TBA",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg"
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/58753b8de4d5edc0c2e8e013207488eb.jpg"
     },
     {
       "serverDate": "2026-12-13",
-      "showName": "To Be Announced",
-      "description": "Bringing the best in television.",
+      "showName": "Padutha Theeyaga",
+      "description": "The judges welcome various contestants from Andhra Pradesh and Telangana who showcase their unique singing skills in front of them.",
       "startDate": "2026-12-13T00:00:00",
-      "endDate": "2026-12-13T08:00:00",
+      "endDate": "2026-12-13T00:01:00",
       "showTime": "00:00:00",
+      "endTime": "00:01:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/58753b8de4d5edc0c2e8e013207488eb.jpg"
+    },
+    {
+      "serverDate": "2026-12-13",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-13T00:01:00",
+      "endDate": "2026-12-13T03:31:00",
+      "showTime": "00:01:00",
+      "endTime": "03:31:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+    },
+    {
+      "serverDate": "2026-12-13",
+      "showName": "Padutha Theeyaga",
+      "description": "The judges welcome various contestants from Andhra Pradesh and Telangana who showcase their unique singing skills in front of them.",
+      "startDate": "2026-12-13T03:31:00",
+      "endDate": "2026-12-13T08:00:00",
+      "showTime": "03:31:00",
       "endTime": "08:00:00",
-      "showCategory": "TBA",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg"
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/58753b8de4d5edc0c2e8e013207488eb.jpg"
     },
     {
       "serverDate": "2026-12-13",
@@ -611,6 +589,105 @@
       "endTime": "23:59:59",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ceb64c59ed2b76115c09f0fe305c07e3.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Anandam",
+      "description": "Two feuding college neighbours unknowingly become pen pals under secret aliases. Subsequently, as they share their deepest thoughts, they start liking one another.",
+      "startDate": "2026-12-14T00:00:00",
+      "endDate": "2026-12-14T03:30:00",
+      "showTime": "00:00:00",
+      "endTime": "03:30:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0df421a921d09850d2d85dc4675f12de.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Jai Jai Ganesha",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-14T03:30:00",
+      "endDate": "2026-12-14T05:59:00",
+      "showTime": "03:30:00",
+      "endTime": "05:59:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ceb64c59ed2b76115c09f0fe305c07e3.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "To Be Announced",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-14T05:59:00",
+      "endDate": "2026-12-14T08:30:00",
+      "showTime": "05:59:00",
+      "endTime": "08:30:00",
+      "showCategory": "TBA",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "To Be Announced",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-14T08:30:00",
+      "endDate": "2026-12-14T11:30:00",
+      "showTime": "08:30:00",
+      "endTime": "11:30:00",
+      "showCategory": "TBA",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "To Be Announced",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-14T11:30:00",
+      "endDate": "2026-12-14T14:30:00",
+      "showTime": "11:30:00",
+      "endTime": "14:30:00",
+      "showCategory": "TBA",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "To Be Announced",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-14T14:30:00",
+      "endDate": "2026-12-14T17:30:00",
+      "showTime": "14:30:00",
+      "endTime": "17:30:00",
+      "showCategory": "TBA",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "To Be Announced",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-14T17:30:00",
+      "endDate": "2026-12-14T20:30:00",
+      "showTime": "17:30:00",
+      "endTime": "20:30:00",
+      "showCategory": "TBA",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "To Be Announced",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-14T20:30:00",
+      "endDate": "2026-12-14T23:30:00",
+      "showTime": "20:30:00",
+      "endTime": "23:30:00",
+      "showCategory": "TBA",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "To Be Announced",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-14T23:30:00",
+      "endDate": "2026-12-14T23:59:59",
+      "showTime": "23:30:00",
+      "endTime": "23:59:59",
+      "showCategory": "TBA",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg"
     }
   ]
 }

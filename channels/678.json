@@ -8,116 +8,6 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/Udaya_Movies.png",
   "programs": [
     {
-      "serverDate": "2026-12-06",
-      "showName": "Makkala Rajya",
-      "description": "A scientist takes the children from their kingdom on an adventure to another unknown planet, leading to the formation of a children's democratic republic.",
-      "startDate": "2026-12-06T00:00:00",
-      "endDate": "2026-12-06T03:00:00",
-      "showTime": "00:00:00",
-      "endTime": "03:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/758419032ba3438face820101cc5c534.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Sthree",
-      "description": "A single mother raises her daughter while facing injustice from society. However, things take a turn when her husband returns after 25 years.",
-      "startDate": "2026-12-06T03:00:00",
-      "endDate": "2026-12-06T06:00:00",
-      "showTime": "03:00:00",
-      "endTime": "06:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/407b9ef94b9355ca76c33a7ccf6e411d.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Movie Filler",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-06T06:00:00",
-      "endDate": "2026-12-06T06:30:00",
-      "showTime": "06:00:00",
-      "endTime": "06:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3b0d83256b08203921aee9b4c3bb2d5.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "The Lord's Challenge",
-      "description": "Joshua Daniel of Laymen's Evangelical Fellowship reads biblical passages, explains their significance and encourages devotees to have a personal relationship with the Almighty.",
-      "startDate": "2026-12-06T06:30:00",
-      "endDate": "2026-12-06T07:00:00",
-      "showTime": "06:30:00",
-      "endTime": "07:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d7b64fb82992d34dbc823cadc4e87e92.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Lady Police",
-      "description": "A competent policewoman strives to maintain peace and order in society. However, when she is handed over the case of a village girl who commits suicide, she decides to find the truth behind her death.",
-      "startDate": "2026-12-06T07:00:00",
-      "endDate": "2026-12-06T10:00:00",
-      "showTime": "07:00:00",
-      "endTime": "10:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2ab5b2c454089581e23c49c90f310565.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Aatagara",
-      "description": "Ten strangers are invited to an isolated island for a reality show, only to find themselves being killed one by one. With no one to trust, they must uncover the murderer to survive.",
-      "startDate": "2026-12-06T10:00:00",
-      "endDate": "2026-12-06T13:00:00",
-      "showTime": "10:00:00",
-      "endTime": "13:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a29c331e182eedea4ea7df0b32a15a96.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Nandi",
-      "description": "Intending to start a new life, a dreaded murderer joins a law college to complete his graduation. However, his past returns to haunt him as he embarks on a path towards reformation.",
-      "startDate": "2026-12-06T13:00:00",
-      "endDate": "2026-12-06T16:00:00",
-      "showTime": "13:00:00",
-      "endTime": "16:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/34e7845366d5d5c6147fbda06c786a20.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Vande Mataram",
-      "description": "Gayathri, a police officer, is entrusted with the responsibility of eliminating terrorists. When her younger brother is lured into terrorism, she has to overcome personal loss and save the country.",
-      "startDate": "2026-12-06T16:00:00",
-      "endDate": "2026-12-06T19:00:00",
-      "showTime": "16:00:00",
-      "endTime": "19:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c0d92db5c292b1603f1ca431149949a5.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Ravimama",
-      "description": "Ravi, a young individual, murders his brother-in-law after learning of his evil reason behind tying the knot with his sister.",
-      "startDate": "2026-12-06T19:00:00",
-      "endDate": "2026-12-06T22:00:00",
-      "showTime": "19:00:00",
-      "endTime": "22:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a7a82774b5900e8cb1630f614d2d1341.jpg"
-    },
-    {
-      "serverDate": "2026-12-06",
-      "showName": "Ranatantra",
-      "description": "A couple from diverse economic background elopes, as the girl's father opposes their relationship. However, things go awry when they arrive at a remote island in a secluded house and the woman feels a spectral presence.",
-      "startDate": "2026-12-06T22:00:00",
-      "endDate": "2026-12-06T23:59:59",
-      "showTime": "22:00:00",
-      "endTime": "23:59:59",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c5bd69b1dee3274046f148540379593f.jpg"
-    },
-    {
       "serverDate": "2026-12-07",
       "showName": "Galaate Maduve",
       "description": "Bringing the best in cinema.",
@@ -669,113 +559,135 @@
     },
     {
       "serverDate": "2026-12-12",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Satya Jyothi",
+      "description": "Satya Jyothi",
       "startDate": "2026-12-12T00:00:00",
       "endDate": "2026-12-12T03:00:00",
       "showTime": "00:00:00",
       "endTime": "03:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c78187f38801d7c1a81f94d29acf1f2d.jpg"
     },
     {
       "serverDate": "2026-12-12",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Om Ganesh",
+      "description": "Ganesh, a cable service provider, falls in love with the chief minister's daughter. However, after their engagement, Ganesh is arrested for allegedly planning several bomb blasts across the city.",
       "startDate": "2026-12-12T03:00:00",
       "endDate": "2026-12-12T06:00:00",
       "showTime": "03:00:00",
       "endTime": "06:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1b3ac78edf81b48fd9a2daa4c5d9bf70.jpg"
     },
     {
       "serverDate": "2026-12-12",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Movie Filler",
+      "description": "Bringing the best in television.",
       "startDate": "2026-12-12T06:00:00",
-      "endDate": "2026-12-12T09:00:00",
+      "endDate": "2026-12-12T06:30:00",
       "showTime": "06:00:00",
-      "endTime": "09:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "endTime": "06:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3b0d83256b08203921aee9b4c3bb2d5.jpg"
     },
     {
       "serverDate": "2026-12-12",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-12T09:00:00",
-      "endDate": "2026-12-12T12:00:00",
-      "showTime": "09:00:00",
-      "endTime": "12:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "showName": "Nimma Adbutha Samaya",
+      "description": "Eminent religious leaders shed light on the power of the Almighty by reading verses from holy texts and guide people on the right path.",
+      "startDate": "2026-12-12T06:30:00",
+      "endDate": "2026-12-12T07:00:00",
+      "showTime": "06:30:00",
+      "endTime": "07:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/92a6c23429ed10bb7325209990eb5f8c.jpg"
     },
     {
       "serverDate": "2026-12-12",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-12T12:00:00",
-      "endDate": "2026-12-12T15:00:00",
-      "showTime": "12:00:00",
-      "endTime": "15:00:00",
+      "showName": "Vijayasimha",
+      "description": "A young man falls in love with the daughter of an influential woman. However, he decides to teach his future mother-in-law a lesson in humility after she refuses to accept him.",
+      "startDate": "2026-12-12T07:00:00",
+      "endDate": "2026-12-12T10:00:00",
+      "showTime": "07:00:00",
+      "endTime": "10:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/11466387c95ffd475e24e891dc2f701a.jpg"
     },
     {
       "serverDate": "2026-12-12",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-12T15:00:00",
-      "endDate": "2026-12-12T18:00:00",
-      "showTime": "15:00:00",
-      "endTime": "18:00:00",
+      "showName": "Yaarige Saluthe Sambala",
+      "description": "Three unemployed men challenge their wives to secure high-paying jobs. However, when the men get entangled in illegal activities, they are forced to turn to their wives for help.",
+      "startDate": "2026-12-12T10:00:00",
+      "endDate": "2026-12-12T13:00:00",
+      "showTime": "10:00:00",
+      "endTime": "13:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/be158444b2ef5da0ca2eca90b7b647c3.jpg"
     },
     {
       "serverDate": "2026-12-12",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-12T18:00:00",
-      "endDate": "2026-12-12T21:00:00",
-      "showTime": "18:00:00",
-      "endTime": "21:00:00",
+      "showName": "Deva",
+      "description": "Deva, a villager, helps support his two brothers' education and upbringing. However, he sets out to exact revenge on them after they forget his good deeds and destroy his life.",
+      "startDate": "2026-12-12T13:00:00",
+      "endDate": "2026-12-12T16:00:00",
+      "showTime": "13:00:00",
+      "endTime": "16:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/050bb6e387639836a5d9e465e3dd6e75.jpg"
     },
     {
       "serverDate": "2026-12-12",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-12T21:00:00",
+      "showName": "Darbar",
+      "description": "Aaditya, a high-ranking law enforcement official, sets out to eradicate the city's gangsters. As the events unfold, it becomes clear that his motivations are deeply personal.",
+      "startDate": "2026-12-12T16:00:00",
+      "endDate": "2026-12-12T19:00:00",
+      "showTime": "16:00:00",
+      "endTime": "19:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d8c91384cd0cf20b3f379051e65052b3.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Halli Mestru",
+      "description": "Parimala, a beautiful young woman, falls for Meshtru, a widower school teacher. However, things become complicated when he rejects her.",
+      "startDate": "2026-12-12T19:00:00",
+      "endDate": "2026-12-12T22:00:00",
+      "showTime": "19:00:00",
+      "endTime": "22:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/526c1d22dd50ae19dcaca8326380bf13.jpg"
+    },
+    {
+      "serverDate": "2026-12-12",
+      "showName": "Election",
+      "description": "Election commissioner Indira fights back against corrupt politicians who try to derail her efforts to hold free and fair elections in Karnataka.",
+      "startDate": "2026-12-12T22:00:00",
       "endDate": "2026-12-12T23:59:59",
-      "showTime": "21:00:00",
+      "showTime": "22:00:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/062c0577e9fc37518956adfac7928c97.jpg"
     },
     {
       "serverDate": "2026-12-13",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Pruthviraj",
+      "description": "A man meets with an accident and forgets everything about himself. While people call him two different names, he struggles to regain his memories.",
       "startDate": "2026-12-13T00:00:00",
       "endDate": "2026-12-13T03:00:00",
       "showTime": "00:00:00",
       "endTime": "03:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c3ed6e0896bbd775f3d5fa1c67ba20e9.jpg"
     },
     {
       "serverDate": "2026-12-13",
-      "showName": "Movie",
+      "showName": "Ugranarasimham",
       "description": "Bringing the best in cinema.",
       "startDate": "2026-12-13T03:00:00",
       "endDate": "2026-12-13T06:00:00",
       "showTime": "03:00:00",
       "endTime": "06:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a428811ff15ccd658a240dbdb5331ac7.jpg"
     },
     {
       "serverDate": "2026-12-13",
@@ -864,6 +776,116 @@
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bbb3f86e4d46075d807a275cb811032b.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Antaratma",
+      "description": "After Shyam is betrayed by his friend Rohan and murdered, his spirit wanders the earth to aid his wife and exact revenge against those responsible for his death.",
+      "startDate": "2026-12-14T00:00:00",
+      "endDate": "2026-12-14T03:00:00",
+      "showTime": "00:00:00",
+      "endTime": "03:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5f1b6eeedc492d4bdbc496c0c0d05e69.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Gange Gowri",
+      "description": "On being encouraged by Naradar, Sani seeks the ultimate power title of Eeswaran from Lord Shiva. However, things get bizarre when Sani begins to misuse his powers.",
+      "startDate": "2026-12-14T03:00:00",
+      "endDate": "2026-12-14T06:00:00",
+      "showTime": "03:00:00",
+      "endTime": "06:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a71623ec5db82c6df2b68726c99865b4.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Movie Filler",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-14T06:00:00",
+      "endDate": "2026-12-14T06:30:00",
+      "showTime": "06:00:00",
+      "endTime": "06:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3b0d83256b08203921aee9b4c3bb2d5.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Movie Filler",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-14T06:30:00",
+      "endDate": "2026-12-14T07:00:00",
+      "showTime": "06:30:00",
+      "endTime": "07:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3b0d83256b08203921aee9b4c3bb2d5.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Gange Baare Thunge Baare",
+      "description": "Harsha meets Ganga and falls in love with her. However, trouble ensues when his father asks him to marry Ganga's sister, Tunga.",
+      "startDate": "2026-12-14T07:00:00",
+      "endDate": "2026-12-14T10:00:00",
+      "showTime": "07:00:00",
+      "endTime": "10:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cd0a5160112d718fccedc462c5422c81.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Rose",
+      "description": "Ajai and Amrutha are in love and plan to get married soon. However, things turn ugly when Ajai gets convicted in a murder case.",
+      "startDate": "2026-12-14T10:00:00",
+      "endDate": "2026-12-14T13:00:00",
+      "showTime": "10:00:00",
+      "endTime": "13:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a44b4a1f387622a0a82d4e27e913a887.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Policena Hendthi",
+      "description": "Vanaja, a young newsreader, struggles to provide for her unemployed brother and his wife while they leech off her. However, when she is married off to a timid policeman, she transforms him.",
+      "startDate": "2026-12-14T13:00:00",
+      "endDate": "2026-12-14T16:00:00",
+      "showTime": "13:00:00",
+      "endTime": "16:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/54b90caaa16d20212ad82209e22f0b16.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Victory 2",
+      "description": "Chandru tries to impress his wife, Priya, which results in hilarious situations. However, things get complicated when he runs into a thug, Dawood Hussain, whose son is his lookalike.",
+      "startDate": "2026-12-14T16:00:00",
+      "endDate": "2026-12-14T19:00:00",
+      "showTime": "16:00:00",
+      "endTime": "19:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5eed5a6ddb84d6a8cafaa8dcaec04024.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Hatavadi",
+      "description": "Balu, a passionate singer, is shattered when he is diagnosed with a brain tumour. However, he does not give up on his dreams and struggles to make a mark as a singer.",
+      "startDate": "2026-12-14T19:00:00",
+      "endDate": "2026-12-14T22:00:00",
+      "showTime": "19:00:00",
+      "endTime": "22:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/855538a8e788b27a54773a483a45ad9b.jpg"
+    },
+    {
+      "serverDate": "2026-12-14",
+      "showName": "Ondu Muthina Kathe",
+      "description": "In a tribal community in coastal Karnataka, a young man sets out to collect pearls for his lady love and undergoes several hardships and betrayals during the process.",
+      "startDate": "2026-12-14T22:00:00",
+      "endDate": "2026-12-14T23:59:59",
+      "showTime": "22:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c2093ca19017dc42c6bfc8ea30b6b7c2.jpg"
     }
   ]
 }
