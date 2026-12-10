@@ -661,22 +661,11 @@
       "showName": "One World",
       "description": "The host delivers the latest headlines from across the globe and discusses a myriad of topics with contributors and experts.",
       "startDate": "2026-12-10T21:30:00",
-      "endDate": "2026-12-10T22:00:00",
-      "showTime": "21:30:00",
-      "endTime": "22:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8a4f72419074efbbea62a600c90e3112.jpg"
-    },
-    {
-      "serverDate": "2026-12-10",
-      "showName": "CNN Creators",
-      "description": "The host presents a comprehensive and detailed report, elucidating on the latest news and developments from across the region.",
-      "startDate": "2026-12-10T22:00:00",
       "endDate": "2026-12-10T22:30:00",
-      "showTime": "22:00:00",
+      "showTime": "21:30:00",
       "endTime": "22:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e8919db83d25033571668ce1234ff461.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8a4f72419074efbbea62a600c90e3112.jpg"
     },
     {
       "serverDate": "2026-12-10",
@@ -1002,11 +991,22 @@
       "showName": "One World",
       "description": "The host delivers the latest headlines from across the globe and discusses a myriad of topics with contributors and experts.",
       "startDate": "2026-12-11T21:30:00",
-      "endDate": "2026-12-11T22:30:00",
+      "endDate": "2026-12-11T22:00:00",
       "showTime": "21:30:00",
-      "endTime": "22:30:00",
+      "endTime": "22:00:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8a4f72419074efbbea62a600c90e3112.jpg"
+    },
+    {
+      "serverDate": "2026-12-11",
+      "showName": "CNN Creators",
+      "description": "The host presents a comprehensive and detailed report, elucidating on the latest news and developments from across the region.",
+      "startDate": "2026-12-11T22:00:00",
+      "endDate": "2026-12-11T22:30:00",
+      "showTime": "22:00:00",
+      "endTime": "22:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e8919db83d25033571668ce1234ff461.jpg"
     },
     {
       "serverDate": "2026-12-11",
@@ -1275,7 +1275,7 @@
     {
       "serverDate": "2026-12-12",
       "showName": "Global Perspectives",
-      "description": "Hosted by Zain Asher, this program showcases the best of CNN's inaugural Global Perspectives: On Africa event, featuring interviews and session highlights with high profile political and business leaders, innovators and thought-leaders.",
+      "description": "CNN's new events franchise convenes leaders and visionaries to tackle the world's emerging challenges and showcase opportunities for action.",
       "startDate": "2026-12-12T17:00:00",
       "endDate": "2026-12-12T17:30:00",
       "showTime": "17:00:00",
@@ -1363,7 +1363,7 @@
     {
       "serverDate": "2026-12-12",
       "showName": "Global Perspectives",
-      "description": "Hosted by Zain Asher, this program showcases the best of CNN's inaugural Global Perspectives: On Africa event, featuring interviews and session highlights with high profile political and business leaders, innovators and thought-leaders.",
+      "description": "CNN's new events franchise convenes leaders and visionaries to tackle the world's emerging challenges and showcase opportunities for action.",
       "startDate": "2026-12-12T23:00:00",
       "endDate": "2026-12-12T23:30:00",
       "showTime": "23:00:00",
@@ -1528,7 +1528,7 @@
     {
       "serverDate": "2026-12-13",
       "showName": "Global Perspectives",
-      "description": "Hosted by Zain Asher, this program showcases the best of CNN's inaugural Global Perspectives: On Africa event, featuring interviews and session highlights with high profile political and business leaders, innovators and thought-leaders.",
+      "description": "CNN's new events franchise convenes leaders and visionaries to tackle the world's emerging challenges and showcase opportunities for action.",
       "startDate": "2026-12-13T09:30:00",
       "endDate": "2026-12-13T10:00:00",
       "showTime": "09:30:00",
@@ -1649,7 +1649,7 @@
     {
       "serverDate": "2026-12-13",
       "showName": "Global Perspectives",
-      "description": "Hosted by Zain Asher, this program showcases the best of CNN's inaugural Global Perspectives: On Africa event, featuring interviews and session highlights with high profile political and business leaders, innovators and thought-leaders.",
+      "description": "CNN's new events franchise convenes leaders and visionaries to tackle the world's emerging challenges and showcase opportunities for action.",
       "startDate": "2026-12-13T14:00:00",
       "endDate": "2026-12-13T14:30:00",
       "showTime": "14:00:00",
@@ -1858,7 +1858,7 @@
     {
       "serverDate": "2026-12-14",
       "showName": "Global Perspectives",
-      "description": "Hosted by Zain Asher, this program showcases the best of CNN's inaugural Global Perspectives: On Africa event, featuring interviews and session highlights with high profile political and business leaders, innovators and thought-leaders.",
+      "description": "CNN's new events franchise convenes leaders and visionaries to tackle the world's emerging challenges and showcase opportunities for action.",
       "startDate": "2026-12-14T04:00:00",
       "endDate": "2026-12-14T04:30:00",
       "showTime": "04:00:00",
