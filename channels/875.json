@@ -8,149 +8,6 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/Dsports_HD.png",
   "programs": [
     {
-      "serverDate": "2026-12-09",
-      "showName": "Superbike Highlights",
-      "description": "Riding motorcycles based on production models available for sale, top racers go head-to-head in competitions where the qualifying rounds are as intense as the race and time is all that matters.",
-      "startDate": "2026-12-09T00:00:00",
-      "endDate": "2026-12-09T01:00:00",
-      "showTime": "00:00:00",
-      "endTime": "01:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6bfaff33b2c7bfeec757c8614f56b2b2.jpg"
-    },
-    {
-      "serverDate": "2026-12-09",
-      "showName": "Eredivisie Soccer",
-      "description": "Professional football teams compete against each other in order to emerge victorious in the Eredivisie, a premier football tournament in the Netherlands.",
-      "startDate": "2026-12-09T01:00:00",
-      "endDate": "2026-12-09T03:00:00",
-      "showTime": "01:00:00",
-      "endTime": "03:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7c42ec8ca139cb99d6d70a363a8ee46f.jpg"
-    },
-    {
-      "serverDate": "2026-12-09",
-      "showName": "T20 Cricket",
-      "description": "Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.",
-      "startDate": "2026-12-09T03:00:00",
-      "endDate": "2026-12-09T03:30:00",
-      "showTime": "03:00:00",
-      "endTime": "03:30:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3bd907a139e61a689bbde89266428f6c.jpg"
-    },
-    {
-      "serverDate": "2026-12-09",
-      "showName": "FIH Pro League",
-      "description": "Professional teams compete against each other in the Men's FIH Pro League to emerge victorious and win the prestigious title.",
-      "startDate": "2026-12-09T03:30:00",
-      "endDate": "2026-12-09T05:00:00",
-      "showTime": "03:30:00",
-      "endTime": "05:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8d101815e840dbe2019e362f6481f277.jpg"
-    },
-    {
-      "serverDate": "2026-12-09",
-      "showName": "TNA Wrestling: Greatest Matches",
-      "description": "TNA Wrestling: Greatest Matches",
-      "startDate": "2026-12-09T05:00:00",
-      "endDate": "2026-12-09T06:00:00",
-      "showTime": "05:00:00",
-      "endTime": "06:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4b5769d79865a15b7d73c69e70de78a0.jpg"
-    },
-    {
-      "serverDate": "2026-12-09",
-      "showName": "Women's FIH Pro League",
-      "description": "Professional hockey teams compete against each other to emerge victorious and win the coveted trophy of the Women's FIH Pro League.",
-      "startDate": "2026-12-09T06:00:00",
-      "endDate": "2026-12-09T07:15:00",
-      "showTime": "06:00:00",
-      "endTime": "07:15:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a52fbb9678634adf396269ab8f520af3.jpg"
-    },
-    {
-      "serverDate": "2026-12-09",
-      "showName": "Test Cricket",
-      "description": "Professional players from two cricket teams compete against each other to emerge victorious in a Test match to win the title.",
-      "startDate": "2026-12-09T07:15:00",
-      "endDate": "2026-12-09T15:45:00",
-      "showTime": "07:15:00",
-      "endTime": "15:45:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ee23bb5a1e43b7c9ec23806e4492e003.jpg"
-    },
-    {
-      "serverDate": "2026-12-09",
-      "showName": "AEW Collision",
-      "description": "Popular pro-wrestlers from the AEW Roster compete against each other in fights every Saturday to win the championship title.",
-      "startDate": "2026-12-09T15:45:00",
-      "endDate": "2026-12-09T17:30:00",
-      "showTime": "15:45:00",
-      "endTime": "17:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ff02d924ee4ae092009da120672aaa1f.jpg"
-    },
-    {
-      "serverDate": "2026-12-09",
-      "showName": "BWF World Tour Badminton",
-      "description": "Elite shuttlers compete in international competitions across the BWF World Tour, vying for ranking points and prestigious titles.",
-      "startDate": "2026-12-09T17:30:00",
-      "endDate": "2026-12-09T19:45:00",
-      "showTime": "17:30:00",
-      "endTime": "19:45:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ccf4822f49a919f73b0f61ceb94337a0.jpg"
-    },
-    {
-      "serverDate": "2026-12-09",
-      "showName": "Playing With Purpose",
-      "description": "Playing With Purpose",
-      "startDate": "2026-12-09T19:45:00",
-      "endDate": "2026-12-09T20:30:00",
-      "showTime": "19:45:00",
-      "endTime": "20:30:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9a49e3eb0b5d86a09aaa77f85f3a8b72.jpg"
-    },
-    {
-      "serverDate": "2026-12-09",
-      "showName": "One-Day International Cricket",
-      "description": "An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.",
-      "startDate": "2026-12-09T20:30:00",
-      "endDate": "2026-12-09T21:00:00",
-      "showTime": "20:30:00",
-      "endTime": "21:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
-    },
-    {
-      "serverDate": "2026-12-09",
-      "showName": "Dutch League Highlights",
-      "description": "Highlights of the Dutch League wherein professional football players compete against each other to emerge victorious and win the coveted trophy.",
-      "startDate": "2026-12-09T21:00:00",
-      "endDate": "2026-12-09T22:00:00",
-      "showTime": "21:00:00",
-      "endTime": "22:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7501421cf8e985b6e763da06461b8e28.jpg"
-    },
-    {
-      "serverDate": "2026-12-09",
-      "showName": "TNA Impact",
-      "description": "Professional wrestlers compete against some of the renowned names in one of the most recognised wrestling competitions in order to win.",
-      "startDate": "2026-12-09T22:00:00",
-      "endDate": "2026-12-09T23:59:59",
-      "showTime": "22:00:00",
-      "endTime": "23:59:59",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b8b953fa1df7180f6617abb07c677a0f.jpg"
-    },
-    {
       "serverDate": "2026-12-10",
       "showName": "Superbike Highlights",
       "description": "Riding motorcycles based on production models available for sale, top racers go head-to-head in competitions where the qualifying rounds are as intense as the race and time is all that matters.",
@@ -1249,6 +1106,94 @@
       "endTime": "23:59:59",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d94ecdf5eac05d0b0ca559551b9b648a.jpg"
+    },
+    {
+      "serverDate": "2026-12-17",
+      "showName": "FIH Pro League",
+      "description": "Professional teams compete against each other in the Men's FIH Pro League to emerge victorious and win the prestigious title.",
+      "startDate": "2026-12-17T00:00:00",
+      "endDate": "2026-12-17T01:45:00",
+      "showTime": "00:00:00",
+      "endTime": "01:45:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8d101815e840dbe2019e362f6481f277.jpg"
+    },
+    {
+      "serverDate": "2026-12-17",
+      "showName": "One-Day International Cricket",
+      "description": "An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.",
+      "startDate": "2026-12-17T01:45:00",
+      "endDate": "2026-12-17T02:15:00",
+      "showTime": "01:45:00",
+      "endTime": "02:15:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+    },
+    {
+      "serverDate": "2026-12-17",
+      "showName": "TNA Plus Presents 2025 - Victory Road",
+      "description": "Various wrestling athletes take on each other at the Edmonton Expo Centre in Canada, as they vie for a championship victory.",
+      "startDate": "2026-12-17T02:15:00",
+      "endDate": "2026-12-17T05:30:00",
+      "showTime": "02:15:00",
+      "endTime": "05:30:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f6baf534ae64f61b2a8d078bc70aaaf8.jpg"
+    },
+    {
+      "serverDate": "2026-12-17",
+      "showName": "Dutch League Highlights",
+      "description": "Highlights of the Dutch League wherein professional football players compete against each other to emerge victorious and win the coveted trophy.",
+      "startDate": "2026-12-17T05:30:00",
+      "endDate": "2026-12-17T10:00:00",
+      "showTime": "05:30:00",
+      "endTime": "10:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7501421cf8e985b6e763da06461b8e28.jpg"
+    },
+    {
+      "serverDate": "2026-12-17",
+      "showName": "Sports Programme",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-17T10:00:00",
+      "endDate": "2026-12-17T14:00:00",
+      "showTime": "10:00:00",
+      "endTime": "14:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5836d249d74e4decdc0db3c591a04b24.jpg"
+    },
+    {
+      "serverDate": "2026-12-17",
+      "showName": "Sports Programme",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-17T14:00:00",
+      "endDate": "2026-12-17T18:00:00",
+      "showTime": "14:00:00",
+      "endTime": "18:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5836d249d74e4decdc0db3c591a04b24.jpg"
+    },
+    {
+      "serverDate": "2026-12-17",
+      "showName": "Sports Programme",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-17T18:00:00",
+      "endDate": "2026-12-17T22:00:00",
+      "showTime": "18:00:00",
+      "endTime": "22:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5836d249d74e4decdc0db3c591a04b24.jpg"
+    },
+    {
+      "serverDate": "2026-12-17",
+      "showName": "Sports Programme",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-17T22:00:00",
+      "endDate": "2026-12-17T23:59:59",
+      "showTime": "22:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5836d249d74e4decdc0db3c591a04b24.jpg"
     }
   ]
 }
