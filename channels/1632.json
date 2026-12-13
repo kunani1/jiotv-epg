@@ -8,105 +8,6 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/ColorsKannadaCinema.png",
   "programs": [
     {
-      "serverDate": "2026-12-11",
-      "showName": "Bellary Naga",
-      "description": "Naga's life takes a turn when his relative, Vishwanath Gowda, puts him in charge of his entire estate for 25 years. However, this does not sit well with Vishwanath's children.",
-      "startDate": "2026-12-11T00:00:00",
-      "endDate": "2026-12-11T01:00:00",
-      "showTime": "00:00:00",
-      "endTime": "01:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/13cd27313b1dc516c4e41b1eeb231a83.jpg"
-    },
-    {
-      "serverDate": "2026-12-11",
-      "showName": "Gandhada Gudi",
-      "description": "When forest officer Kumar protects natural resources from poachers, their boss, Anand, becomes his main rival. But little does Kumar know that Anand is his brother.",
-      "startDate": "2026-12-11T01:00:00",
-      "endDate": "2026-12-11T03:30:00",
-      "showTime": "01:00:00",
-      "endTime": "03:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/79f722c167af05dc4c3a41414b14b963.jpg"
-    },
-    {
-      "serverDate": "2026-12-11",
-      "showName": "Ananthu V/S Nusrath",
-      "description": "Ananthu, a lawyer from a traditional Brahmin family, falls for Nusrath, a judge from a different faith, leading to a heartfelt journey of love, family expectations and courtroom drama.",
-      "startDate": "2026-12-11T03:30:00",
-      "endDate": "2026-12-11T06:30:00",
-      "showTime": "03:30:00",
-      "endTime": "06:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a2ad8a05a1eb54fea844530acd639ec1.jpg"
-    },
-    {
-      "serverDate": "2026-12-11",
-      "showName": "Dear Sathya",
-      "description": "Sathya, a food delivery executive, is accused of murdering his lover. Later, when he is released on bail, he investigates the crime and embarks on a journey of revenge and redemption.",
-      "startDate": "2026-12-11T06:30:00",
-      "endDate": "2026-12-11T10:00:00",
-      "showTime": "06:30:00",
-      "endTime": "10:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/830c353bea98ae0bec403ffee50453c9.jpg"
-    },
-    {
-      "serverDate": "2026-12-11",
-      "showName": "Ananda Nilaya",
-      "description": "A man in debt is in desperate need of money and wants to sell a house he has in the city. But first he must deal with a stubborn tenant family that refuses to leave the house despite his best efforts.",
-      "startDate": "2026-12-11T10:00:00",
-      "endDate": "2026-12-11T13:00:00",
-      "showTime": "10:00:00",
-      "endTime": "13:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/333f4da75b3bc69a81efbd0138589708.jpg"
-    },
-    {
-      "serverDate": "2026-12-11",
-      "showName": "Giri Kanye",
-      "description": "Chenna is smitten by Cheluvi, a girl who works in his factory. However, with Chenna's jealous manager in the picture, the lovers struggle to enjoy their developing romance.",
-      "startDate": "2026-12-11T13:00:00",
-      "endDate": "2026-12-11T16:00:00",
-      "showTime": "13:00:00",
-      "endTime": "16:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/70bd82ae452f782d94e12032f50bd1d4.jpg"
-    },
-    {
-      "serverDate": "2026-12-11",
-      "showName": "E-Mannu",
-      "description": "Niranjan Nittoor, a software engineer by education, gets trapped in circumstances that force him to move to his father's rural property, where he tries his hand at farming.",
-      "startDate": "2026-12-11T16:00:00",
-      "endDate": "2026-12-11T19:00:00",
-      "showTime": "16:00:00",
-      "endTime": "19:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d65e5314cb841b7bae976770cbd449f8.jpg"
-    },
-    {
-      "serverDate": "2026-12-11",
-      "showName": "Eradu Nakshatragalu",
-      "description": "A chance encounter between a poor boy and a prince, who are strikingly similar in appearance, prompts them to exchange lives.",
-      "startDate": "2026-12-11T19:00:00",
-      "endDate": "2026-12-11T22:30:00",
-      "showTime": "19:00:00",
-      "endTime": "22:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1e535d206a7037b33f2325964229990f.jpg"
-    },
-    {
-      "serverDate": "2026-12-11",
-      "showName": "Dayavittu Gamanisi",
-      "description": "Four people from different fields embark on an unusual self-discovery journey, only to find their paths unexpectedly converging near the end, uniting them in transformation.",
-      "startDate": "2026-12-11T22:30:00",
-      "endDate": "2026-12-11T23:59:59",
-      "showTime": "22:30:00",
-      "endTime": "23:59:59",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f407998a02ea7df016ad47cd02d39fdc.jpg"
-    },
-    {
       "serverDate": "2026-12-12",
       "showName": "Dayavittu Gamanisi",
       "description": "Four people from different fields embark on an unusual self-discovery journey, only to find their paths unexpectedly converging near the end, uniting them in transformation.",
@@ -798,6 +699,105 @@
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5e8159d9d7fad594672203b97ac34085.jpg"
+    },
+    {
+      "serverDate": "2026-12-19",
+      "showName": "Apoorva Sangama",
+      "description": "Brothers Raj and Shankar choose opposing paths after goons murder their father. Raj turns outlaw seeking vengeance, Shankar joins the police force.",
+      "startDate": "2026-12-19T00:00:00",
+      "endDate": "2026-12-19T01:00:00",
+      "showTime": "00:00:00",
+      "endTime": "01:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5e8159d9d7fad594672203b97ac34085.jpg"
+    },
+    {
+      "serverDate": "2026-12-19",
+      "showName": "Kannad Gothilla",
+      "description": "A senior crime inspector investigates a complex case of people going missing in Bengaluru, taking every measure possible to uncover the truth.",
+      "startDate": "2026-12-19T01:00:00",
+      "endDate": "2026-12-19T03:30:00",
+      "showTime": "01:00:00",
+      "endTime": "03:30:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8d0a4b5be2d575e65d3d572a60bd75ae.jpg"
+    },
+    {
+      "serverDate": "2026-12-19",
+      "showName": "Dayavittu Gamanisi",
+      "description": "Four people from different fields embark on an unusual self-discovery journey, only to find their paths unexpectedly converging near the end, uniting them in transformation.",
+      "startDate": "2026-12-19T03:30:00",
+      "endDate": "2026-12-19T06:30:00",
+      "showTime": "03:30:00",
+      "endTime": "06:30:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f407998a02ea7df016ad47cd02d39fdc.jpg"
+    },
+    {
+      "serverDate": "2026-12-19",
+      "showName": "Thavarige Baa Thangi",
+      "description": "Aakash's parents falsely accuse Lakshmi of infidelity to secure a wealthy bride for him. However, her brother supports her.",
+      "startDate": "2026-12-19T06:30:00",
+      "endDate": "2026-12-19T10:00:00",
+      "showTime": "06:30:00",
+      "endTime": "10:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/09be694b376d809d3ab5f438c376a7a9.jpg"
+    },
+    {
+      "serverDate": "2026-12-19",
+      "showName": "Kiragoorina Gayyaligalu",
+      "description": "A village living in harmony faces challenges when politicians try to divide the people based on caste. Subsequently, female villagers take up the task of fighting the oppressors.",
+      "startDate": "2026-12-19T10:00:00",
+      "endDate": "2026-12-19T13:00:00",
+      "showTime": "10:00:00",
+      "endTime": "13:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bba9884c4e2d06d0014c78ee5ed5f8b7.jpg"
+    },
+    {
+      "serverDate": "2026-12-19",
+      "showName": "Mungaru Male",
+      "description": "Preetham loves Nandhini but gets heartbroken when he comes to know that her marriage is already fixed. Things change when she challenges him to win her heart.",
+      "startDate": "2026-12-19T13:00:00",
+      "endDate": "2026-12-19T16:00:00",
+      "showTime": "13:00:00",
+      "endTime": "16:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/69b1f1df05734a6506f08b7d152d2a49.jpg"
+    },
+    {
+      "serverDate": "2026-12-19",
+      "showName": "Kubera",
+      "description": "A secretive advisor to the wealthy faces a crisis when his past catches up, risking everything he has built and forcing him to confront long-buried secrets.",
+      "startDate": "2026-12-19T16:00:00",
+      "endDate": "2026-12-19T19:00:00",
+      "showTime": "16:00:00",
+      "endTime": "19:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0da1ae838752692317ca695f71a94791.jpg"
+    },
+    {
+      "serverDate": "2026-12-19",
+      "showName": "Tourist Family",
+      "description": "After the COVID-19 pandemic hits Sri Lanka, a family travels to India to begin a new life. Their arrival quickly transforms their new neighbourhood.",
+      "startDate": "2026-12-19T19:00:00",
+      "endDate": "2026-12-19T22:00:00",
+      "showTime": "19:00:00",
+      "endTime": "22:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/44ff27e433ea86e6360d2b89db106ff5.jpg"
+    },
+    {
+      "serverDate": "2026-12-19",
+      "showName": "Jersey",
+      "description": "Arjun, a talented but failed cricketer, decides to return to cricket in his late thirties driven by the desire to represent the Indian cricket team and fulfil his son's wish for a jersey as a gift.",
+      "startDate": "2026-12-19T22:00:00",
+      "endDate": "2026-12-19T23:59:59",
+      "showTime": "22:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5f383c24af50de239f035ee1820fa414.jpg"
     }
   ]
 }
