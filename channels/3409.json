@@ -8,149 +8,6 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/rojatv.png",
   "programs": [
     {
-      "serverDate": "2026-12-13",
-      "showName": "Veera",
-      "description": "Two friends decide to become leaders of their locality without engaging in violence. However, the two of them find themselves in a tricky situation when they kidnap a politician's daughter.",
-      "startDate": "2026-12-13T00:00:00",
-      "endDate": "2026-12-13T01:00:00",
-      "showTime": "00:00:00",
-      "endTime": "01:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/97990fd0a763b2889a0ee10a68a5b335.jpg"
-    },
-    {
-      "serverDate": "2026-12-13",
-      "showName": "Iravum Isaiyum",
-      "description": "A comprehensive compilation of peaceful melodious songs from evergreen movies is played to make the viewers fall into a blissful sleep.",
-      "startDate": "2026-12-13T01:00:00",
-      "endDate": "2026-12-13T03:30:00",
-      "showTime": "01:00:00",
-      "endTime": "03:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6d6bb10596a785e8902c047b301b16ab.jpg"
-    },
-    {
-      "serverDate": "2026-12-13",
-      "showName": "Isai Mazhai",
-      "description": "Isai Mazhai",
-      "startDate": "2026-12-13T03:30:00",
-      "endDate": "2026-12-13T06:00:00",
-      "showTime": "03:30:00",
-      "endTime": "06:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f11468a19c7d64770e31934b893e0ef8.jpg"
-    },
-    {
-      "serverDate": "2026-12-13",
-      "showName": "Anbodu Aanmeegam",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-13T06:00:00",
-      "endDate": "2026-12-13T07:00:00",
-      "showTime": "06:00:00",
-      "endTime": "07:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/527654008601c70a633d52873e5f862f.jpg"
-    },
-    {
-      "serverDate": "2026-12-13",
-      "showName": "Kalai Thendral",
-      "description": "A compilation of melodious Tamil songs composed and performed by various renowned artists is played back to back to enthral the audience.",
-      "startDate": "2026-12-13T07:00:00",
-      "endDate": "2026-12-13T08:00:00",
-      "showTime": "07:00:00",
-      "endTime": "08:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/69c3e55e6e6b1992fb6c3c5ba06d11ed.jpg"
-    },
-    {
-      "serverDate": "2026-12-13",
-      "showName": "Rewind",
-      "description": "A comprehensive compilation of some of the most popular songs from the 2000s composed by renowned musicians is played back to back.",
-      "startDate": "2026-12-13T08:00:00",
-      "endDate": "2026-12-13T09:00:00",
-      "showTime": "08:00:00",
-      "endTime": "09:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1ac8814757ef44a00c55fa4b057be0bc.jpg"
-    },
-    {
-      "serverDate": "2026-12-13",
-      "showName": "Muraimaman",
-      "description": "When his eloped sister and her lover return, Sirius and his brother welcome them. Later, Sirius falls in love with his sister's daughter, Indhu.",
-      "startDate": "2026-12-13T09:00:00",
-      "endDate": "2026-12-13T12:00:00",
-      "showTime": "09:00:00",
-      "endTime": "12:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c8e281eaafa39f2217eb6e1fd6269cc4.jpg"
-    },
-    {
-      "serverDate": "2026-12-13",
-      "showName": "Kadhal Kadhal",
-      "description": "A comprehensive compilation of romantic songs written and composed by a number of talented artists is played back-to-back.",
-      "startDate": "2026-12-13T12:00:00",
-      "endDate": "2026-12-13T13:00:00",
-      "showTime": "12:00:00",
-      "endTime": "13:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dd2cd6f77d93a501a82305eb275b4f42.jpg"
-    },
-    {
-      "serverDate": "2026-12-13",
-      "showName": "Vetri Kodi Kattu",
-      "description": "Sekhar and Muthuraman are tricked by a con man who promises them visas to fly to Dubai. In order to protect their families from any harm, they decide to swap addresses.",
-      "startDate": "2026-12-13T13:00:00",
-      "endDate": "2026-12-13T16:00:00",
-      "showTime": "13:00:00",
-      "endTime": "16:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/01ab39989c32482a38d1a5431dd7ea45.jpg"
-    },
-    {
-      "serverDate": "2026-12-13",
-      "showName": "Songs Of The Day",
-      "description": "A comprehensive compilation of movie songs is played in quick succession.",
-      "startDate": "2026-12-13T16:00:00",
-      "endDate": "2026-12-13T18:00:00",
-      "showTime": "16:00:00",
-      "endTime": "18:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/eaf25eeb57d0d778d2e415089fd5b411.jpg"
-    },
-    {
-      "serverDate": "2026-12-13",
-      "showName": "Devotional Time",
-      "description": "30 minutes of beautiful scenery and a cappella singing to enrich your day.",
-      "startDate": "2026-12-13T18:00:00",
-      "endDate": "2026-12-13T19:00:00",
-      "showTime": "18:00:00",
-      "endTime": "19:00:00",
-      "showCategory": "Special",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8196cd35ba885d21c33bffc28809b417.jpg"
-    },
-    {
-      "serverDate": "2026-12-13",
-      "showName": "Naanayam",
-      "description": "Ravi is an electronics engineer who works in a bank and is in love with Nandini. However, his life turns upside down when Fareed, a criminal, blackmails him into robbing the bank.",
-      "startDate": "2026-12-13T19:00:00",
-      "endDate": "2026-12-13T22:00:00",
-      "showTime": "19:00:00",
-      "endTime": "22:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/981d6349e597dba0aef7462bf1fd6abc.jpg"
-    },
-    {
-      "serverDate": "2026-12-13",
-      "showName": "Vandi",
-      "description": "Three roommates struggle to make a living in the city. Eventually, a simple misunderstanding between a missing and stolen bike pushes them into a sea of complex problems.",
-      "startDate": "2026-12-13T22:00:00",
-      "endDate": "2026-12-13T23:59:59",
-      "showTime": "22:00:00",
-      "endTime": "23:59:59",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbf4d7a2cf861c7c54bb0fff340acce4.jpg"
-    },
-    {
       "serverDate": "2026-12-14",
       "showName": "Vandi",
       "description": "Three roommates struggle to make a living in the city. Eventually, a simple misunderstanding between a missing and stolen bike pushes them into a sea of complex problems.",
@@ -339,36 +196,36 @@
     },
     {
       "serverDate": "2026-12-15",
-      "showName": "Kaalai Thendral",
-      "description": "A comprehensive compilation of renowned songs from movies are played back to back.",
+      "showName": "Kalai Thendral",
+      "description": "A compilation of melodious Tamil songs composed and performed by various renowned artists is played back to back to enthral the audience.",
       "startDate": "2026-12-15T07:00:00",
       "endDate": "2026-12-15T08:00:00",
       "showTime": "07:00:00",
       "endTime": "08:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7dde4a3c4bcd186b1200fc764f4d4d22.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/69c3e55e6e6b1992fb6c3c5ba06d11ed.jpg"
     },
     {
       "serverDate": "2026-12-15",
-      "showName": "Kalakkal Paadalgal",
-      "description": "Kalakkal Paadalgal",
+      "showName": "Rewind",
+      "description": "A comprehensive compilation of some of the most popular songs from the 2000s composed by renowned musicians is played back to back.",
       "startDate": "2026-12-15T08:00:00",
       "endDate": "2026-12-15T09:00:00",
       "showTime": "08:00:00",
       "endTime": "09:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d65e23688b1532348ed04dd5c9d9640d.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1ac8814757ef44a00c55fa4b057be0bc.jpg"
     },
     {
       "serverDate": "2026-12-15",
-      "showName": "Movie",
-      "description": "Bringing the best in television.",
+      "showName": "Aaru",
+      "description": "Aaru finds a mentor in Viswanathan who runs a gang under the cover of a real estate business. However, when Viswanathan betrays him by killing his friends, he vows to exact revenge.",
       "startDate": "2026-12-15T09:00:00",
       "endDate": "2026-12-15T12:00:00",
       "showTime": "09:00:00",
       "endTime": "12:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8b420b6e3cac44832b4063d9e5252b19.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8ef5e8b16b57a0c4ca5929544a10d5fc.jpg"
     },
     {
       "serverDate": "2026-12-15",
@@ -383,14 +240,14 @@
     },
     {
       "serverDate": "2026-12-15",
-      "showName": "Movie",
-      "description": "Bringing the best in television.",
+      "showName": "Nilave Vaa",
+      "description": "Nilave Vaa",
       "startDate": "2026-12-15T13:00:00",
       "endDate": "2026-12-15T16:00:00",
       "showTime": "13:00:00",
       "endTime": "16:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8b420b6e3cac44832b4063d9e5252b19.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/80ce749394484eca4ae4c60319509588.jpg"
     },
     {
       "serverDate": "2026-12-15",
@@ -416,36 +273,36 @@
     },
     {
       "serverDate": "2026-12-15",
-      "showName": "Movie",
-      "description": "Bringing the best in television.",
+      "showName": "Rhythm",
+      "description": "Karthikeyan, a photo editor in Mumbai, is a widower whose parents wish to see him settled and happy. Chitra, a widow with a son, gives them hope, unaware that their pasts are intertwined.",
       "startDate": "2026-12-15T19:00:00",
       "endDate": "2026-12-15T22:00:00",
       "showTime": "19:00:00",
       "endTime": "22:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8b420b6e3cac44832b4063d9e5252b19.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f37a5354ce913260824b60c36f2a546f.jpg"
     },
     {
       "serverDate": "2026-12-15",
-      "showName": "Movie",
-      "description": "Bringing the best in television.",
+      "showName": "12 B",
+      "description": "A young man misses his bus while on his way to a job interview. The story explores the idea on both counts; what would happen if he gets the bus and what would happen if he misses it.",
       "startDate": "2026-12-15T22:00:00",
       "endDate": "2026-12-15T23:59:59",
       "showTime": "22:00:00",
       "endTime": "23:59:59",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8b420b6e3cac44832b4063d9e5252b19.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6663c8026d262683fd8470cbbf886a99.jpg"
     },
     {
       "serverDate": "2026-12-16",
-      "showName": "Movie",
-      "description": "Bringing the best in television.",
+      "showName": "12 B",
+      "description": "A young man misses his bus while on his way to a job interview. The story explores the idea on both counts; what would happen if he gets the bus and what would happen if he misses it.",
       "startDate": "2026-12-16T00:00:00",
       "endDate": "2026-12-16T01:00:00",
       "showTime": "00:00:00",
       "endTime": "01:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8b420b6e3cac44832b4063d9e5252b19.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6663c8026d262683fd8470cbbf886a99.jpg"
     },
     {
       "serverDate": "2026-12-16",
@@ -511,7 +368,7 @@
       "showTime": "09:00:00",
       "endTime": "12:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-16",
@@ -533,7 +390,7 @@
       "showTime": "13:00:00",
       "endTime": "16:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-16",
@@ -566,7 +423,7 @@
       "showTime": "19:00:00",
       "endTime": "22:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-16",
@@ -577,7 +434,7 @@
       "showTime": "22:00:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-17",
@@ -588,7 +445,7 @@
       "showTime": "00:00:00",
       "endTime": "01:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-17",
@@ -654,7 +511,7 @@
       "showTime": "09:00:00",
       "endTime": "12:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-17",
@@ -676,7 +533,7 @@
       "showTime": "13:00:00",
       "endTime": "16:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-17",
@@ -709,7 +566,7 @@
       "showTime": "19:00:00",
       "endTime": "22:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-17",
@@ -720,7 +577,7 @@
       "showTime": "22:00:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-18",
@@ -731,7 +588,7 @@
       "showTime": "00:00:00",
       "endTime": "01:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-18",
@@ -797,7 +654,7 @@
       "showTime": "09:00:00",
       "endTime": "12:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-18",
@@ -819,7 +676,7 @@
       "showTime": "13:00:00",
       "endTime": "16:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-18",
@@ -852,7 +709,7 @@
       "showTime": "19:00:00",
       "endTime": "22:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-18",
@@ -863,7 +720,7 @@
       "showTime": "22:00:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-19",
@@ -874,7 +731,7 @@
       "showTime": "00:00:00",
       "endTime": "01:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-19",
@@ -940,7 +797,7 @@
       "showTime": "09:00:00",
       "endTime": "12:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-19",
@@ -962,7 +819,7 @@
       "showTime": "13:00:00",
       "endTime": "16:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-19",
@@ -995,7 +852,7 @@
       "showTime": "19:00:00",
       "endTime": "22:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-19",
@@ -1006,7 +863,7 @@
       "showTime": "22:00:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-20",
@@ -1017,7 +874,7 @@
       "showTime": "00:00:00",
       "endTime": "01:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-20",
@@ -1083,7 +940,7 @@
       "showTime": "09:00:00",
       "endTime": "12:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-20",
@@ -1105,7 +962,7 @@
       "showTime": "13:00:00",
       "endTime": "16:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-20",
@@ -1138,7 +995,7 @@
       "showTime": "19:00:00",
       "endTime": "22:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-20",
@@ -1149,7 +1006,150 @@
       "showTime": "22:00:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a510b955866769b4274a15f68db34e11.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2026-12-21",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-21T00:00:00",
+      "endDate": "2026-12-21T01:00:00",
+      "showTime": "00:00:00",
+      "endTime": "01:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2026-12-21",
+      "showName": "Iravum Isaiyum",
+      "description": "A comprehensive compilation of peaceful melodious songs from evergreen movies is played to make the viewers fall into a blissful sleep.",
+      "startDate": "2026-12-21T01:00:00",
+      "endDate": "2026-12-21T03:30:00",
+      "showTime": "01:00:00",
+      "endTime": "03:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6d6bb10596a785e8902c047b301b16ab.jpg"
+    },
+    {
+      "serverDate": "2026-12-21",
+      "showName": "Isai Mazhai",
+      "description": "Isai Mazhai",
+      "startDate": "2026-12-21T03:30:00",
+      "endDate": "2026-12-21T06:00:00",
+      "showTime": "03:30:00",
+      "endTime": "06:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f11468a19c7d64770e31934b893e0ef8.jpg"
+    },
+    {
+      "serverDate": "2026-12-21",
+      "showName": "Anbodu Aanmeegam",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-21T06:00:00",
+      "endDate": "2026-12-21T07:00:00",
+      "showTime": "06:00:00",
+      "endTime": "07:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/527654008601c70a633d52873e5f862f.jpg"
+    },
+    {
+      "serverDate": "2026-12-21",
+      "showName": "Kaalai Thendral",
+      "description": "A comprehensive compilation of renowned songs from movies are played back to back.",
+      "startDate": "2026-12-21T07:00:00",
+      "endDate": "2026-12-21T08:00:00",
+      "showTime": "07:00:00",
+      "endTime": "08:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7dde4a3c4bcd186b1200fc764f4d4d22.jpg"
+    },
+    {
+      "serverDate": "2026-12-21",
+      "showName": "Kalakkal Paadalgal",
+      "description": "Kalakkal Paadalgal",
+      "startDate": "2026-12-21T08:00:00",
+      "endDate": "2026-12-21T09:00:00",
+      "showTime": "08:00:00",
+      "endTime": "09:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d65e23688b1532348ed04dd5c9d9640d.jpg"
+    },
+    {
+      "serverDate": "2026-12-21",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-21T09:00:00",
+      "endDate": "2026-12-21T12:00:00",
+      "showTime": "09:00:00",
+      "endTime": "12:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2026-12-21",
+      "showName": "Kadhal Kadhal",
+      "description": "A comprehensive compilation of romantic songs written and composed by a number of talented artists is played back-to-back.",
+      "startDate": "2026-12-21T12:00:00",
+      "endDate": "2026-12-21T13:00:00",
+      "showTime": "12:00:00",
+      "endTime": "13:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dd2cd6f77d93a501a82305eb275b4f42.jpg"
+    },
+    {
+      "serverDate": "2026-12-21",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-21T13:00:00",
+      "endDate": "2026-12-21T16:00:00",
+      "showTime": "13:00:00",
+      "endTime": "16:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2026-12-21",
+      "showName": "Songs Of The Day",
+      "description": "A comprehensive compilation of movie songs is played in quick succession.",
+      "startDate": "2026-12-21T16:00:00",
+      "endDate": "2026-12-21T18:00:00",
+      "showTime": "16:00:00",
+      "endTime": "18:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/eaf25eeb57d0d778d2e415089fd5b411.jpg"
+    },
+    {
+      "serverDate": "2026-12-21",
+      "showName": "Devotional Time",
+      "description": "30 minutes of beautiful scenery and a cappella singing to enrich your day.",
+      "startDate": "2026-12-21T18:00:00",
+      "endDate": "2026-12-21T19:00:00",
+      "showTime": "18:00:00",
+      "endTime": "19:00:00",
+      "showCategory": "Special",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8196cd35ba885d21c33bffc28809b417.jpg"
+    },
+    {
+      "serverDate": "2026-12-21",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-21T19:00:00",
+      "endDate": "2026-12-21T22:00:00",
+      "showTime": "19:00:00",
+      "endTime": "22:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2026-12-21",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-21T22:00:00",
+      "endDate": "2026-12-21T23:59:59",
+      "showTime": "22:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     }
   ]
 }
