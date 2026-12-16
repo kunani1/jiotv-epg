@@ -848,8 +848,19 @@
       "showName": "Dig More Japan!",
       "description": "A comprehensive compilation of programmes that highlights Japan through its wildlife, landscapes, art, technology, lifestyle, food and communities is presented.",
       "startDate": "2026-12-16T05:15:00",
-      "endDate": "2026-12-16T05:25:00",
+      "endDate": "2026-12-16T05:20:00",
       "showTime": "05:15:00",
+      "endTime": "05:20:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/edcdff2c3c311b95265cdf52c3411c70.jpg"
+    },
+    {
+      "serverDate": "2026-12-16",
+      "showName": "Dig More Japan!",
+      "description": "A comprehensive compilation of programmes that highlights Japan through its wildlife, landscapes, art, technology, lifestyle, food and communities is presented.",
+      "startDate": "2026-12-16T05:20:00",
+      "endDate": "2026-12-16T05:25:00",
+      "showTime": "05:20:00",
       "endTime": "05:25:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/edcdff2c3c311b95265cdf52c3411c70.jpg"
@@ -6117,11 +6128,33 @@
       "showName": "NHK Newsline",
       "description": "Hourly news updates featuring current affairs, business news, financial updates and global weather forecasts.",
       "startDate": "2026-12-22T20:30:00",
-      "endDate": "2026-12-22T21:00:00",
+      "endDate": "2026-12-22T20:45:00",
       "showTime": "20:30:00",
-      "endTime": "21:00:00",
+      "endTime": "20:45:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/594d35336a1c2503ee285578a714c2c0.jpg"
+    },
+    {
+      "serverDate": "2026-12-22",
+      "showName": "MATSURI: The Heartbeat of Japan",
+      "description": "Traditional festivals called *matsuri* are found all over Japan. They present a diverse selection of *matsuri* and the preparations leading up to them. Each *matsuri* showcases a different side to Japan.",
+      "startDate": "2026-12-22T20:45:00",
+      "endDate": "2026-12-22T20:55:00",
+      "showTime": "20:45:00",
+      "endTime": "20:55:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/da344c5951628b610caac1744dc99c98.jpg"
+    },
+    {
+      "serverDate": "2026-12-22",
+      "showName": "One in Every Japanese",
+      "description": "Unravelling the diversity of Japanese society based on statistical data.",
+      "startDate": "2026-12-22T20:55:00",
+      "endDate": "2026-12-22T21:00:00",
+      "showTime": "20:55:00",
+      "endTime": "21:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/57e452c3cda73ab626100849d6f371e1.jpg"
     },
     {
       "serverDate": "2026-12-22",
@@ -6139,22 +6172,33 @@
       "showName": "NHK Newsline",
       "description": "Hourly news updates featuring current affairs, business news, financial updates and global weather forecasts.",
       "startDate": "2026-12-22T21:30:00",
-      "endDate": "2026-12-22T22:00:00",
+      "endDate": "2026-12-22T21:45:00",
       "showTime": "21:30:00",
-      "endTime": "22:00:00",
+      "endTime": "21:45:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/594d35336a1c2503ee285578a714c2c0.jpg"
     },
     {
       "serverDate": "2026-12-22",
-      "showName": "Grand Sumo Highlights",
-      "description": "Sumo highlights from a range of tournaments that have taken place across the globe. Sumo is one of the most traditional Japanese sports and boasts a history going back more than 1500 years.",
+      "showName": "Cinematic Journey",
+      "description": "Kyle Card hikes the long trail around majestic Mt Fuji and discovers its secrets.",
+      "startDate": "2026-12-22T21:45:00",
+      "endDate": "2026-12-22T22:00:00",
+      "showTime": "21:45:00",
+      "endTime": "22:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3abbc584bd110dea6ff9c0f7c847bd62.jpg"
+    },
+    {
+      "serverDate": "2026-12-22",
+      "showName": "Activate Your Japanese",
+      "description": "Learning how to make the most of one's Japanese skills. Showcasing dramas that feature useful communication strategies, snappy videos about onomatopoeia, and documentaries on senpai in Japan.",
       "startDate": "2026-12-22T22:00:00",
       "endDate": "2026-12-22T22:15:00",
       "showTime": "22:00:00",
       "endTime": "22:15:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/abfb45dab3ffb5ce2be33838d0dda75e.jpg"
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/eaa45f2bda299f26e23462674489be1f.jpg"
     },
     {
       "serverDate": "2026-12-22",
@@ -6172,33 +6216,44 @@
       "showName": "Dining with the Chef Mini",
       "description": "The techniques, ingredients and harmony of Japanese food recipes in just five minutes. Chef Rika cooks alongside master chef Tatsuo Saito to show viewers how to prepare delicious Japanese dishes at home.",
       "startDate": "2026-12-22T22:25:00",
-      "endDate": "2026-12-22T22:27:00",
+      "endDate": "2026-12-22T22:30:00",
       "showTime": "22:25:00",
-      "endTime": "22:27:00",
+      "endTime": "22:30:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1863f304b6077ae2d50c6d1b7f78498a.jpg"
-    },
-    {
-      "serverDate": "2026-12-22",
-      "showName": "Sumopedia",
-      "description": "Sumopedia enriches your sumo experience with information on the techniques, traditions and famous wrestlers of the past. The rules may be simple, but there is a lot more to sumo than meets the eye.",
-      "startDate": "2026-12-22T22:27:00",
-      "endDate": "2026-12-22T22:30:00",
-      "showTime": "22:27:00",
-      "endTime": "22:30:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9f3bdcd6561de5055cca5bc33f174c0f.jpg"
     },
     {
       "serverDate": "2026-12-22",
       "showName": "NHK Newsline",
       "description": "Hourly news updates featuring current affairs, business news, financial updates and global weather forecasts.",
       "startDate": "2026-12-22T22:30:00",
-      "endDate": "2026-12-22T23:00:00",
+      "endDate": "2026-12-22T22:45:00",
       "showTime": "22:30:00",
-      "endTime": "23:00:00",
+      "endTime": "22:45:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/594d35336a1c2503ee285578a714c2c0.jpg"
+    },
+    {
+      "serverDate": "2026-12-22",
+      "showName": "Century Signboards",
+      "description": "Explores Japan's oldest establishments that have survived and thrived for over 100 years. Behind them are stories of hardships and a skilful blend of tradition and innovation.",
+      "startDate": "2026-12-22T22:45:00",
+      "endDate": "2026-12-22T22:55:00",
+      "showTime": "22:45:00",
+      "endTime": "22:55:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2f1dd6394bbc0f7ba188694bd73382e1.jpg"
+    },
+    {
+      "serverDate": "2026-12-22",
+      "showName": "Japan From Above: Up Close",
+      "description": "An aerial journey across 21st century Japan, a bird's-eye view of unique landscapes as well as intimate portraits of the people who inhabit the archipelago.",
+      "startDate": "2026-12-22T22:55:00",
+      "endDate": "2026-12-22T23:00:00",
+      "showTime": "22:55:00",
+      "endTime": "23:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/feafd74340a1f24b06b3dfcd6eeb4975.jpg"
     },
     {
       "serverDate": "2026-12-22",
@@ -6213,14 +6268,25 @@
     },
     {
       "serverDate": "2026-12-22",
-      "showName": "Newsroom Tokyo",
-      "description": "Comprehensive coverage of events in Japan and Asia. It explains the day's developments and what is behind them.",
+      "showName": "NHK Newsline",
+      "description": "Hourly news updates featuring current affairs, business news, financial updates and global weather forecasts.",
       "startDate": "2026-12-22T23:30:00",
-      "endDate": "2026-12-22T23:58:00",
+      "endDate": "2026-12-22T23:45:00",
       "showTime": "23:30:00",
+      "endTime": "23:45:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/594d35336a1c2503ee285578a714c2c0.jpg"
+    },
+    {
+      "serverDate": "2026-12-22",
+      "showName": "Biz Stream",
+      "description": "Focusing on the latest Japanese business trends, corporate strategies, and technologies while looking behind the scenes to discuss their global impact from a variety of perspectives.",
+      "startDate": "2026-12-22T23:45:00",
+      "endDate": "2026-12-22T23:58:00",
+      "showTime": "23:45:00",
       "endTime": "23:58:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dbb5506a31909758b1d4ff5e425681fb.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/45dbc43fc5bfbba83b6d2a1584a994b9.jpg"
     },
     {
       "serverDate": "2026-12-22",
