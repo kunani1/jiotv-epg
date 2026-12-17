@@ -625,22 +625,33 @@
     },
     {
       "serverDate": "2026-12-20",
-      "showName": "Eredivisie Soccer",
-      "description": "Professional football teams compete against each other in order to emerge victorious in the Eredivisie, a premier football tournament in the Netherlands.",
+      "showName": "T20 Cricket",
+      "description": "Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.",
       "startDate": "2026-12-20T03:30:00",
-      "endDate": "2026-12-20T05:30:00",
+      "endDate": "2026-12-20T04:00:00",
       "showTime": "03:30:00",
-      "endTime": "05:30:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7c42ec8ca139cb99d6d70a363a8ee46f.jpg"
+      "endTime": "04:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3bd907a139e61a689bbde89266428f6c.jpg"
+    },
+    {
+      "serverDate": "2026-12-20",
+      "showName": "Dutch League Highlights",
+      "description": "Highlights of the Dutch League wherein professional football players compete against each other to emerge victorious and win the coveted trophy.",
+      "startDate": "2026-12-20T04:00:00",
+      "endDate": "2026-12-20T05:00:00",
+      "showTime": "04:00:00",
+      "endTime": "05:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7501421cf8e985b6e763da06461b8e28.jpg"
     },
     {
       "serverDate": "2026-12-20",
       "showName": "AEW PPV 2026",
       "description": "AEW PPV 2026",
-      "startDate": "2026-12-20T05:30:00",
+      "startDate": "2026-12-20T05:00:00",
       "endDate": "2026-12-20T11:00:00",
-      "showTime": "05:30:00",
+      "showTime": "05:00:00",
       "endTime": "11:00:00",
       "showCategory": "Sports non-event",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e5a83719b0922e522db4f455d3bf1dbd.jpg"

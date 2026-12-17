@@ -661,22 +661,11 @@
       "showName": "One World",
       "description": "The host delivers the latest headlines from across the globe and discusses a myriad of topics with contributors and experts.",
       "startDate": "2026-12-17T21:30:00",
-      "endDate": "2026-12-17T22:00:00",
-      "showTime": "21:30:00",
-      "endTime": "22:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8a4f72419074efbbea62a600c90e3112.jpg"
-    },
-    {
-      "serverDate": "2026-12-17",
-      "showName": "CNN Creators",
-      "description": "The host presents a comprehensive and detailed report, elucidating on the latest news and developments from across the region.",
-      "startDate": "2026-12-17T22:00:00",
       "endDate": "2026-12-17T22:30:00",
-      "showTime": "22:00:00",
+      "showTime": "21:30:00",
       "endTime": "22:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e8919db83d25033571668ce1234ff461.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8a4f72419074efbbea62a600c90e3112.jpg"
     },
     {
       "serverDate": "2026-12-17",
@@ -1002,11 +991,22 @@
       "showName": "One World",
       "description": "The host delivers the latest headlines from across the globe and discusses a myriad of topics with contributors and experts.",
       "startDate": "2026-12-18T21:30:00",
-      "endDate": "2026-12-18T22:30:00",
+      "endDate": "2026-12-18T22:00:00",
       "showTime": "21:30:00",
-      "endTime": "22:30:00",
+      "endTime": "22:00:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8a4f72419074efbbea62a600c90e3112.jpg"
+    },
+    {
+      "serverDate": "2026-12-18",
+      "showName": "CNN Creators",
+      "description": "The host presents a comprehensive and detailed report, elucidating on the latest news and developments from across the region.",
+      "startDate": "2026-12-18T22:00:00",
+      "endDate": "2026-12-18T22:30:00",
+      "showTime": "22:00:00",
+      "endTime": "22:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e8919db83d25033571668ce1234ff461.jpg"
     },
     {
       "serverDate": "2026-12-18",
@@ -1915,11 +1915,22 @@
       "showName": "CNN Newsroom Sunday",
       "description": "The host presents an in-depth analysis of some of the week's top social, economic and political stories from around the world.",
       "startDate": "2026-12-21T05:30:00",
-      "endDate": "2026-12-21T07:30:00",
+      "endDate": "2026-12-21T06:30:00",
       "showTime": "05:30:00",
-      "endTime": "07:30:00",
+      "endTime": "06:30:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bf79104eaa01eb966fdd6c2a84b17c04.jpg"
+    },
+    {
+      "serverDate": "2026-12-21",
+      "showName": "The Whole Story With Anderson Cooper",
+      "description": "Host Anderson Cooper sheds light on significant international events and invites prominent personalities to share their insights on them.",
+      "startDate": "2026-12-21T06:30:00",
+      "endDate": "2026-12-21T07:30:00",
+      "showTime": "06:30:00",
+      "endTime": "07:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8938319f642a758341f0269b06db63a2.jpg"
     },
     {
       "serverDate": "2026-12-21",

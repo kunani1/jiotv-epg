@@ -287,19 +287,8 @@
       "showName": "Dardnashak",
       "description": "Bringing the best in television.",
       "startDate": "2026-12-17T07:00:00",
-      "endDate": "2026-12-17T07:30:00",
-      "showTime": "07:00:00",
-      "endTime": "07:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b06a640b82f19ed73dd6341e012b4f0e.jpg"
-    },
-    {
-      "serverDate": "2026-12-17",
-      "showName": "Dardnashak",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-17T07:30:00",
       "endDate": "2026-12-17T08:00:00",
-      "showTime": "07:30:00",
+      "showTime": "07:00:00",
       "endTime": "08:00:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b06a640b82f19ed73dd6341e012b4f0e.jpg"
@@ -496,19 +485,8 @@
       "showName": "Dardnashak",
       "description": "Bringing the best in television.",
       "startDate": "2026-12-18T07:00:00",
-      "endDate": "2026-12-18T07:30:00",
-      "showTime": "07:00:00",
-      "endTime": "07:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b06a640b82f19ed73dd6341e012b4f0e.jpg"
-    },
-    {
-      "serverDate": "2026-12-18",
-      "showName": "Dardnashak",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-18T07:30:00",
       "endDate": "2026-12-18T08:00:00",
-      "showTime": "07:30:00",
+      "showTime": "07:00:00",
       "endTime": "08:00:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b06a640b82f19ed73dd6341e012b4f0e.jpg"
@@ -518,11 +496,55 @@
       "showName": "Kanmani Anbudan",
       "description": "The bond of Kanmani and Vennila, two close friends, undergoes a tough trial when they both fall in love with the same person.",
       "startDate": "2026-12-18T08:00:00",
-      "endDate": "2026-12-18T10:30:00",
+      "endDate": "2026-12-18T08:30:00",
       "showTime": "08:00:00",
-      "endTime": "10:30:00",
+      "endTime": "08:30:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/013c17462cf4402bb4e936a93b0788ae.jpg"
+    },
+    {
+      "serverDate": "2026-12-18",
+      "showName": "Thendrale Mella Pesu",
+      "description": "Ilamathi, a courageous and kind-hearted girl, gets caught in the middle of chaos when a daring cop and a reckless goon express their affection towards her.",
+      "startDate": "2026-12-18T08:30:00",
+      "endDate": "2026-12-18T09:00:00",
+      "showTime": "08:30:00",
+      "endTime": "09:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ca1c99a1d5a1b1d7a6c8cfc123f667ae.jpg"
+    },
+    {
+      "serverDate": "2026-12-18",
+      "showName": "Sri Vignesh Ad Agencey",
+      "description": "An advertising agency showcases its wide range of services, helping brands grow through creative campaigns, marketing strategies and commercial promotions tailored to client needs.",
+      "startDate": "2026-12-18T09:00:00",
+      "endDate": "2026-12-18T09:30:00",
+      "showTime": "09:00:00",
+      "endTime": "09:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fe5f3186a6fc29f0c92ea00f41aed7e4.jpg"
+    },
+    {
+      "serverDate": "2026-12-18",
+      "showName": "Sri Vignesh Ad Agencey",
+      "description": "Sri Vignesh Ad Agencey",
+      "startDate": "2026-12-18T09:30:00",
+      "endDate": "2026-12-18T10:00:00",
+      "showTime": "09:30:00",
+      "endTime": "10:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fe5f3186a6fc29f0c92ea00f41aed7e4.jpg"
+    },
+    {
+      "serverDate": "2026-12-18",
+      "showName": "Sri Vignesh Ad Agencey",
+      "description": "An advertising agency showcases its wide range of services, helping brands grow through creative campaigns, marketing strategies and commercial promotions tailored to client needs.",
+      "startDate": "2026-12-18T10:00:00",
+      "endDate": "2026-12-18T10:30:00",
+      "showTime": "10:00:00",
+      "endTime": "10:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fe5f3186a6fc29f0c92ea00f41aed7e4.jpg"
     },
     {
       "serverDate": "2026-12-18",
@@ -636,25 +658,25 @@
     },
     {
       "serverDate": "2026-12-19",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Calls",
+      "description": "Nandhini decides to work in a call center because of family problems. However, her manager gives her a target to achieve within a day, or else she will be fired from the job.",
       "startDate": "2026-12-19T00:00:00",
-      "endDate": "2026-12-19T01:30:00",
+      "endDate": "2026-12-19T02:30:00",
       "showTime": "00:00:00",
-      "endTime": "01:30:00",
+      "endTime": "02:30:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/29e9c96a501179b9ee7932871df686f6.jpg"
     },
     {
       "serverDate": "2026-12-19",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-19T01:30:00",
+      "showName": "Dark",
+      "description": "Dark",
+      "startDate": "2026-12-19T02:30:00",
       "endDate": "2026-12-19T05:00:00",
-      "showTime": "01:30:00",
+      "showTime": "02:30:00",
       "endTime": "05:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "showCategory": "Short Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
     },
     {
       "serverDate": "2026-12-19",
@@ -702,25 +724,14 @@
     },
     {
       "serverDate": "2026-12-19",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Dardnashak",
+      "description": "Bringing the best in television.",
       "startDate": "2026-12-19T07:00:00",
-      "endDate": "2026-12-19T07:30:00",
-      "showTime": "07:00:00",
-      "endTime": "07:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
-    },
-    {
-      "serverDate": "2026-12-19",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-19T07:30:00",
       "endDate": "2026-12-19T08:00:00",
-      "showTime": "07:30:00",
+      "showTime": "07:00:00",
       "endTime": "08:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b06a640b82f19ed73dd6341e012b4f0e.jpg"
     },
     {
       "serverDate": "2026-12-19",
@@ -735,25 +746,47 @@
     },
     {
       "serverDate": "2026-12-19",
-      "showName": "Mahabharatham",
-      "description": "A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.",
+      "showName": "Kanmani Anbudan",
+      "description": "The bond of Kanmani and Vennila, two close friends, undergoes a tough trial when they both fall in love with the same person.",
       "startDate": "2026-12-19T08:30:00",
-      "endDate": "2026-12-19T09:30:00",
+      "endDate": "2026-12-19T09:00:00",
       "showTime": "08:30:00",
-      "endTime": "09:30:00",
+      "endTime": "09:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a0c7dc62567100a22ac3a54d46906fba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/013c17462cf4402bb4e936a93b0788ae.jpg"
     },
     {
       "serverDate": "2026-12-19",
-      "showName": "Kanmani Anbudan",
-      "description": "The bond of Kanmani and Vennila, two close friends, undergoes a tough trial when they both fall in love with the same person.",
+      "showName": "Sri Vignesh Ad Agencey",
+      "description": "Sri Vignesh Ad Agencey",
+      "startDate": "2026-12-19T09:00:00",
+      "endDate": "2026-12-19T09:30:00",
+      "showTime": "09:00:00",
+      "endTime": "09:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fe5f3186a6fc29f0c92ea00f41aed7e4.jpg"
+    },
+    {
+      "serverDate": "2026-12-19",
+      "showName": "Sri Vignesh Ad Agencey",
+      "description": "Sri Vignesh Ad Agencey",
       "startDate": "2026-12-19T09:30:00",
-      "endDate": "2026-12-19T10:30:00",
+      "endDate": "2026-12-19T10:00:00",
       "showTime": "09:30:00",
+      "endTime": "10:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fe5f3186a6fc29f0c92ea00f41aed7e4.jpg"
+    },
+    {
+      "serverDate": "2026-12-19",
+      "showName": "Sri Vignesh Ad Agencey",
+      "description": "Sri Vignesh Ad Agencey",
+      "startDate": "2026-12-19T10:00:00",
+      "endDate": "2026-12-19T10:30:00",
+      "showTime": "10:00:00",
       "endTime": "10:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/013c17462cf4402bb4e936a93b0788ae.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fe5f3186a6fc29f0c92ea00f41aed7e4.jpg"
     },
     {
       "serverDate": "2026-12-19",
@@ -768,25 +801,25 @@
     },
     {
       "serverDate": "2026-12-19",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "NGK",
+      "description": "Nandha Gopalan Kumaran, a social worker, is forced to join politics to help his village. He faces various obstacles while learning the tricks to survive in power.",
       "startDate": "2026-12-19T12:00:00",
       "endDate": "2026-12-19T15:00:00",
       "showTime": "12:00:00",
       "endTime": "15:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7f1179bee2ef823346067ad1491c069d.jpg"
     },
     {
       "serverDate": "2026-12-19",
-      "showName": "U-Turn",
-      "description": "Rachana, an intern at a newspaper, investigates accidents occurring on a flyover with the help of a crime reporter. However, the situation changes when she is accused of murder.",
+      "showName": "Meaghamann",
+      "description": "Chitti works for a powerful drug lord named Jothi and remains busy expanding their criminal activities. However, his trusted assistant, Shiva, secretly hatches a different plan for him.",
       "startDate": "2026-12-19T15:00:00",
       "endDate": "2026-12-19T18:00:00",
       "showTime": "15:00:00",
       "endTime": "18:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/75988ba1f59d014fc2cfa52027c8aed9.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a3b7933cf868a14d1002da921ac1169f.jpg"
     },
     {
       "serverDate": "2026-12-19",
@@ -801,47 +834,47 @@
     },
     {
       "serverDate": "2026-12-19",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Maara",
+      "description": "Paaru, a meticulous restoration architect, embarks on a fantastical quest to locate the happy-go-lucky man whose village wall illustrations evoke a fond childhood memory of hers.",
       "startDate": "2026-12-19T19:30:00",
       "endDate": "2026-12-19T23:00:00",
       "showTime": "19:30:00",
       "endTime": "23:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fc76c63e80c900fb8e71eaaf51246d81.jpg"
     },
     {
       "serverDate": "2026-12-19",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Porinju Mariyam Jose",
+      "description": "Porinju, Mariyam and Jose are three childhood friends whose lives take an abrupt turn when the boys get on the wrong side of a powerful man.",
       "startDate": "2026-12-19T23:00:00",
       "endDate": "2026-12-19T23:59:59",
       "showTime": "23:00:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a4c5ed3a7dfbadaea18429dc0f332c3c.jpg"
     },
     {
       "serverDate": "2026-12-20",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Porinju Mariyam Jose",
+      "description": "Porinju, Mariyam and Jose are three childhood friends whose lives take an abrupt turn when the boys get on the wrong side of a powerful man.",
       "startDate": "2026-12-20T00:00:00",
-      "endDate": "2026-12-20T02:00:00",
+      "endDate": "2026-12-20T02:30:00",
       "showTime": "00:00:00",
-      "endTime": "02:00:00",
+      "endTime": "02:30:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a4c5ed3a7dfbadaea18429dc0f332c3c.jpg"
     },
     {
       "serverDate": "2026-12-20",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-20T02:00:00",
+      "showName": "Jothi",
+      "description": "Aruljothi is a young pregnant woman. Somehow during her brief absence, her unborn child is mysteriously removed and abducted from her womb.",
+      "startDate": "2026-12-20T02:30:00",
       "endDate": "2026-12-20T05:00:00",
-      "showTime": "02:00:00",
+      "showTime": "02:30:00",
       "endTime": "05:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5a59f8562e4a191949355c894512a685.jpg"
     },
     {
       "serverDate": "2026-12-20",
@@ -1043,25 +1076,14 @@
     },
     {
       "serverDate": "2026-12-21",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Dardnashak",
+      "description": "Bringing the best in television.",
       "startDate": "2026-12-21T07:00:00",
-      "endDate": "2026-12-21T07:30:00",
-      "showTime": "07:00:00",
-      "endTime": "07:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
-    },
-    {
-      "serverDate": "2026-12-21",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-21T07:30:00",
       "endDate": "2026-12-21T08:00:00",
-      "showTime": "07:30:00",
+      "showTime": "07:00:00",
       "endTime": "08:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b06a640b82f19ed73dd6341e012b4f0e.jpg"
     },
     {
       "serverDate": "2026-12-21",
@@ -1076,157 +1098,80 @@
     },
     {
       "serverDate": "2026-12-21",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "To Be Announced",
+      "description": "Bringing the best in television.",
       "startDate": "2026-12-21T09:30:00",
-      "endDate": "2026-12-21T11:30:00",
+      "endDate": "2026-12-21T13:30:00",
       "showTime": "09:30:00",
-      "endTime": "11:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "endTime": "13:30:00",
+      "showCategory": "TBA",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg"
     },
     {
       "serverDate": "2026-12-21",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-21T11:30:00",
-      "endDate": "2026-12-21T15:00:00",
-      "showTime": "11:30:00",
-      "endTime": "15:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "showName": "To Be Announced",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-21T13:30:00",
+      "endDate": "2026-12-21T17:30:00",
+      "showTime": "13:30:00",
+      "endTime": "17:30:00",
+      "showCategory": "TBA",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg"
     },
     {
       "serverDate": "2026-12-21",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-21T15:00:00",
-      "endDate": "2026-12-21T18:00:00",
-      "showTime": "15:00:00",
-      "endTime": "18:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
-    },
-    {
-      "serverDate": "2026-12-21",
-      "showName": "Bigg Boss Tamil",
-      "description": "Contestants live in an isolated house and perform assigned tasks to win the cash prize while trying to avoid elimination.",
-      "startDate": "2026-12-21T18:00:00",
-      "endDate": "2026-12-21T19:30:00",
-      "showTime": "18:00:00",
-      "endTime": "19:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/04697fa172329784e150173feedcfb28.jpg"
-    },
-    {
-      "serverDate": "2026-12-21",
-      "showName": "Mahabharatham",
-      "description": "A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.",
-      "startDate": "2026-12-21T19:30:00",
-      "endDate": "2026-12-21T20:00:00",
-      "showTime": "19:30:00",
-      "endTime": "20:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a0c7dc62567100a22ac3a54d46906fba.jpg"
-    },
-    {
-      "serverDate": "2026-12-21",
-      "showName": "Mahabharatham",
-      "description": "A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.",
-      "startDate": "2026-12-21T20:00:00",
-      "endDate": "2026-12-21T20:30:00",
-      "showTime": "20:00:00",
-      "endTime": "20:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a0c7dc62567100a22ac3a54d46906fba.jpg"
-    },
-    {
-      "serverDate": "2026-12-21",
-      "showName": "Kanmani Anbudan",
-      "description": "The bond of Kanmani and Vennila, two close friends, undergoes a tough trial when they both fall in love with the same person.",
-      "startDate": "2026-12-21T20:30:00",
-      "endDate": "2026-12-21T21:00:00",
-      "showTime": "20:30:00",
-      "endTime": "21:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/013c17462cf4402bb4e936a93b0788ae.jpg"
-    },
-    {
-      "serverDate": "2026-12-21",
-      "showName": "Thendrale Mella Pesu",
-      "description": "Ilamathi, a courageous and kind-hearted girl, gets caught in the middle of chaos when a daring cop and a reckless goon express their affection towards her.",
-      "startDate": "2026-12-21T21:00:00",
+      "showName": "To Be Announced",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-21T17:30:00",
       "endDate": "2026-12-21T21:30:00",
-      "showTime": "21:00:00",
+      "showTime": "17:30:00",
       "endTime": "21:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ca1c99a1d5a1b1d7a6c8cfc123f667ae.jpg"
+      "showCategory": "TBA",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg"
     },
     {
       "serverDate": "2026-12-21",
-      "showName": "Suttum Vizhi Sudare",
-      "description": "Born and raised in a prison, Sudar faces the numerous challenges of the outside world upon her release. Concurrently, she strives to secure her mother's freedom from incarceration.",
+      "showName": "To Be Announced",
+      "description": "Bringing the best in television.",
       "startDate": "2026-12-21T21:30:00",
       "endDate": "2026-12-21T22:00:00",
       "showTime": "21:30:00",
       "endTime": "22:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9804943d511e0f9eb7fe156d5494ea15.jpg"
+      "showCategory": "TBA",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg"
     },
     {
       "serverDate": "2026-12-21",
-      "showName": "Mahabharatham",
-      "description": "A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.",
+      "showName": "Yennanga Sir Unga Sattam",
+      "description": "A struggling filmmaker pitches his stories, revolving around the caste dynamics of Tamil Nadu, to a producer in an attempt to convey his message to society.",
       "startDate": "2026-12-21T22:00:00",
-      "endDate": "2026-12-21T22:30:00",
-      "showTime": "22:00:00",
-      "endTime": "22:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a0c7dc62567100a22ac3a54d46906fba.jpg"
-    },
-    {
-      "serverDate": "2026-12-21",
-      "showName": "Mahabharatham",
-      "description": "A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.",
-      "startDate": "2026-12-21T22:30:00",
-      "endDate": "2026-12-21T23:00:00",
-      "showTime": "22:30:00",
-      "endTime": "23:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a0c7dc62567100a22ac3a54d46906fba.jpg"
-    },
-    {
-      "serverDate": "2026-12-21",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-21T23:00:00",
       "endDate": "2026-12-21T23:59:59",
-      "showTime": "23:00:00",
+      "showTime": "22:00:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bdf80432d48a563b9c0b2d3bc95e08c2.jpg"
     },
     {
       "serverDate": "2026-12-22",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Yennanga Sir Unga Sattam",
+      "description": "A struggling filmmaker pitches his stories, revolving around the caste dynamics of Tamil Nadu, to a producer in an attempt to convey his message to society.",
       "startDate": "2026-12-22T00:00:00",
-      "endDate": "2026-12-22T02:00:00",
+      "endDate": "2026-12-22T01:00:00",
       "showTime": "00:00:00",
-      "endTime": "02:00:00",
+      "endTime": "01:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bdf80432d48a563b9c0b2d3bc95e08c2.jpg"
     },
     {
       "serverDate": "2026-12-22",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-22T02:00:00",
+      "showName": "Rowdy Inspector",
+      "description": "An honest police officer is murdered by a corrupt politician and his son. Later, his lookalike, who is a thief, vows to avenge his death.",
+      "startDate": "2026-12-22T01:00:00",
       "endDate": "2026-12-22T05:00:00",
-      "showTime": "02:00:00",
+      "showTime": "01:00:00",
       "endTime": "05:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2e4c7d75cca68a7542f088511f8628d6.jpg"
     },
     {
       "serverDate": "2026-12-22",
@@ -1274,102 +1219,69 @@
     },
     {
       "serverDate": "2026-12-22",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Dardnashak",
+      "description": "Bringing the best in television.",
       "startDate": "2026-12-22T07:00:00",
-      "endDate": "2026-12-22T07:30:00",
-      "showTime": "07:00:00",
-      "endTime": "07:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
-    },
-    {
-      "serverDate": "2026-12-22",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-22T07:30:00",
       "endDate": "2026-12-22T08:00:00",
-      "showTime": "07:30:00",
+      "showTime": "07:00:00",
       "endTime": "08:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
-    },
-    {
-      "serverDate": "2026-12-22",
-      "showName": "Bigg Boss Tamil",
-      "description": "Contestants live in an isolated house and perform assigned tasks to win the cash prize while trying to avoid elimination.",
-      "startDate": "2026-12-22T08:00:00",
-      "endDate": "2026-12-22T09:30:00",
-      "showTime": "08:00:00",
-      "endTime": "09:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/04697fa172329784e150173feedcfb28.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b06a640b82f19ed73dd6341e012b4f0e.jpg"
     },
     {
       "serverDate": "2026-12-22",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-22T09:30:00",
-      "endDate": "2026-12-22T12:30:00",
-      "showTime": "09:30:00",
-      "endTime": "12:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "showName": "Bigg Boss",
+      "description": "Celebrity contestants live in an isolated house and perform assigned tasks, in order to win the cash prize, while also trying to avoid being eliminated.",
+      "startDate": "2026-12-22T08:00:00",
+      "endDate": "2026-12-22T12:00:00",
+      "showTime": "08:00:00",
+      "endTime": "12:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e46a5977d1c04f1e63ce59c0813b357d.jpg"
     },
     {
       "serverDate": "2026-12-22",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-22T12:30:00",
+      "showName": "Kaathalin Makimai",
+      "description": "A man from an affluent family and a middle-class woman fall in love with each other at their friend's wedding. However, his mother disapproves of their relationship.",
+      "startDate": "2026-12-22T12:00:00",
       "endDate": "2026-12-22T15:30:00",
-      "showTime": "12:30:00",
+      "showTime": "12:00:00",
       "endTime": "15:30:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e5a3741baed519a0e64934da98b53980.jpg"
     },
     {
       "serverDate": "2026-12-22",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Vezham",
+      "description": "After narrowly escaping a serial killer who murders his girlfriend, Ashok spirals into a relentless quest for revenge, determined to uncover the identity of the mysterious murderer.",
       "startDate": "2026-12-22T15:30:00",
-      "endDate": "2026-12-22T18:00:00",
+      "endDate": "2026-12-22T19:00:00",
       "showTime": "15:30:00",
-      "endTime": "18:00:00",
+      "endTime": "19:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d14e7ace935b96ada0e769b77b6c9610.jpg"
     },
     {
       "serverDate": "2026-12-22",
-      "showName": "Bigg Boss Tamil Unseen",
+      "showName": "To Be Announced",
       "description": "Bringing the best in television.",
-      "startDate": "2026-12-22T18:00:00",
+      "startDate": "2026-12-22T19:00:00",
       "endDate": "2026-12-22T19:30:00",
-      "showTime": "18:00:00",
+      "showTime": "19:00:00",
       "endTime": "19:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fe5f3186a6fc29f0c92ea00f41aed7e4.jpg"
+      "showCategory": "TBA",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg"
     },
     {
       "serverDate": "2026-12-22",
-      "showName": "Mahabharatham",
-      "description": "A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.",
+      "showName": "Sangadam Theerkum Saneeswaran",
+      "description": "Lord Shani is known for his wrath as he strikes a balance between good and evil. Throughout his many trials and tribulations, he is guided by his mentors Lord Vishnu and Lord Shiva.",
       "startDate": "2026-12-22T19:30:00",
-      "endDate": "2026-12-22T20:00:00",
-      "showTime": "19:30:00",
-      "endTime": "20:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a0c7dc62567100a22ac3a54d46906fba.jpg"
-    },
-    {
-      "serverDate": "2026-12-22",
-      "showName": "Mahabharatham",
-      "description": "A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.",
-      "startDate": "2026-12-22T20:00:00",
       "endDate": "2026-12-22T20:30:00",
-      "showTime": "20:00:00",
+      "showTime": "19:30:00",
       "endTime": "20:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a0c7dc62567100a22ac3a54d46906fba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1518b29204a1a48a6865799b2f4af883.jpg"
     },
     {
       "serverDate": "2026-12-22",
@@ -1406,58 +1318,47 @@
     },
     {
       "serverDate": "2026-12-22",
-      "showName": "Mahabharatham",
-      "description": "A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.",
+      "showName": "Sangadam Theerkum Saneeswaran",
+      "description": "Lord Shani is known for his wrath as he strikes a balance between good and evil. Throughout his many trials and tribulations, he is guided by his mentors Lord Vishnu and Lord Shiva.",
       "startDate": "2026-12-22T22:00:00",
-      "endDate": "2026-12-22T22:30:00",
-      "showTime": "22:00:00",
-      "endTime": "22:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a0c7dc62567100a22ac3a54d46906fba.jpg"
-    },
-    {
-      "serverDate": "2026-12-22",
-      "showName": "Mahabharatham",
-      "description": "A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.",
-      "startDate": "2026-12-22T22:30:00",
       "endDate": "2026-12-22T23:00:00",
-      "showTime": "22:30:00",
+      "showTime": "22:00:00",
       "endTime": "23:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a0c7dc62567100a22ac3a54d46906fba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1518b29204a1a48a6865799b2f4af883.jpg"
     },
     {
       "serverDate": "2026-12-22",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Koogle Kuttappa",
+      "description": "A conservative villager hates the idea of his son relocating to Russia for a job. However, when his son brings a robot to care for him, he develops an unlikely bond with the machine.",
       "startDate": "2026-12-22T23:00:00",
       "endDate": "2026-12-22T23:59:59",
       "showTime": "23:00:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cb5bd41cf4d804967370d1e59969b7a1.jpg"
     },
     {
       "serverDate": "2026-12-23",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Koogle Kuttappa",
+      "description": "A conservative villager hates the idea of his son relocating to Russia for a job. However, when his son brings a robot to care for him, he develops an unlikely bond with the machine.",
       "startDate": "2026-12-23T00:00:00",
-      "endDate": "2026-12-23T02:30:00",
+      "endDate": "2026-12-23T01:30:00",
       "showTime": "00:00:00",
-      "endTime": "02:30:00",
+      "endTime": "01:30:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cb5bd41cf4d804967370d1e59969b7a1.jpg"
     },
     {
       "serverDate": "2026-12-23",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-23T02:30:00",
+      "showName": "Local Boys",
+      "description": "Two student gangs representing rival schools constantly get into fights with each other. However, a professor tries to break up their rivalry and get them on the right path.",
+      "startDate": "2026-12-23T01:30:00",
       "endDate": "2026-12-23T05:00:00",
-      "showTime": "02:30:00",
+      "showTime": "01:30:00",
       "endTime": "05:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b5d8840a632f2e2bf1184e90b50fee46.jpg"
     },
     {
       "serverDate": "2026-12-23",
@@ -1508,99 +1409,77 @@
       "showName": "Dardnashak",
       "description": "Bringing the best in television.",
       "startDate": "2026-12-23T07:00:00",
-      "endDate": "2026-12-23T07:30:00",
-      "showTime": "07:00:00",
-      "endTime": "07:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b06a640b82f19ed73dd6341e012b4f0e.jpg"
-    },
-    {
-      "serverDate": "2026-12-23",
-      "showName": "Dardnashak",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-23T07:30:00",
       "endDate": "2026-12-23T08:00:00",
-      "showTime": "07:30:00",
+      "showTime": "07:00:00",
       "endTime": "08:00:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b06a640b82f19ed73dd6341e012b4f0e.jpg"
     },
     {
       "serverDate": "2026-12-23",
-      "showName": "Bigg Boss Tamil Unseen",
-      "description": "Bringing the best in television.",
+      "showName": "Sangadam Theerkum Saneeswaran",
+      "description": "Lord Shani is known for his wrath as he strikes a balance between good and evil. Throughout his many trials and tribulations, he is guided by his mentors Lord Vishnu and Lord Shiva.",
       "startDate": "2026-12-23T08:00:00",
-      "endDate": "2026-12-23T09:30:00",
+      "endDate": "2026-12-23T09:00:00",
       "showTime": "08:00:00",
-      "endTime": "09:30:00",
+      "endTime": "09:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1518b29204a1a48a6865799b2f4af883.jpg"
     },
     {
       "serverDate": "2026-12-23",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-23T09:30:00",
+      "showName": "Hey Sinamika",
+      "description": "Mouna, a weather scientist, falls in love with Yaazhan, an eccentric and endearing man. However, their lives take a surprising shift with the arrival of Malarvizhi.",
+      "startDate": "2026-12-23T09:00:00",
       "endDate": "2026-12-23T12:30:00",
-      "showTime": "09:30:00",
+      "showTime": "09:00:00",
       "endTime": "12:30:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/031da6576abc1858bc389364f8e68650.jpg"
     },
     {
       "serverDate": "2026-12-23",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "En Rasavin Manasile",
+      "description": "Solaiamma rushes into marriage with Mayandi despite his drinking habit, yet affection grows as he reforms. However, Mayandi is left heartbroken when she dies following childbirth.",
       "startDate": "2026-12-23T12:30:00",
-      "endDate": "2026-12-23T15:00:00",
+      "endDate": "2026-12-23T15:30:00",
       "showTime": "12:30:00",
-      "endTime": "15:00:00",
+      "endTime": "15:30:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4d99b420d915b1e09170051d024a98f5.jpg"
     },
     {
       "serverDate": "2026-12-23",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-23T15:00:00",
-      "endDate": "2026-12-23T18:00:00",
-      "showTime": "15:00:00",
-      "endTime": "18:00:00",
+      "showName": "Dear Comrade",
+      "description": "Bobby, a student union leader with anger issues, falls in love with Lilly, a state-level cricketer. However, his temperament poses an obstacle in his path to be with her.",
+      "startDate": "2026-12-23T15:30:00",
+      "endDate": "2026-12-23T19:00:00",
+      "showTime": "15:30:00",
+      "endTime": "19:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e9e36991cdb00c9f331e82c86f7036c8.jpg"
     },
     {
       "serverDate": "2026-12-23",
-      "showName": "Bigg Boss Tamil Unseen",
+      "showName": "To Be Announced",
       "description": "Bringing the best in television.",
-      "startDate": "2026-12-23T18:00:00",
+      "startDate": "2026-12-23T19:00:00",
       "endDate": "2026-12-23T19:30:00",
-      "showTime": "18:00:00",
+      "showTime": "19:00:00",
       "endTime": "19:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "showCategory": "TBA",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg"
     },
     {
       "serverDate": "2026-12-23",
-      "showName": "Mahabharatham",
-      "description": "A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.",
+      "showName": "Sangadam Theerkum Saneeswaran",
+      "description": "Lord Shani is known for his wrath as he strikes a balance between good and evil. Throughout his many trials and tribulations, he is guided by his mentors Lord Vishnu and Lord Shiva.",
       "startDate": "2026-12-23T19:30:00",
-      "endDate": "2026-12-23T20:00:00",
-      "showTime": "19:30:00",
-      "endTime": "20:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a0c7dc62567100a22ac3a54d46906fba.jpg"
-    },
-    {
-      "serverDate": "2026-12-23",
-      "showName": "Mahabharatham",
-      "description": "A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.",
-      "startDate": "2026-12-23T20:00:00",
       "endDate": "2026-12-23T20:30:00",
-      "showTime": "20:00:00",
+      "showTime": "19:30:00",
       "endTime": "20:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a0c7dc62567100a22ac3a54d46906fba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1518b29204a1a48a6865799b2f4af883.jpg"
     },
     {
       "serverDate": "2026-12-23",
@@ -1637,36 +1516,25 @@
     },
     {
       "serverDate": "2026-12-23",
-      "showName": "Mahabharatham",
-      "description": "A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.",
+      "showName": "Sangadam Theerkum Saneeswaran",
+      "description": "Lord Shani is known for his wrath as he strikes a balance between good and evil. Throughout his many trials and tribulations, he is guided by his mentors Lord Vishnu and Lord Shiva.",
       "startDate": "2026-12-23T22:00:00",
-      "endDate": "2026-12-23T22:30:00",
-      "showTime": "22:00:00",
-      "endTime": "22:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a0c7dc62567100a22ac3a54d46906fba.jpg"
-    },
-    {
-      "serverDate": "2026-12-23",
-      "showName": "Mahabharatham",
-      "description": "A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.",
-      "startDate": "2026-12-23T22:30:00",
       "endDate": "2026-12-23T23:00:00",
-      "showTime": "22:30:00",
+      "showTime": "22:00:00",
       "endTime": "23:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a0c7dc62567100a22ac3a54d46906fba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1518b29204a1a48a6865799b2f4af883.jpg"
     },
     {
       "serverDate": "2026-12-23",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "College Kumar",
+      "description": "Despite his humble background, Kumar's father goes to great lengths to ensure a bright future for his son. However, overwhelmed by expectations, Kumar begins to push back.",
       "startDate": "2026-12-23T23:00:00",
       "endDate": "2026-12-23T23:59:59",
       "showTime": "23:00:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d6ded7f98c8098b8a2a527da501f29c8.jpg"
     }
   ]
 }

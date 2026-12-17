@@ -735,11 +735,33 @@
     },
     {
       "serverDate": "2026-12-23",
+      "showName": "Addiction Killer",
+      "description": "The host presents a wide range of Ayurvedic remedies for addiction that can be purchased from the comfort of one's home.",
+      "startDate": "2026-12-23T06:00:00",
+      "endDate": "2026-12-23T06:30:00",
+      "showTime": "06:00:00",
+      "endTime": "06:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3c167ea9da9d3a8d48cee4623ad9b1b0.jpg"
+    },
+    {
+      "serverDate": "2026-12-23",
+      "showName": "Calvary Darshanam",
+      "description": "A religious leader sheds light on the teachings of Christ and encourages the followers to take the path of spirituality.",
+      "startDate": "2026-12-23T06:30:00",
+      "endDate": "2026-12-23T07:00:00",
+      "showTime": "06:30:00",
+      "endTime": "07:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/23e56cde86454e989c4c9f903a25ab2b.jpg"
+    },
+    {
+      "serverDate": "2026-12-23",
       "showName": "Movie",
       "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-23T06:00:00",
+      "startDate": "2026-12-23T07:00:00",
       "endDate": "2026-12-23T09:00:00",
-      "showTime": "06:00:00",
+      "showTime": "07:00:00",
       "endTime": "09:00:00",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
