@@ -1244,11 +1244,22 @@
       "showName": "Chithramanjari",
       "description": "The host presents the latest updates from the entertainment industry and provides information about well-known celebrities.",
       "startDate": "2026-12-18T05:28:00",
-      "endDate": "2026-12-18T06:28:00",
+      "endDate": "2026-12-18T05:58:00",
       "showTime": "05:28:00",
-      "endTime": "06:28:00",
+      "endTime": "05:58:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b3c5f341fc1572f91c0b2dd90d52b57d.jpg"
+    },
+    {
+      "serverDate": "2026-12-18",
+      "showName": "Zee Kannada News",
+      "description": "Zee Kannada News",
+      "startDate": "2026-12-18T05:58:00",
+      "endDate": "2026-12-18T06:28:00",
+      "showTime": "05:58:00",
+      "endTime": "06:28:00",
+      "showCategory": "News",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8dfc2e6c254f92acf319d664b40c20c7.jpg"
     },
     {
       "serverDate": "2026-12-18",

@@ -8,314 +8,6 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/Six_HD.png",
   "programs": [
     {
-      "serverDate": "2026-12-16",
-      "showName": "Cricket Highlights",
-      "description": "Highlights of a cricket match wherein teams compete against each other in order to emerge victorious and win the coveted title.",
-      "startDate": "2026-12-16T00:00:00",
-      "endDate": "2026-12-16T01:00:00",
-      "showTime": "00:00:00",
-      "endTime": "01:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/50b99d9994d4d572d5bb833d65314c52.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "Le Mans Cup Highlights",
-      "description": "A compilation of highlights from the Michelin Le Mans Cup.",
-      "startDate": "2026-12-16T01:00:00",
-      "endDate": "2026-12-16T01:30:00",
-      "showTime": "01:00:00",
-      "endTime": "01:30:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/07465f9495ac5d72740fd562cb8946f0.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "Women's T20 Cricket",
-      "description": "Professional women's cricket teams compete against each other to emerge victorious in the ICC Women's T20 World Cup and claim the coveted title.",
-      "startDate": "2026-12-16T01:30:00",
-      "endDate": "2026-12-16T02:00:00",
-      "showTime": "01:30:00",
-      "endTime": "02:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5d5ae536fd590ce6114a67a48703f3a9.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "One-Day International Cricket",
-      "description": "An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.",
-      "startDate": "2026-12-16T02:00:00",
-      "endDate": "2026-12-16T04:00:00",
-      "showTime": "02:00:00",
-      "endTime": "04:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "Cricket Highlights",
-      "description": "Highlights of a cricket match wherein teams compete against each other in order to emerge victorious and win the coveted title.",
-      "startDate": "2026-12-16T04:00:00",
-      "endDate": "2026-12-16T05:00:00",
-      "showTime": "04:00:00",
-      "endTime": "05:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/50b99d9994d4d572d5bb833d65314c52.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "Cricket Highlights",
-      "description": "Highlights of a cricket match wherein teams compete against each other in order to emerge victorious and win the coveted title.",
-      "startDate": "2026-12-16T05:00:00",
-      "endDate": "2026-12-16T06:00:00",
-      "showTime": "05:00:00",
-      "endTime": "06:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/50b99d9994d4d572d5bb833d65314c52.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "T20 Cricket",
-      "description": "Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.",
-      "startDate": "2026-12-16T06:00:00",
-      "endDate": "2026-12-16T07:00:00",
-      "showTime": "06:00:00",
-      "endTime": "07:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3bd907a139e61a689bbde89266428f6c.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "ACC Women's U19 Asia Cup",
-      "description": "Inaugural edition of the ACC Women's Under-19 Asia Cup, from 14th to 21st December, featuring 6 teams competing across 14 matches.",
-      "startDate": "2026-12-16T07:00:00",
-      "endDate": "2026-12-16T07:30:00",
-      "showTime": "07:00:00",
-      "endTime": "07:30:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/44085d31c8a068fdc96ebc562e15ad52.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "ACC Women's U19 Asia Cup",
-      "description": "Inaugural edition of the ACC Women's Under-19 Asia Cup, from 14th to 21st December, featuring 6 teams competing across 14 matches.",
-      "startDate": "2026-12-16T07:30:00",
-      "endDate": "2026-12-16T08:00:00",
-      "showTime": "07:30:00",
-      "endTime": "08:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/44085d31c8a068fdc96ebc562e15ad52.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "Asia Cup Highlights",
-      "description": "Highlights of matches from the Asia Cup tournament, where professional cricket teams compete against each other to emerge victorious.",
-      "startDate": "2026-12-16T08:00:00",
-      "endDate": "2026-12-16T09:00:00",
-      "showTime": "08:00:00",
-      "endTime": "09:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8c51b7ea5b521bacdbec09a3e10270f2.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "Test Cricket",
-      "description": "Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.",
-      "startDate": "2026-12-16T09:00:00",
-      "endDate": "2026-12-16T11:00:00",
-      "showTime": "09:00:00",
-      "endTime": "11:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/61ea879209b2ee682eeee346c89d7fc2.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "One-Day International Cricket",
-      "description": "An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.",
-      "startDate": "2026-12-16T11:00:00",
-      "endDate": "2026-12-16T12:00:00",
-      "showTime": "11:00:00",
-      "endTime": "12:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "ACC Women's U19 Asia Cup",
-      "description": "Inaugural edition of the ACC Women's Under-19 Asia Cup, from 14th to 21st December, featuring 6 teams competing across 14 matches.",
-      "startDate": "2026-12-16T12:00:00",
-      "endDate": "2026-12-16T12:30:00",
-      "showTime": "12:00:00",
-      "endTime": "12:30:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/44085d31c8a068fdc96ebc562e15ad52.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "ACC Women's U19 Asia Cup",
-      "description": "Inaugural edition of the ACC Women's Under-19 Asia Cup, from 14th to 21st December, featuring 6 teams competing across 14 matches.",
-      "startDate": "2026-12-16T12:30:00",
-      "endDate": "2026-12-16T13:00:00",
-      "showTime": "12:30:00",
-      "endTime": "13:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/44085d31c8a068fdc96ebc562e15ad52.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "European Le Mans Series",
-      "description": "Highlights of elite drivers competing in the European Le Mans Series to win the title.",
-      "startDate": "2026-12-16T13:00:00",
-      "endDate": "2026-12-16T14:00:00",
-      "showTime": "13:00:00",
-      "endTime": "14:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c99b1cf4437a63d7ed65fbe47104dcab.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "Asia Cup Highlights",
-      "description": "Highlights of matches from the Asia Cup tournament, where professional cricket teams compete against each other to emerge victorious.",
-      "startDate": "2026-12-16T14:00:00",
-      "endDate": "2026-12-16T15:00:00",
-      "showTime": "14:00:00",
-      "endTime": "15:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8c51b7ea5b521bacdbec09a3e10270f2.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "T20 Cricket",
-      "description": "Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.",
-      "startDate": "2026-12-16T15:00:00",
-      "endDate": "2026-12-16T16:00:00",
-      "showTime": "15:00:00",
-      "endTime": "16:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3bd907a139e61a689bbde89266428f6c.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "Le Mans Cup Highlights",
-      "description": "A compilation of highlights from the Michelin Le Mans Cup.",
-      "startDate": "2026-12-16T16:00:00",
-      "endDate": "2026-12-16T16:30:00",
-      "showTime": "16:00:00",
-      "endTime": "16:30:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/07465f9495ac5d72740fd562cb8946f0.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "ACC Women's U19 Asia Cup",
-      "description": "Inaugural edition of the ACC Women's Under-19 Asia Cup, from 14th to 21st December, featuring 6 teams competing across 14 matches.",
-      "startDate": "2026-12-16T16:30:00",
-      "endDate": "2026-12-16T17:00:00",
-      "showTime": "16:30:00",
-      "endTime": "17:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/44085d31c8a068fdc96ebc562e15ad52.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "UEFA Europa League Highlights",
-      "description": "Comprehensive coverage of UEFA Europa League matches, featuring key highlights, expert analysis and all the action from Europe's top football competition.",
-      "startDate": "2026-12-16T17:00:00",
-      "endDate": "2026-12-16T18:00:00",
-      "showTime": "17:00:00",
-      "endTime": "18:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f585293c9c1c1dfd2b076ca85424f1a3.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "Cricket Highlights",
-      "description": "Highlights of a cricket match wherein teams compete against each other in order to emerge victorious and win the coveted title.",
-      "startDate": "2026-12-16T18:00:00",
-      "endDate": "2026-12-16T19:00:00",
-      "showTime": "18:00:00",
-      "endTime": "19:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/50b99d9994d4d572d5bb833d65314c52.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "Asia Cup Highlights",
-      "description": "Highlights of matches from the Asia Cup tournament, where professional cricket teams compete against each other to emerge victorious.",
-      "startDate": "2026-12-16T19:00:00",
-      "endDate": "2026-12-16T20:00:00",
-      "showTime": "19:00:00",
-      "endTime": "20:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8c51b7ea5b521bacdbec09a3e10270f2.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "One-Day International Cricket",
-      "description": "An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.",
-      "startDate": "2026-12-16T20:00:00",
-      "endDate": "2026-12-16T21:00:00",
-      "showTime": "20:00:00",
-      "endTime": "21:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "ACC Women's U19 Asia Cup",
-      "description": "Inaugural edition of the ACC Women's Under-19 Asia Cup, from 14th to 21st December, featuring 6 teams competing across 14 matches.",
-      "startDate": "2026-12-16T21:00:00",
-      "endDate": "2026-12-16T21:30:00",
-      "showTime": "21:00:00",
-      "endTime": "21:30:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/44085d31c8a068fdc96ebc562e15ad52.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "ACC Women's U19 Asia Cup",
-      "description": "Inaugural edition of the ACC Women's Under-19 Asia Cup, from 14th to 21st December, featuring 6 teams competing across 14 matches.",
-      "startDate": "2026-12-16T21:30:00",
-      "endDate": "2026-12-16T22:00:00",
-      "showTime": "21:30:00",
-      "endTime": "22:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/44085d31c8a068fdc96ebc562e15ad52.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "Women's T20 Cricket",
-      "description": "Professional women's cricket teams compete against each other to emerge victorious in the ICC Women's T20 World Cup and claim the coveted title.",
-      "startDate": "2026-12-16T22:00:00",
-      "endDate": "2026-12-16T22:30:00",
-      "showTime": "22:00:00",
-      "endTime": "22:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5d5ae536fd590ce6114a67a48703f3a9.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "ACC Men's U19 Asia Cup",
-      "description": "Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.",
-      "startDate": "2026-12-16T22:30:00",
-      "endDate": "2026-12-16T23:00:00",
-      "showTime": "22:30:00",
-      "endTime": "23:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/117d8ae19721dca9c383f8f1924c1ac8.jpg"
-    },
-    {
-      "serverDate": "2026-12-16",
-      "showName": "Asia Cup Highlights",
-      "description": "Highlights of matches from the Asia Cup tournament, where professional cricket teams compete against each other to emerge victorious.",
-      "startDate": "2026-12-16T23:00:00",
-      "endDate": "2026-12-16T23:59:59",
-      "showTime": "23:00:00",
-      "endTime": "23:59:59",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8c51b7ea5b521bacdbec09a3e10270f2.jpg"
-    },
-    {
       "serverDate": "2026-12-17",
       "showName": "Cricket Highlights",
       "description": "Highlights of a cricket match wherein teams compete against each other in order to emerge victorious and win the coveted title.",
@@ -643,7 +335,7 @@
       "showTime": "11:00:00",
       "endTime": "12:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-18",
@@ -654,7 +346,7 @@
       "showTime": "12:00:00",
       "endTime": "13:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-18",
@@ -687,7 +379,7 @@
       "showTime": "15:00:00",
       "endTime": "16:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-18",
@@ -819,7 +511,7 @@
       "showTime": "05:00:00",
       "endTime": "06:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-19",
@@ -830,7 +522,7 @@
       "showTime": "06:00:00",
       "endTime": "07:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-19",
@@ -885,7 +577,7 @@
       "showTime": "11:00:00",
       "endTime": "12:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-19",
@@ -896,7 +588,7 @@
       "showTime": "12:00:00",
       "endTime": "13:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-19",
@@ -929,7 +621,7 @@
       "showTime": "15:00:00",
       "endTime": "16:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-19",
@@ -1050,7 +742,7 @@
       "showTime": "04:00:00",
       "endTime": "05:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-20",
@@ -1061,7 +753,7 @@
       "showTime": "05:00:00",
       "endTime": "06:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-20",
@@ -1072,7 +764,7 @@
       "showTime": "06:00:00",
       "endTime": "07:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-20",
@@ -1138,7 +830,7 @@
       "showTime": "12:00:00",
       "endTime": "13:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-20",
@@ -1336,7 +1028,7 @@
       "showTime": "09:00:00",
       "endTime": "11:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-21",
@@ -1347,7 +1039,7 @@
       "showTime": "11:00:00",
       "endTime": "12:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-21",
@@ -1446,7 +1138,7 @@
       "showTime": "18:00:00",
       "endTime": "19:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-21",
@@ -1457,7 +1149,7 @@
       "showTime": "19:00:00",
       "endTime": "20:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-21",
@@ -1468,7 +1160,7 @@
       "showTime": "20:00:00",
       "endTime": "21:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-21",
@@ -1523,7 +1215,7 @@
       "showTime": "23:00:00",
       "endTime": "23:59:59",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-22",
@@ -1567,7 +1259,7 @@
       "showTime": "02:00:00",
       "endTime": "04:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-22",
@@ -1589,7 +1281,7 @@
       "showTime": "05:00:00",
       "endTime": "06:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-22",
@@ -1600,7 +1292,7 @@
       "showTime": "06:00:00",
       "endTime": "07:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-22",
@@ -1743,7 +1435,7 @@
       "showTime": "18:00:00",
       "endTime": "19:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-22",
@@ -1765,7 +1457,7 @@
       "showTime": "20:00:00",
       "endTime": "21:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-22",
@@ -1864,7 +1556,7 @@
       "showTime": "02:00:00",
       "endTime": "04:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-23",
@@ -1952,7 +1644,7 @@
       "showTime": "11:00:00",
       "endTime": "12:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-23",
@@ -2073,7 +1765,7 @@
       "showTime": "20:00:00",
       "endTime": "21:00:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/521ca6b3595fee192cccbf77abede5c3.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/848ba351502a9758f230854108cfe954.jpg"
     },
     {
       "serverDate": "2026-12-23",
