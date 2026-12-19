@@ -1464,11 +1464,44 @@
       "showName": "Ticket Please",
       "description": "Ticket Please",
       "startDate": "2026-12-20T04:23:00",
-      "endDate": "2026-12-20T06:00:00",
+      "endDate": "2026-12-20T05:03:00",
       "showTime": "04:23:00",
-      "endTime": "06:00:00",
+      "endTime": "05:03:00",
       "showCategory": "Short Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1778e358b7dc08f3f0696c8c27616392.jpg"
+    },
+    {
+      "serverDate": "2026-12-20",
+      "showName": "Chand Saanse",
+      "description": "Chand Saanse",
+      "startDate": "2026-12-20T05:03:00",
+      "endDate": "2026-12-20T05:27:00",
+      "showTime": "05:03:00",
+      "endTime": "05:27:00",
+      "showCategory": "Short Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/04265dbd1d17f89698931c416524b2bd.jpg"
+    },
+    {
+      "serverDate": "2026-12-20",
+      "showName": "Bumbhaiyya",
+      "description": "Bumbhaiyya",
+      "startDate": "2026-12-20T05:27:00",
+      "endDate": "2026-12-20T05:34:00",
+      "showTime": "05:27:00",
+      "endTime": "05:34:00",
+      "showCategory": "Short Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a07c5376d29ec2a8e4bcfeba4374642b.jpg"
+    },
+    {
+      "serverDate": "2026-12-20",
+      "showName": "Pocket Films",
+      "description": "Pocket Films",
+      "startDate": "2026-12-20T05:34:00",
+      "endDate": "2026-12-20T06:00:00",
+      "showTime": "05:34:00",
+      "endTime": "06:00:00",
+      "showCategory": "Movies",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
     },
     {
       "serverDate": "2026-12-20",

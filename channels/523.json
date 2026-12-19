@@ -1604,25 +1604,58 @@
     },
     {
       "serverDate": "2026-12-25",
-      "showName": "UEL/UECL Magazine Program",
-      "description": "The host provides viewers with up-to-date news and developments from both the UEFA Champions League and Europa League competitions.",
+      "showName": "UEFA Champions League Highlights",
+      "description": "Highlights and analysis of memorable moments and key plays executed by Europe's top football clubs at the UEFA Champions League.",
       "startDate": "2026-12-25T00:00:00",
-      "endDate": "2026-12-25T02:00:00",
+      "endDate": "2026-12-25T01:00:00",
       "showTime": "00:00:00",
-      "endTime": "02:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5abeae3713e54fd4b386cdd6d91c73ab.jpg"
+      "endTime": "01:00:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4eae3f1263cc2a2cada128b17eb3555c.jpg"
     },
     {
       "serverDate": "2026-12-25",
-      "showName": "Sports Programme",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-25T02:00:00",
-      "endDate": "2026-12-25T06:00:00",
-      "showTime": "02:00:00",
-      "endTime": "06:00:00",
+      "showName": "UEFA Europa League Highlights",
+      "description": "Professional European football clubs compete against each other in the UEFA Europa League to emerge victorious and win the prestigious title.",
+      "startDate": "2026-12-25T01:00:00",
+      "endDate": "2026-12-25T01:30:00",
+      "showTime": "01:00:00",
+      "endTime": "01:30:00",
       "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5836d249d74e4decdc0db3c591a04b24.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2fb0238ead7a15d55bdc5a7a645db613.jpg"
+    },
+    {
+      "serverDate": "2026-12-25",
+      "showName": "UEFA Europa League Highlights",
+      "description": "Professional European football clubs compete against each other in the UEFA Europa League to emerge victorious and win the prestigious title.",
+      "startDate": "2026-12-25T01:30:00",
+      "endDate": "2026-12-25T03:30:00",
+      "showTime": "01:30:00",
+      "endTime": "03:30:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2fb0238ead7a15d55bdc5a7a645db613.jpg"
+    },
+    {
+      "serverDate": "2026-12-25",
+      "showName": "UEFA Europa League Highlights",
+      "description": "Professional European football clubs compete against each other in the UEFA Europa League to emerge victorious and win the prestigious title.",
+      "startDate": "2026-12-25T03:30:00",
+      "endDate": "2026-12-25T04:00:00",
+      "showTime": "03:30:00",
+      "endTime": "04:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2fb0238ead7a15d55bdc5a7a645db613.jpg"
+    },
+    {
+      "serverDate": "2026-12-25",
+      "showName": "Indian Super League Soccer",
+      "description": "Various professional football teams compete against each other in the Indian Super League to win the prestigious trophy.",
+      "startDate": "2026-12-25T04:00:00",
+      "endDate": "2026-12-25T06:00:00",
+      "showTime": "04:00:00",
+      "endTime": "06:00:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/43c0019a43bd8101435762e704b0f46f.jpg"
     },
     {
       "serverDate": "2026-12-25",
