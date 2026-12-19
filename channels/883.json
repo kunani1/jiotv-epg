@@ -100,22 +100,44 @@
       "showName": "Movie",
       "description": "Bringing the best in cinema.",
       "startDate": "2026-12-19T00:00:00",
-      "endDate": "2026-12-19T03:00:00",
+      "endDate": "2026-12-19T02:00:00",
       "showTime": "00:00:00",
-      "endTime": "03:00:00",
+      "endTime": "02:00:00",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-19",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-19T03:00:00",
+      "showName": "Mai Ke Jagran",
+      "description": "Devotees gather to participate in devotional singing, reading of religious texts and performances throughout the night in praise of the mother goddess.",
+      "startDate": "2026-12-19T02:00:00",
+      "endDate": "2026-12-19T03:30:00",
+      "showTime": "02:00:00",
+      "endTime": "03:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5be64df0c473dcaaf42326d1ee10a710.jpg"
+    },
+    {
+      "serverDate": "2026-12-19",
+      "showName": "Sringar Aarti",
+      "description": "Priests and devotees from across the region perform elaborate rituals, offering heartfelt prayers and seeking blessings from the Almighty.",
+      "startDate": "2026-12-19T03:30:00",
+      "endDate": "2026-12-19T04:00:00",
+      "showTime": "03:30:00",
+      "endTime": "04:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9dd6917c259c0f463e63964415f868ee.jpg"
+    },
+    {
+      "serverDate": "2026-12-19",
+      "showName": "Bhakti Bhav",
+      "description": "A religious leader encourages followers to take the path of spirituality.",
+      "startDate": "2026-12-19T04:00:00",
       "endDate": "2026-12-19T06:00:00",
-      "showTime": "03:00:00",
+      "showTime": "04:00:00",
       "endTime": "06:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f2870d3f4255276f1a94a09707fe5590.jpg"
     },
     {
       "serverDate": "2026-12-19",
