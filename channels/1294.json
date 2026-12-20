@@ -930,6 +930,94 @@
       "endTime": "23:59:59",
       "showCategory": "Sports non-event",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fea02a52c36d9dff12909db79b26770d.jpg"
+    },
+    {
+      "serverDate": "2026-12-26",
+      "showName": "Big Cricket League",
+      "description": "Coverage of the professional cricket league.",
+      "startDate": "2026-12-26T00:00:00",
+      "endDate": "2026-12-26T03:00:00",
+      "showTime": "00:00:00",
+      "endTime": "03:00:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3b094ee9b466b4fd07cb4948c9e8f9f3.jpg"
+    },
+    {
+      "serverDate": "2026-12-26",
+      "showName": "One-Day International Cricket",
+      "description": "An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.",
+      "startDate": "2026-12-26T03:00:00",
+      "endDate": "2026-12-26T03:30:00",
+      "showTime": "03:00:00",
+      "endTime": "03:30:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1f81b549f97054d6d8a4bb59e2751d09.jpg"
+    },
+    {
+      "serverDate": "2026-12-26",
+      "showName": "IMPACT in 60",
+      "description": "The filmmaker highlights some of the most memorable matches, wrestlers, championships, factions and more from the 18-year history of Impact Wrestling.",
+      "startDate": "2026-12-26T03:30:00",
+      "endDate": "2026-12-26T04:30:00",
+      "showTime": "03:30:00",
+      "endTime": "04:30:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/60bc6739423c38778056a36fbb5d1915.jpg"
+    },
+    {
+      "serverDate": "2026-12-26",
+      "showName": "Test Cricket",
+      "description": "Professional players from two cricket teams compete against each other to emerge victorious in a Test match to win the title.",
+      "startDate": "2026-12-26T04:30:00",
+      "endDate": "2026-12-26T12:30:00",
+      "showTime": "04:30:00",
+      "endTime": "12:30:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ee23bb5a1e43b7c9ec23806e4492e003.jpg"
+    },
+    {
+      "serverDate": "2026-12-26",
+      "showName": "WWE LFG",
+      "description": "An inside look at what it truly takes to make it in the WWE. Paul Levesque, Shawn Michaels and weekly regular coaches Undertaker, Booker T, Mickie James and Bubba Ray Dudley mentor a new generation.",
+      "startDate": "2026-12-26T12:30:00",
+      "endDate": "2026-12-26T13:00:00",
+      "showTime": "12:30:00",
+      "endTime": "13:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/da882d6424885388c98cbe57c3164dac.jpg"
+    },
+    {
+      "serverDate": "2026-12-26",
+      "showName": "Test Cricket",
+      "description": "Professional players from two cricket teams compete against each other to emerge victorious in a Test match to win the title.",
+      "startDate": "2026-12-26T13:00:00",
+      "endDate": "2026-12-26T21:00:00",
+      "showTime": "13:00:00",
+      "endTime": "21:00:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ee23bb5a1e43b7c9ec23806e4492e003.jpg"
+    },
+    {
+      "serverDate": "2026-12-26",
+      "showName": "AEW Dynamite",
+      "description": "Professional wrestlers compete against each other in the AEW Dynamite event in order to emerge victorious and win the title.",
+      "startDate": "2026-12-26T21:00:00",
+      "endDate": "2026-12-26T23:00:00",
+      "showTime": "21:00:00",
+      "endTime": "23:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e253288f0a950e0a0a098e3abba28124.jpg"
+    },
+    {
+      "serverDate": "2026-12-26",
+      "showName": "WWE LFG",
+      "description": "An inside look at what it truly takes to make it in the WWE. Paul Levesque, Shawn Michaels and weekly regular coaches Undertaker, Booker T, Mickie James and Bubba Ray Dudley mentor a new generation.",
+      "startDate": "2026-12-26T23:00:00",
+      "endDate": "2026-12-26T23:59:59",
+      "showTime": "23:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/da882d6424885388c98cbe57c3164dac.jpg"
     }
   ]
 }
