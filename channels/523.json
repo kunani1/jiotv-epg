@@ -1604,25 +1604,36 @@
     },
     {
       "serverDate": "2026-12-26",
-      "showName": "UEFA Conference League Highlights",
-      "description": "Professional football clubs from Europe compete against each other in the UEFA Europa Conference League to emerge victorious.",
+      "showName": "Indian Super League Highlights",
+      "description": "Highlights of professional football players competing against each other to emerge victorious and win the coveted title of Indian Super League.",
       "startDate": "2026-12-26T00:00:00",
-      "endDate": "2026-12-26T02:00:00",
+      "endDate": "2026-12-26T00:30:00",
       "showTime": "00:00:00",
-      "endTime": "02:00:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/01d5e93154fda289d0c5d72832317a93.jpg"
+      "endTime": "00:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f8991b1f38a4b52b457845bebede5c7c.jpg"
     },
     {
       "serverDate": "2026-12-26",
-      "showName": "Sports Programme",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-26T02:00:00",
+      "showName": "UFC 328: Chimaev vs. Strickland",
+      "description": "From Prudential Center in Newark, N.J.",
+      "startDate": "2026-12-26T00:30:00",
+      "endDate": "2026-12-26T04:00:00",
+      "showTime": "00:30:00",
+      "endTime": "04:00:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8dcd367229818ee49dd4e6bad63a91f3.jpg"
+    },
+    {
+      "serverDate": "2026-12-26",
+      "showName": "Indian Super League Soccer",
+      "description": "Various professional football teams compete against each other in the Indian Super League to win the prestigious trophy.",
+      "startDate": "2026-12-26T04:00:00",
       "endDate": "2026-12-26T06:00:00",
-      "showTime": "02:00:00",
+      "showTime": "04:00:00",
       "endTime": "06:00:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5836d249d74e4decdc0db3c591a04b24.jpg"
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/43c0019a43bd8101435762e704b0f46f.jpg"
     },
     {
       "serverDate": "2026-12-26",

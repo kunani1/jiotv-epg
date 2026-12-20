@@ -262,14 +262,36 @@
     },
     {
       "serverDate": "2026-12-21",
-      "showName": "Movie",
-      "description": "Bringing the best in television.",
+      "showName": "To Be Announced",
+      "description": "Programming to be announced.",
       "startDate": "2026-12-21T06:00:00",
-      "endDate": "2026-12-21T10:00:00",
+      "endDate": "2026-12-21T07:08:00",
       "showTime": "06:00:00",
+      "endTime": "07:08:00",
+      "showCategory": "TBA",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg"
+    },
+    {
+      "serverDate": "2026-12-21",
+      "showName": "Astitva",
+      "description": "A wife's unexpected inheritance raises her husband's suspicions, revealing a secret that could threaten their relationship.",
+      "startDate": "2026-12-21T07:08:00",
+      "endDate": "2026-12-21T09:20:00",
+      "showTime": "07:08:00",
+      "endTime": "09:20:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4281531deb64c3bb1eceb679d28bdaae.jpg"
+    },
+    {
+      "serverDate": "2026-12-21",
+      "showName": "Tevar",
+      "description": "A kabaddi player tries to safeguard a young woman hounded by a deadly factional leader who wants to marry her against her wish. Eventually, they both fall in love with each other.",
+      "startDate": "2026-12-21T09:20:00",
+      "endDate": "2026-12-21T10:00:00",
+      "showTime": "09:20:00",
       "endTime": "10:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f31bbe589d5ef1338381fb7acd157018.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9e149044fa3f80049e5726d1a91b1cf6.jpg"
     },
     {
       "serverDate": "2026-12-21",
