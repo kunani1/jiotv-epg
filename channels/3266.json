@@ -760,22 +760,33 @@
       "showName": "Movie",
       "description": "Bringing the best in cinema.",
       "startDate": "2026-12-27T00:00:00",
-      "endDate": "2026-12-27T03:00:00",
+      "endDate": "2026-12-27T02:30:00",
       "showTime": "00:00:00",
-      "endTime": "03:00:00",
+      "endTime": "02:30:00",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-27",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-27T03:00:00",
-      "endDate": "2026-12-27T06:00:00",
-      "showTime": "03:00:00",
-      "endTime": "06:00:00",
+      "showName": "Kannula Thimiru",
+      "description": "After witnessing the execution of his parents, an orphan grows up to become a vicious man. To avenge their deaths, he holds 300 people captive and threatens the police.",
+      "startDate": "2026-12-27T02:30:00",
+      "endDate": "2026-12-27T05:00:00",
+      "showTime": "02:30:00",
+      "endTime": "05:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/08e9c895a4083fedf266693605f45f94.jpg"
+    },
+    {
+      "serverDate": "2026-12-27",
+      "showName": "Super Hit Songs",
+      "description": "A comprehensive compilation of the greatest super hit songs is played back to back in order to entertain and enthrall the audience.",
+      "startDate": "2026-12-27T05:00:00",
+      "endDate": "2026-12-27T06:00:00",
+      "showTime": "05:00:00",
+      "endTime": "06:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/949b34978adfe429474560a8fa713c6a.jpg"
     },
     {
       "serverDate": "2026-12-27",
