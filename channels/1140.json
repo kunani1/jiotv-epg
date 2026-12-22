@@ -8,94 +8,6 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/Suvarna_Plus.png",
   "programs": [
     {
-      "serverDate": "2026-12-20",
-      "showName": "French Biriyani",
-      "description": "A French businessman crosses paths with an Indian autorickshaw driver in the city of Bengaluru. Together, they set out on a twisted journey through the city.",
-      "startDate": "2026-12-20T00:00:00",
-      "endDate": "2026-12-20T03:00:00",
-      "showTime": "00:00:00",
-      "endTime": "03:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a0325f8a5d875cfdbd60040e2aa131db.jpg"
-    },
-    {
-      "serverDate": "2026-12-20",
-      "showName": "Lakshmi",
-      "description": "Lakshminarayana, a CBI officer, is drawn into a dangerous conspiracy when his wife Priya vanishes after discovering hidden weapons, leading him on a mission that uncovers shocking truths.",
-      "startDate": "2026-12-20T03:00:00",
-      "endDate": "2026-12-20T06:00:00",
-      "showTime": "03:00:00",
-      "endTime": "06:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4bf156d93d37ddf0f1ba077117ee5c88.jpg"
-    },
-    {
-      "serverDate": "2026-12-20",
-      "showName": "Aacharya",
-      "description": "When he arrives in the city to earn a living, Yadhunandhan is helped by Mayakka, a gangster, who also gives him a place to live. When she is killed by a rival gang, Yadhunandhan decides to avenge her.",
-      "startDate": "2026-12-20T06:00:00",
-      "endDate": "2026-12-20T09:00:00",
-      "showTime": "06:00:00",
-      "endTime": "09:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b374701f9951c9ee1d3a6ad46ee2da20.jpg"
-    },
-    {
-      "serverDate": "2026-12-20",
-      "showName": "Anuraga Aralithu",
-      "description": "Shankar, a factory worker, is forced to marry his employer's daughter who is arrogant. He decides to teach her a lesson in order to make her realize her fault.",
-      "startDate": "2026-12-20T09:00:00",
-      "endDate": "2026-12-20T12:00:00",
-      "showTime": "09:00:00",
-      "endTime": "12:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/408a2cb2f11093608ebdc686dd61c273.jpg"
-    },
-    {
-      "serverDate": "2026-12-20",
-      "showName": "Mandya",
-      "description": "Ganesh, also known as Eshwar, is compelled to move to the city after the bloodshed in his native town devastates him. When he returns years later, he adopts the task of educating people.",
-      "startDate": "2026-12-20T12:00:00",
-      "endDate": "2026-12-20T15:00:00",
-      "showTime": "12:00:00",
-      "endTime": "15:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/866f5e84c1324c42d3fe6f044048d9b2.jpg"
-    },
-    {
-      "serverDate": "2026-12-20",
-      "showName": "Appu",
-      "description": "After falling in love with Suchitra, Appu must go against the odds to win her over and marry her despite her father's disapproval of him.",
-      "startDate": "2026-12-20T15:00:00",
-      "endDate": "2026-12-20T18:00:00",
-      "showTime": "15:00:00",
-      "endTime": "18:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e19f7ebdaef76dcfd38a87db03e6f734.jpg"
-    },
-    {
-      "serverDate": "2026-12-20",
-      "showName": "Tagaru Palya",
-      "description": "After a villager secures a marriage alliance with a city boy for his only daughter, he prepares to offer a sacrifice to the gods. However, things go awry during the ceremony.",
-      "startDate": "2026-12-20T18:00:00",
-      "endDate": "2026-12-20T21:00:00",
-      "showTime": "18:00:00",
-      "endTime": "21:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fa78fecdacea9861dada730b74cb3750.jpg"
-    },
-    {
-      "serverDate": "2026-12-20",
-      "showName": "Julayi",
-      "description": "When Ravi unknowingly thwarts Bittu's bank heist, he becomes the target of Bittu's wrath. Subsequently, Ravi is forced to fight to protect his loved ones from the ruthless criminal.",
-      "startDate": "2026-12-20T21:00:00",
-      "endDate": "2026-12-20T23:59:59",
-      "showTime": "21:00:00",
-      "endTime": "23:59:59",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5e8ebd22731b3d093b2b9ab26ebca325.jpg"
-    },
-    {
       "serverDate": "2026-12-21",
       "showName": "Vikram",
       "description": "A special agent investigates a murder committed by a masked group of serial killers. However, a tangled maze of clues soon leads him to the drug kingpin of Chennai.",
@@ -699,6 +611,94 @@
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8ab6c1b89092a1817c47d0a8147c350d.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-28T00:00:00",
+      "endDate": "2026-12-28T03:00:00",
+      "showTime": "00:00:00",
+      "endTime": "03:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-28T03:00:00",
+      "endDate": "2026-12-28T06:00:00",
+      "showTime": "03:00:00",
+      "endTime": "06:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-28T06:00:00",
+      "endDate": "2026-12-28T09:00:00",
+      "showTime": "06:00:00",
+      "endTime": "09:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-28T09:00:00",
+      "endDate": "2026-12-28T12:00:00",
+      "showTime": "09:00:00",
+      "endTime": "12:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-28T12:00:00",
+      "endDate": "2026-12-28T15:00:00",
+      "showTime": "12:00:00",
+      "endTime": "15:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-28T15:00:00",
+      "endDate": "2026-12-28T18:00:00",
+      "showTime": "15:00:00",
+      "endTime": "18:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-28T18:00:00",
+      "endDate": "2026-12-28T21:00:00",
+      "showTime": "18:00:00",
+      "endTime": "21:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-28T21:00:00",
+      "endDate": "2026-12-28T23:59:59",
+      "showTime": "21:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     }
   ]
 }
