@@ -8,105 +8,6 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/ColorsKannadaCinema.png",
   "programs": [
     {
-      "serverDate": "2026-12-21",
-      "showName": "Mukunda",
-      "description": "Mukunda and Arjun are close friends, with the latter being in love with a powerful bureaucrat's niece. Whenever the bureaucrat tries to exterminate Arjun, Mukunda protects him with all his might.",
-      "startDate": "2026-12-21T00:00:00",
-      "endDate": "2026-12-21T01:00:00",
-      "showTime": "00:00:00",
-      "endTime": "01:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/47428c4224e233905952504d9ad72406.jpg"
-    },
-    {
-      "serverDate": "2026-12-21",
-      "showName": "Jigarthanda",
-      "description": "A budding director tries to research a merciless gangster for making a film on gangsterism. But his secret attempts to conduct the research fail when he gets caught for snooping.",
-      "startDate": "2026-12-21T01:00:00",
-      "endDate": "2026-12-21T03:30:00",
-      "showTime": "01:00:00",
-      "endTime": "03:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/76d4115e8cdda09eb226f48a59232bc2.jpg"
-    },
-    {
-      "serverDate": "2026-12-21",
-      "showName": "Mungaru Male 2",
-      "description": "Preetham, the son of Suryakanth, a millionaire, is driven by excitement and easily gets bored when it comes to relationships. He understands love after he meets Nandini.",
-      "startDate": "2026-12-21T03:30:00",
-      "endDate": "2026-12-21T06:30:00",
-      "showTime": "03:30:00",
-      "endTime": "06:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cfb147e0da7831ee30ae0090dac16532.jpg"
-    },
-    {
-      "serverDate": "2026-12-21",
-      "showName": "Vedha",
-      "description": "A father and daughter embark on a killing spree in a bid to seek revenge against those who have wronged them. However, a police officer seeks to put an end to their murders.",
-      "startDate": "2026-12-21T06:30:00",
-      "endDate": "2026-12-21T10:00:00",
-      "showTime": "06:30:00",
-      "endTime": "10:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5f2a4d027e7dbe4dcb5b686dd922d134.jpg"
-    },
-    {
-      "serverDate": "2026-12-21",
-      "showName": "Gajanana & Gang",
-      "description": "Gaja, a young man known for his calm demeanour, is forced to join hands with his college friends and rebel against his seniors after they display unruly behaviour.",
-      "startDate": "2026-12-21T10:00:00",
-      "endDate": "2026-12-21T12:30:00",
-      "showTime": "10:00:00",
-      "endTime": "12:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/669dbf86fff77b96c17b19e4565895d7.jpg"
-    },
-    {
-      "serverDate": "2026-12-21",
-      "showName": "Jeevana Chaitra",
-      "description": "A man discovers that alcohol is a major problem in the villages, where men buy alcohol with the minimal money they have and do not work, while the wives and children get neglected and abused.",
-      "startDate": "2026-12-21T12:30:00",
-      "endDate": "2026-12-21T16:00:00",
-      "showTime": "12:30:00",
-      "endTime": "16:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9376e4c20ebac9a914e3c45b9cbc3b39.jpg"
-    },
-    {
-      "serverDate": "2026-12-21",
-      "showName": "Ambi Ning Vayassaytho",
-      "description": "Ambi, a retired stunt master, sets out on a heartfelt journey to reconnect with his lost love, facing unexpected challenges and rediscovering his purpose along the way.",
-      "startDate": "2026-12-21T16:00:00",
-      "endDate": "2026-12-21T19:00:00",
-      "showTime": "16:00:00",
-      "endTime": "19:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/50c3d9135f9a86293d5aa53ae61bdd39.jpg"
-    },
-    {
-      "serverDate": "2026-12-21",
-      "showName": "Chellata",
-      "description": "In order to secure money for his sister's dowry, Ganesh invests his money in a business, only to lose it. During this process, a rich woman falls in love with him, unaware of his financial condition.",
-      "startDate": "2026-12-21T19:00:00",
-      "endDate": "2026-12-21T22:30:00",
-      "showTime": "19:00:00",
-      "endTime": "22:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ab0daa1b0649d8a687099ec030f86809.jpg"
-    },
-    {
-      "serverDate": "2026-12-21",
-      "showName": "Krishnana Veera Prema Kathe",
-      "description": "Krishna loves Mahalakshmi, whose brother works for a don. During a gang fight, the brother asks Krishna to protect some children and return them to their parents.",
-      "startDate": "2026-12-21T22:30:00",
-      "endDate": "2026-12-21T23:59:59",
-      "showTime": "22:30:00",
-      "endTime": "23:59:59",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/06225a41daaef9e42ae57d88ce77f007.jpg"
-    },
-    {
       "serverDate": "2026-12-22",
       "showName": "Krishnana Veera Prema Kathe",
       "description": "Krishna loves Mahalakshmi, whose brother works for a don. During a gang fight, the brother asks Krishna to protect some children and return them to their parents.",
@@ -798,6 +699,105 @@
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b14f4c7505504ba7330fcef7cad73b76.jpg"
+    },
+    {
+      "serverDate": "2026-12-29",
+      "showName": "Mr. Perfect",
+      "description": "Vicky breaks his engagement with Priya, his childhood friend, after he learns that she is making many compromises for his sake. However, time makes him realise the need for compromises in life.",
+      "startDate": "2026-12-29T00:00:00",
+      "endDate": "2026-12-29T01:00:00",
+      "showTime": "00:00:00",
+      "endTime": "01:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b14f4c7505504ba7330fcef7cad73b76.jpg"
+    },
+    {
+      "serverDate": "2026-12-29",
+      "showName": "Naani",
+      "description": "Soon after moving into their new palatial house, a couple begins experiencing paranormal phenomena. An investigation leads them to the chilling story of the house's previous inhabitants.",
+      "startDate": "2026-12-29T01:00:00",
+      "endDate": "2026-12-29T03:30:00",
+      "showTime": "01:00:00",
+      "endTime": "03:30:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4cac802b730ea2c466068dd2d3c28ec0.jpg"
+    },
+    {
+      "serverDate": "2026-12-29",
+      "showName": "Lakshmana",
+      "description": "A couple in love harbour dark secrets from each other. When the two realise that they share the same goal, which is to avenge the deaths of their families, their paths align.",
+      "startDate": "2026-12-29T03:30:00",
+      "endDate": "2026-12-29T06:30:00",
+      "showTime": "03:30:00",
+      "endTime": "06:30:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f952a58bf2896cb054e3fae678fcaed9.jpg"
+    },
+    {
+      "serverDate": "2026-12-29",
+      "showName": "Namma Kutumba",
+      "description": "A six-year-old boy loses his parents in a car accident prior to their divorce. However, 30 years later, he comes across two youngsters who resemble them and decides to unite them.",
+      "startDate": "2026-12-29T06:30:00",
+      "endDate": "2026-12-29T10:00:00",
+      "showTime": "06:30:00",
+      "endTime": "10:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1c7e3265637f9042d7c670f701313905.jpg"
+    },
+    {
+      "serverDate": "2026-12-29",
+      "showName": "Naanu Avanalla Avalu",
+      "description": "Madesha, a young boy, struggles with his gender identity as a child and is ridiculed for being too feminine. When he grows up, he meets like-minded people and begins living as a woman.",
+      "startDate": "2026-12-29T10:00:00",
+      "endDate": "2026-12-29T13:00:00",
+      "showTime": "10:00:00",
+      "endTime": "13:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fbf8011ab5c86b329470fa7e5830cfa1.jpg"
+    },
+    {
+      "serverDate": "2026-12-29",
+      "showName": "Jayammana Maga",
+      "description": "Rakthaksha, a tantric, has a confrontation with Jayamma when the latter decides to build a temple on a piece of land which was meant to be a place for conducting sacrifice.",
+      "startDate": "2026-12-29T13:00:00",
+      "endDate": "2026-12-29T16:00:00",
+      "showTime": "13:00:00",
+      "endTime": "16:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/378126fee1c0c12168bc908a7010d379.jpg"
+    },
+    {
+      "serverDate": "2026-12-29",
+      "showName": "Chandu",
+      "description": "Chandu, a college student, beats up a gangster for his unjust acts. Fearing the wrath of the gangster, his parents send him to Bengaluru, where he meets the love of his life.",
+      "startDate": "2026-12-29T16:00:00",
+      "endDate": "2026-12-29T19:00:00",
+      "showTime": "16:00:00",
+      "endTime": "19:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6f5d17a81c5ecc6d8207a4609dca1253.jpg"
+    },
+    {
+      "serverDate": "2026-12-29",
+      "showName": "Indra",
+      "description": "Indra's life takes a turn for the worse when his brother and sister-in-law are brutally murdered by a mafia kingpin. Devastated and enraged, Indra decides to exact revenge.",
+      "startDate": "2026-12-29T19:00:00",
+      "endDate": "2026-12-29T22:30:00",
+      "showTime": "19:00:00",
+      "endTime": "22:30:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a95bc96f43ee0e22dd28e5eeb0b6c34b.jpg"
+    },
+    {
+      "serverDate": "2026-12-29",
+      "showName": "Tuck Jagadish",
+      "description": "Bhudevipuram has a long history of families warring over ancestral property. However, when its headman's family falls into the same trap, his younger son decides to break the village's age-old legacy.",
+      "startDate": "2026-12-29T22:30:00",
+      "endDate": "2026-12-29T23:59:59",
+      "showTime": "22:30:00",
+      "endTime": "23:59:59",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/60475ba73b3a7e120119fe69da192164.jpg"
     }
   ]
 }
