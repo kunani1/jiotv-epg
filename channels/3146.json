@@ -265,33 +265,11 @@
       "showName": "BSWW Women's Euro Beach Soccer League",
       "description": "BSWW Women's Euro Beach Soccer League",
       "startDate": "2026-12-22T17:22:00",
-      "endDate": "2026-12-22T18:14:00",
-      "showTime": "17:22:00",
-      "endTime": "18:14:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5e97fd1920e74415e7b853002345c9cf.jpg"
-    },
-    {
-      "serverDate": "2026-12-22",
-      "showName": "Spanish Women's Primera División Soccer",
-      "description": "From Ciudad Deportiva del Granada CF in Granada, Andalusia, Spain.",
-      "startDate": "2026-12-22T18:14:00",
-      "endDate": "2026-12-22T18:30:00",
-      "showTime": "18:14:00",
-      "endTime": "18:30:00",
-      "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ee4be080e3cb92d98976aa904c4956ac.jpg"
-    },
-    {
-      "serverDate": "2026-12-22",
-      "showName": "Spanish Women's Primera División Soccer",
-      "description": "From Ciudad Deportiva del Granada CF in Granada, Andalusia, Spain.",
-      "startDate": "2026-12-22T18:30:00",
       "endDate": "2026-12-22T19:27:00",
-      "showTime": "18:30:00",
+      "showTime": "17:22:00",
       "endTime": "19:27:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ee4be080e3cb92d98976aa904c4956ac.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5e97fd1920e74415e7b853002345c9cf.jpg"
     },
     {
       "serverDate": "2026-12-22",
@@ -1023,9 +1001,9 @@
       "serverDate": "2026-12-26",
       "showName": "Division 1 Feminine",
       "description": "From Stade Charléty in Paris.",
-      "startDate": "2026-12-26T06:15:00",
+      "startDate": "2026-12-26T06:14:00",
       "endDate": "2026-12-26T08:14:00",
-      "showTime": "06:15:00",
+      "showTime": "06:14:00",
       "endTime": "08:14:00",
       "showCategory": "Sports event",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d59dc58c27ec8bf5b028ff1aa5cb3c63.jpg"
@@ -1310,44 +1288,55 @@
       "showName": "National Ringette League",
       "description": "Coverage of the Premier League for the sport of ringette in North America.",
       "startDate": "2026-12-27T21:31:00",
-      "endDate": "2026-12-27T23:59:59",
+      "endDate": "2026-12-27T23:01:00",
       "showTime": "21:31:00",
+      "endTime": "23:01:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dd10a7ee6f50f855e0901ceebf0da76a.jpg"
+    },
+    {
+      "serverDate": "2026-12-27",
+      "showName": "2026 WBSC Women's Softball World Cup",
+      "description": "2026 WBSC Women's Softball World Cup",
+      "startDate": "2026-12-27T23:01:00",
+      "endDate": "2026-12-27T23:59:59",
+      "showTime": "23:01:00",
       "endTime": "23:59:59",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dd10a7ee6f50f855e0901ceebf0da76a.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f70ba46e921669546a01bde4a7875aee.jpg"
     },
     {
       "serverDate": "2026-12-28",
-      "showName": "National Ringette League",
-      "description": "Coverage of the Premier League for the sport of ringette in North America.",
+      "showName": "2026 WBSC Women's Softball World Cup",
+      "description": "2026 WBSC Women's Softball World Cup",
       "startDate": "2026-12-28T00:00:00",
-      "endDate": "2026-12-28T01:30:00",
+      "endDate": "2026-12-28T01:16:00",
       "showTime": "00:00:00",
-      "endTime": "01:30:00",
+      "endTime": "01:16:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/dd10a7ee6f50f855e0901ceebf0da76a.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f70ba46e921669546a01bde4a7875aee.jpg"
     },
     {
       "serverDate": "2026-12-28",
-      "showName": "Sports Programme",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-28T01:30:00",
-      "endDate": "2026-12-28T04:30:00",
-      "showTime": "01:30:00",
-      "endTime": "04:30:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5836d249d74e4decdc0db3c591a04b24.jpg"
+      "showName": "2026 WBSC Women's Baseball World Cup - Group Stage",
+      "description": "An insight into the 2026 edition of the WBSC Women's Baseball World Cup, where teams compete against each other to win the coveted title.",
+      "startDate": "2026-12-28T01:16:00",
+      "endDate": "2026-12-28T04:01:00",
+      "showTime": "01:16:00",
+      "endTime": "04:01:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e8fa9df03a1539758264e68ea9397c98.jpg"
     },
     {
       "serverDate": "2026-12-28",
-      "showName": "Sports Programme",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-28T04:30:00",
+      "showName": "Spanish Women's Primera División Soccer",
+      "description": "From La Palmera in San Isidro, Spain.",
+      "startDate": "2026-12-28T04:01:00",
       "endDate": "2026-12-28T07:30:00",
-      "showTime": "04:30:00",
+      "showTime": "04:01:00",
       "endTime": "07:30:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5836d249d74e4decdc0db3c591a04b24.jpg"
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ee4be080e3cb92d98976aa904c4956ac.jpg"
     },
     {
       "serverDate": "2026-12-28",
