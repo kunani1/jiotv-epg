@@ -1409,9 +1409,9 @@
       "showName": "Movie",
       "description": "Bringing the best in cinema.",
       "startDate": "2026-12-30T00:00:00",
-      "endDate": "2026-12-30T02:30:00",
+      "endDate": "2026-12-30T02:00:00",
       "showTime": "00:00:00",
-      "endTime": "02:30:00",
+      "endTime": "02:00:00",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
@@ -1419,9 +1419,9 @@
       "serverDate": "2026-12-30",
       "showName": "Movie",
       "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-30T02:30:00",
+      "startDate": "2026-12-30T02:00:00",
       "endDate": "2026-12-30T05:00:00",
-      "showTime": "02:30:00",
+      "showTime": "02:00:00",
       "endTime": "05:00:00",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
@@ -1472,25 +1472,25 @@
     },
     {
       "serverDate": "2026-12-30",
-      "showName": "Dardnashak",
-      "description": "Bringing the best in television.",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
       "startDate": "2026-12-30T07:00:00",
       "endDate": "2026-12-30T07:30:00",
       "showTime": "07:00:00",
       "endTime": "07:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b06a640b82f19ed73dd6341e012b4f0e.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-30",
-      "showName": "Dardnashak",
-      "description": "Bringing the best in television.",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
       "startDate": "2026-12-30T07:30:00",
       "endDate": "2026-12-30T08:00:00",
       "showTime": "07:30:00",
       "endTime": "08:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b06a640b82f19ed73dd6341e012b4f0e.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2026-12-30",
@@ -1501,16 +1501,27 @@
       "showTime": "08:00:00",
       "endTime": "09:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fe5f3186a6fc29f0c92ea00f41aed7e4.jpg"
     },
     {
       "serverDate": "2026-12-30",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Azhagai Irukkirai Bayamai Irukkirathu",
+      "description": "Manu loves Jo, but when he realises she loves Prem, he decides to help her win his heart. Soon, he and Jo plot to separate Prem from his lover, Nandini.",
       "startDate": "2026-12-30T09:30:00",
-      "endDate": "2026-12-30T12:30:00",
+      "endDate": "2026-12-30T13:00:00",
       "showTime": "09:30:00",
-      "endTime": "12:30:00",
+      "endTime": "13:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/753c750bb9bccb79fa1679b7e8f5366a.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-30T13:00:00",
+      "endDate": "2026-12-30T15:30:00",
+      "showTime": "13:00:00",
+      "endTime": "15:30:00",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
@@ -1518,20 +1529,9 @@
       "serverDate": "2026-12-30",
       "showName": "Movie",
       "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-30T12:30:00",
-      "endDate": "2026-12-30T15:00:00",
-      "showTime": "12:30:00",
-      "endTime": "15:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
-    },
-    {
-      "serverDate": "2026-12-30",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-30T15:00:00",
+      "startDate": "2026-12-30T15:30:00",
       "endDate": "2026-12-30T18:00:00",
-      "showTime": "15:00:00",
+      "showTime": "15:30:00",
       "endTime": "18:00:00",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
@@ -1545,7 +1545,7 @@
       "showTime": "18:00:00",
       "endTime": "19:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fe5f3186a6fc29f0c92ea00f41aed7e4.jpg"
     },
     {
       "serverDate": "2026-12-30",
