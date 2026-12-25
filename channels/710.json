@@ -8,171 +8,6 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/Kairali_TV.png",
   "programs": [
     {
-      "serverDate": "2026-12-23",
-      "showName": "SimhaKutty",
-      "description": "SimhaKutty",
-      "startDate": "2026-12-23T00:00:00",
-      "endDate": "2026-12-23T01:30:00",
-      "showTime": "00:00:00",
-      "endTime": "01:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/30bc75a66ec494a5da03158021a57999.jpg"
-    },
-    {
-      "serverDate": "2026-12-23",
-      "showName": "Kumki",
-      "description": "Bomman, a mahout, and his elephant are assigned to protect the crops of a hill tribe from a rogue elephant. However, his life takes a turn when he falls in love with the village leader's daughter.",
-      "startDate": "2026-12-23T01:30:00",
-      "endDate": "2026-12-23T04:30:00",
-      "showTime": "01:30:00",
-      "endTime": "04:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c7e2bb9e23fe003ae77b48c5f2350487.jpg"
-    },
-    {
-      "serverDate": "2026-12-23",
-      "showName": "Saamy",
-      "description": "Aarusaamy, a police officer, accepts bribes from Perumal, a gangster, in order to maintain peace in his district. However, circumstances force him to go against Perumal.",
-      "startDate": "2026-12-23T04:30:00",
-      "endDate": "2026-12-23T06:00:00",
-      "showTime": "04:30:00",
-      "endTime": "06:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0356eabb5af5a4ff507f48ba02de95ea.jpg"
-    },
-    {
-      "serverDate": "2026-12-23",
-      "showName": "Doctor's Talk",
-      "description": "Dr. Eeppan, the host, interacts and discusses various health problems with guest doctors and gives remedial tips for the viewers.",
-      "startDate": "2026-12-23T06:00:00",
-      "endDate": "2026-12-23T06:30:00",
-      "showTime": "06:00:00",
-      "endTime": "06:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7f27501ff6d37abc762886d29fa24136.jpg"
-    },
-    {
-      "serverDate": "2026-12-23",
-      "showName": "Saamy",
-      "description": "Aarusaamy, a police officer, accepts bribes from Perumal, a gangster, in order to maintain peace in his district. However, circumstances force him to go against Perumal.",
-      "startDate": "2026-12-23T06:30:00",
-      "endDate": "2026-12-23T07:30:00",
-      "showTime": "06:30:00",
-      "endTime": "07:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0356eabb5af5a4ff507f48ba02de95ea.jpg"
-    },
-    {
-      "serverDate": "2026-12-23",
-      "showName": "U-Turn",
-      "description": "Rachana, an intern at a newspaper, investigates accidents occurring on a flyover with the help of a crime reporter. However, the situation changes when she is accused of murder.",
-      "startDate": "2026-12-23T07:30:00",
-      "endDate": "2026-12-23T09:30:00",
-      "showTime": "07:30:00",
-      "endTime": "09:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/75988ba1f59d014fc2cfa52027c8aed9.jpg"
-    },
-    {
-      "serverDate": "2026-12-23",
-      "showName": "Pattu Rumaal",
-      "description": "Pattu Rumaal",
-      "startDate": "2026-12-23T09:30:00",
-      "endDate": "2026-12-23T10:00:00",
-      "showTime": "09:30:00",
-      "endTime": "10:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ba8d0aebdc71d404100e234248007f6a.jpg"
-    },
-    {
-      "serverDate": "2026-12-23",
-      "showName": "Pattu Rumaal",
-      "description": "Pattu Rumaal",
-      "startDate": "2026-12-23T10:00:00",
-      "endDate": "2026-12-23T10:30:00",
-      "showTime": "10:00:00",
-      "endTime": "10:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ba8d0aebdc71d404100e234248007f6a.jpg"
-    },
-    {
-      "serverDate": "2026-12-23",
-      "showName": "Mr. Butler",
-      "description": "Gopalakrishnan, a chef, escapes from his village to a city when his marriage gets ruined. Later, he falls in love with Radhika, but his happiness is short-lived as his past returns to haunt him.",
-      "startDate": "2026-12-23T10:30:00",
-      "endDate": "2026-12-23T13:00:00",
-      "showTime": "10:30:00",
-      "endTime": "13:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3a2e97503e54b9d720977dff31cf03c1.jpg"
-    },
-    {
-      "serverDate": "2026-12-23",
-      "showName": "Madraskaaran",
-      "description": "Sathya, an engineer-turned-farmer, lives peacefully in Kovilpatti with his family. His life is disrupted when he is attacked by henchmen sent by his enemy, Singam.",
-      "startDate": "2026-12-23T13:00:00",
-      "endDate": "2026-12-23T15:00:00",
-      "showTime": "13:00:00",
-      "endTime": "15:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/07197412c6a8d39710b5029b8997405e.jpg"
-    },
-    {
-      "serverDate": "2026-12-23",
-      "showName": "My Dear Karadi",
-      "description": "Trouble ensues after a bear escapes from the zoo and the zookeeper must find the animal. So, he disguises himself as a bear to save his job.",
-      "startDate": "2026-12-23T15:00:00",
-      "endDate": "2026-12-23T17:30:00",
-      "showTime": "15:00:00",
-      "endTime": "17:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/11322c7844c3aaed4ab3bb6587e292f2.jpg"
-    },
-    {
-      "serverDate": "2026-12-23",
-      "showName": "HIT: The Third Case",
-      "description": "The Homicide Intervention Team dispatches relentless officer Arjun Sarkar to track down a band of murderers and put an end to their gruesome killing spree.",
-      "startDate": "2026-12-23T17:30:00",
-      "endDate": "2026-12-23T20:00:00",
-      "showTime": "17:30:00",
-      "endTime": "20:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3d038358e756a7e2fa92cd225de3aab5.jpg"
-    },
-    {
-      "serverDate": "2026-12-23",
-      "showName": "Pattu Rumaal",
-      "description": "Pattu Rumaal",
-      "startDate": "2026-12-23T20:00:00",
-      "endDate": "2026-12-23T20:30:00",
-      "showTime": "20:00:00",
-      "endTime": "20:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ba8d0aebdc71d404100e234248007f6a.jpg"
-    },
-    {
-      "serverDate": "2026-12-23",
-      "showName": "Pattu Rumaal",
-      "description": "Pattu Rumaal",
-      "startDate": "2026-12-23T20:30:00",
-      "endDate": "2026-12-23T21:00:00",
-      "showTime": "20:30:00",
-      "endTime": "21:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ba8d0aebdc71d404100e234248007f6a.jpg"
-    },
-    {
-      "serverDate": "2026-12-23",
-      "showName": "Kochi Rajavu",
-      "description": "Unni and Ashwathy's life takes a turn after he accidentally kills her cousin in a tussle. After spending time in prison, he moves to Chennai with his family, hoping to start a fresh chapter, but his past catches up with him.",
-      "startDate": "2026-12-23T21:00:00",
-      "endDate": "2026-12-23T23:59:59",
-      "showTime": "21:00:00",
-      "endTime": "23:59:59",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a31e5944115d52de059b9783c137b189.jpg"
-    },
-    {
       "serverDate": "2026-12-24",
       "showName": "U-Turn",
       "description": "Rachana, an intern at a newspaper, investigates accidents occurring on a flyover with the help of a crime reporter. However, the situation changes when she is accused of murder.",
@@ -438,14 +273,14 @@
     },
     {
       "serverDate": "2026-12-25",
-      "showName": "Jesus",
-      "description": "Following a wise prophesy, King Herod of Judea orders the killing of all infants in his kingdom. However, a divine intervention saves Jesus, who grows up to lead humanity to the path of God.",
+      "showName": "X'mas Song",
+      "description": "A comprehensive compilation of some of the most popular Christmas songs and melodies produced by various famous musicians.",
       "startDate": "2026-12-25T06:30:00",
       "endDate": "2026-12-25T07:00:00",
       "showTime": "06:30:00",
       "endTime": "07:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/30ee8d463d65bf47bd869fef35a5cec9.jpg"
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fe6b8a37dc081a2679f2abb5e0076b1c.jpg"
     },
     {
       "serverDate": "2026-12-25",
@@ -460,8 +295,8 @@
     },
     {
       "serverDate": "2026-12-25",
-      "showName": "Baby X'Mas",
-      "description": "Baby X'Mas",
+      "showName": "BABY CHRISTMAS",
+      "description": "BABY CHRISTMAS",
       "startDate": "2026-12-25T09:30:00",
       "endDate": "2026-12-25T10:00:00",
       "showTime": "09:30:00",
@@ -471,8 +306,8 @@
     },
     {
       "serverDate": "2026-12-25",
-      "showName": "Baby X'Mas",
-      "description": "Baby X'Mas",
+      "showName": "BABY CHRISTMAS",
+      "description": "BABY CHRISTMAS",
       "startDate": "2026-12-25T10:00:00",
       "endDate": "2026-12-25T10:30:00",
       "showTime": "10:00:00",
@@ -482,25 +317,25 @@
     },
     {
       "serverDate": "2026-12-25",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Hitler",
+      "description": "Selva's move to Chennai for work leads to unexpected involvement in crime. As the city falls into disarray, a dishonest politician manoeuvres for control.",
       "startDate": "2026-12-25T10:30:00",
       "endDate": "2026-12-25T13:00:00",
       "showTime": "10:30:00",
       "endTime": "13:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/303602561074bdd06aedf35213b27426.jpg"
     },
     {
       "serverDate": "2026-12-25",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Kombuseevi",
+      "description": "Two individuals with a history of handling explosives commit to safeguarding their hometown, utilising their skills to shield the village from imminent danger.",
       "startDate": "2026-12-25T13:00:00",
       "endDate": "2026-12-25T16:00:00",
       "showTime": "13:00:00",
       "endTime": "16:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f49d3f5d299b636d845985b6829093cf.jpg"
     },
     {
       "serverDate": "2026-12-25",
@@ -526,14 +361,14 @@
     },
     {
       "serverDate": "2026-12-25",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Indra",
+      "description": "In a city plagued by corruption, a troubled police officer is drawn into crime and betrayal. Later, struggling with his conscience, he decides to fight back.",
       "startDate": "2026-12-25T17:00:00",
       "endDate": "2026-12-25T19:30:00",
       "showTime": "17:00:00",
       "endTime": "19:30:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7eb402d3f336117e7cf1a752f0f2fea6.jpg"
     },
     {
       "serverDate": "2026-12-25",
@@ -603,11 +438,33 @@
     },
     {
       "serverDate": "2026-12-25",
+      "showName": "December Mist 2026",
+      "description": "December Mist 2026",
+      "startDate": "2026-12-25T22:30:00",
+      "endDate": "2026-12-25T23:00:00",
+      "showTime": "22:30:00",
+      "endTime": "23:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/41cecc20dd7b90ad761aa34840c500f2.jpg"
+    },
+    {
+      "serverDate": "2026-12-25",
+      "showName": "December Mist 2026",
+      "description": "December Mist 2026",
+      "startDate": "2026-12-25T23:00:00",
+      "endDate": "2026-12-25T23:30:00",
+      "showTime": "23:00:00",
+      "endTime": "23:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/41cecc20dd7b90ad761aa34840c500f2.jpg"
+    },
+    {
+      "serverDate": "2026-12-25",
       "showName": "Retta Thala",
       "description": "After a chaotic past, a young man named Kaali moves to Pondicherry with his lover, Anthre. However, Anthre's desire for luxury throws Kaali into turmoil.",
-      "startDate": "2026-12-25T22:30:00",
+      "startDate": "2026-12-25T23:30:00",
       "endDate": "2026-12-25T23:59:59",
-      "showTime": "22:30:00",
+      "showTime": "23:30:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d222277d322058c3fc2a74864df4aa0e.jpg"
@@ -617,22 +474,33 @@
       "showName": "Retta Thala",
       "description": "After a chaotic past, a young man named Kaali moves to Pondicherry with his lover, Anthre. However, Anthre's desire for luxury throws Kaali into turmoil.",
       "startDate": "2026-12-26T00:00:00",
-      "endDate": "2026-12-26T00:30:00",
+      "endDate": "2026-12-26T01:30:00",
       "showTime": "00:00:00",
-      "endTime": "00:30:00",
+      "endTime": "01:30:00",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d222277d322058c3fc2a74864df4aa0e.jpg"
     },
     {
       "serverDate": "2026-12-26",
-      "showName": "Aabhichaaram",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-26T00:30:00",
+      "showName": "December Mist 2026",
+      "description": "December Mist 2026",
+      "startDate": "2026-12-26T01:30:00",
+      "endDate": "2026-12-26T02:00:00",
+      "showTime": "01:30:00",
+      "endTime": "02:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/41cecc20dd7b90ad761aa34840c500f2.jpg"
+    },
+    {
+      "serverDate": "2026-12-26",
+      "showName": "December Mist 2026",
+      "description": "December Mist 2026",
+      "startDate": "2026-12-26T02:00:00",
       "endDate": "2026-12-26T02:30:00",
-      "showTime": "00:30:00",
+      "showTime": "02:00:00",
       "endTime": "02:30:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/18330d907f28f81f6847bba5b9b4f952.jpg"
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/41cecc20dd7b90ad761aa34840c500f2.jpg"
     },
     {
       "serverDate": "2026-12-26",
