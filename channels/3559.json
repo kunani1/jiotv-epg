@@ -8,6 +8,72 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Music.png",
   "programs": [
     {
+      "serverDate": "2026-12-24",
+      "showName": "Bachelors",
+      "description": "Bachelors",
+      "startDate": "2026-12-24T00:00:00",
+      "endDate": "2026-12-24T03:30:00",
+      "showTime": "00:00:00",
+      "endTime": "03:30:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/27ec40f3f0c5fe6d84873f82f8ba3fad.jpg"
+    },
+    {
+      "serverDate": "2026-12-24",
+      "showName": "Padutha Theeyaga",
+      "description": "The judges welcome various contestants from Andhra Pradesh and Telangana who showcase their unique singing skills in front of them.",
+      "startDate": "2026-12-24T03:30:00",
+      "endDate": "2026-12-24T08:00:00",
+      "showTime": "03:30:00",
+      "endTime": "08:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/58753b8de4d5edc0c2e8e013207488eb.jpg"
+    },
+    {
+      "serverDate": "2026-12-24",
+      "showName": "Anaganaga Oka Ammai",
+      "description": "Sandhya's fiancé's mother suffers from a heart attack. Her employer agrees to give her a loan to pay for the operation, but he has a condition.",
+      "startDate": "2026-12-24T08:00:00",
+      "endDate": "2026-12-24T11:48:00",
+      "showTime": "08:00:00",
+      "endTime": "11:48:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/abef8fe3e726ad786f9a906fc3897861.jpg"
+    },
+    {
+      "serverDate": "2026-12-24",
+      "showName": "Padutha Theeyaga",
+      "description": "The judges welcome various contestants from Andhra Pradesh and Telangana who showcase their unique singing skills in front of them.",
+      "startDate": "2026-12-24T11:48:00",
+      "endDate": "2026-12-24T16:00:00",
+      "showTime": "11:48:00",
+      "endTime": "16:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/58753b8de4d5edc0c2e8e013207488eb.jpg"
+    },
+    {
+      "serverDate": "2026-12-24",
+      "showName": "Anaganaga Oka Ammai",
+      "description": "Sandhya's fiancé's mother suffers from a heart attack. Her employer agrees to give her a loan to pay for the operation, but he has a condition.",
+      "startDate": "2026-12-24T16:00:00",
+      "endDate": "2026-12-24T19:48:00",
+      "showTime": "16:00:00",
+      "endTime": "19:48:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/abef8fe3e726ad786f9a906fc3897861.jpg"
+    },
+    {
+      "serverDate": "2026-12-24",
+      "showName": "Padutha Theeyaga",
+      "description": "The judges welcome various contestants from Andhra Pradesh and Telangana who showcase their unique singing skills in front of them.",
+      "startDate": "2026-12-24T19:48:00",
+      "endDate": "2026-12-24T23:59:59",
+      "showTime": "19:48:00",
+      "endTime": "23:59:59",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/58753b8de4d5edc0c2e8e013207488eb.jpg"
+    },
+    {
       "serverDate": "2026-12-25",
       "showName": "Anaganaga Oka Ammai",
       "description": "Sandhya's fiancé's mother suffers from a heart attack. Her employer agrees to give her a loan to pay for the operation, but he has a condition.",
