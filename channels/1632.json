@@ -8,6 +8,105 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/ColorsKannadaCinema.png",
   "programs": [
     {
+      "serverDate": "2026-12-24",
+      "showName": "V",
+      "description": "A celebrated police officer's run of success is shockingly interrupted by V, a mysterious killer, who specifically challenges him to end his killing spree.",
+      "startDate": "2026-12-24T00:00:00",
+      "endDate": "2026-12-24T01:00:00",
+      "showTime": "00:00:00",
+      "endTime": "01:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cbc1023850f17fcb1eb90fc6b765fe5d.jpg"
+    },
+    {
+      "serverDate": "2026-12-24",
+      "showName": "Rajahamsa",
+      "description": "Raj, born into a wealthy family and known for living life to the fullest, discovers a woman named Hamsa through a deceased man's diary. He finds himself falling in love with her.",
+      "startDate": "2026-12-24T01:00:00",
+      "endDate": "2026-12-24T03:30:00",
+      "showTime": "01:00:00",
+      "endTime": "03:30:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/611fafa85de7abcc2eddca5df4b15ceb.jpg"
+    },
+    {
+      "serverDate": "2026-12-24",
+      "showName": "Kannad Gothilla",
+      "description": "A senior crime inspector investigates a complex case of people going missing in Bengaluru, taking every measure possible to uncover the truth.",
+      "startDate": "2026-12-24T03:30:00",
+      "endDate": "2026-12-24T06:30:00",
+      "showTime": "03:30:00",
+      "endTime": "06:30:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8d0a4b5be2d575e65d3d572a60bd75ae.jpg"
+    },
+    {
+      "serverDate": "2026-12-24",
+      "showName": "Parivarthane",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-24T06:30:00",
+      "endDate": "2026-12-24T10:00:00",
+      "showTime": "06:30:00",
+      "endTime": "10:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cc18977e0f3957aa9c0a50b5110aa29f.jpg"
+    },
+    {
+      "serverDate": "2026-12-24",
+      "showName": "Cheluvina Chittara",
+      "description": "Enraged by her daughter's decision to elope with her lover, a notorious gangster separates the couple. However, the woman is devastated to find her lover in a deranged state after several years.",
+      "startDate": "2026-12-24T10:00:00",
+      "endDate": "2026-12-24T13:00:00",
+      "showTime": "10:00:00",
+      "endTime": "13:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/51e1cabe5d3d23a90ffd4badc9eab351.jpg"
+    },
+    {
+      "serverDate": "2026-12-24",
+      "showName": "Hero",
+      "description": "Struggling to move on from a past love, a man plots to murder his former girlfriend. However, his plans go awry when he stumbles upon an unforeseen situation.",
+      "startDate": "2026-12-24T13:00:00",
+      "endDate": "2026-12-24T16:00:00",
+      "showTime": "13:00:00",
+      "endTime": "16:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4bce132bdbf1216665f92f0e3e70c7dc.jpg"
+    },
+    {
+      "serverDate": "2026-12-24",
+      "showName": "Bell Bottom",
+      "description": "The son of a police constable and an aspiring detective, Divakara begins to investigate a robbery at the police station. However, this leads him to uncover a complex web of secrets.",
+      "startDate": "2026-12-24T16:00:00",
+      "endDate": "2026-12-24T19:00:00",
+      "showTime": "16:00:00",
+      "endTime": "19:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/79144d4f69eb79ca7304f83d4336a741.jpg"
+    },
+    {
+      "serverDate": "2026-12-24",
+      "showName": "Neelambari",
+      "description": "Vinod and his TV channel crew arrive in a village for a crucial assignment. A series of spooky events is set in motion after they interview a mysterious woman who lives there.",
+      "startDate": "2026-12-24T19:00:00",
+      "endDate": "2026-12-24T22:30:00",
+      "showTime": "19:00:00",
+      "endTime": "22:30:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fa126fe551a13dce735e4727df4aa2f0.jpg"
+    },
+    {
+      "serverDate": "2026-12-24",
+      "showName": "Lakshya",
+      "description": "Karan, an aimless young man, joins the Indian Army on a whim but backs out when he finds a soldier's life to be difficult. When this creates conflict with his girlfriend, he rejoins to make her proud.",
+      "startDate": "2026-12-24T22:30:00",
+      "endDate": "2026-12-24T23:59:59",
+      "showTime": "22:30:00",
+      "endTime": "23:59:59",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8c9bcae3c78544dda7f5d73cb06e7b03.jpg"
+    },
+    {
       "serverDate": "2026-12-25",
       "showName": "Lakshya",
       "description": "Karan, an aimless young man, joins the Indian Army on a whim but backs out when he finds a soldier's life to be difficult. When this creates conflict with his girlfriend, he rejoins to make her proud.",
