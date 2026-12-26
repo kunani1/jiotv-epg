@@ -537,56 +537,23 @@
     },
     {
       "serverDate": "2026-12-26",
-      "showName": "Top Stories",
-      "description": "The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.",
+      "showName": "Gravitas",
+      "description": "The host provides a concise overview and in-depth analysis of social, political and economic news stories from around the world.",
       "startDate": "2026-12-26T00:00:00",
       "endDate": "2026-12-26T00:30:00",
       "showTime": "00:00:00",
       "endTime": "00:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83b484b4db074c3d8cac9ceed31dbfdf.jpg"
-    },
-    {
-      "serverDate": "2026-12-26",
-      "showName": "Wion Live Broadcast from USA",
-      "description": "The host presents the latest news updates and developments pertaining to significant social, political and economic events from the USA, live.",
-      "startDate": "2026-12-26T00:30:00",
-      "endDate": "2026-12-26T01:00:00",
-      "showTime": "00:30:00",
-      "endTime": "01:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/705a4fde088cdcd35a890d3e6ddfc253.jpg"
-    },
-    {
-      "serverDate": "2026-12-26",
-      "showName": "Wion Pulse",
-      "description": "The host shares a detailed analysis of the latest news stories from various spheres including political and socio-economic issues from across the globe.",
-      "startDate": "2026-12-26T01:00:00",
-      "endDate": "2026-12-26T01:30:00",
-      "showTime": "01:00:00",
-      "endTime": "01:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4157044714c95d7754c6837de6e68389.jpg"
-    },
-    {
-      "serverDate": "2026-12-26",
-      "showName": "Gravitas",
-      "description": "The host provides a concise overview and in-depth analysis of social, political and economic news stories from around the world.",
-      "startDate": "2026-12-26T01:30:00",
-      "endDate": "2026-12-26T02:00:00",
-      "showTime": "01:30:00",
-      "endTime": "02:00:00",
-      "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c0a350da47977c6b183cd0ca05f3322f.jpg"
     },
     {
       "serverDate": "2026-12-26",
       "showName": "Gravitas",
       "description": "The host provides a concise overview and in-depth analysis of social, political and economic news stories from around the world.",
-      "startDate": "2026-12-26T02:00:00",
-      "endDate": "2026-12-26T02:30:00",
-      "showTime": "02:00:00",
-      "endTime": "02:30:00",
+      "startDate": "2026-12-26T00:30:00",
+      "endDate": "2026-12-26T01:00:00",
+      "showTime": "00:30:00",
+      "endTime": "01:00:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c0a350da47977c6b183cd0ca05f3322f.jpg"
     },
@@ -594,12 +561,45 @@
       "serverDate": "2026-12-26",
       "showName": "Top Stories",
       "description": "The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.",
+      "startDate": "2026-12-26T01:00:00",
+      "endDate": "2026-12-26T01:30:00",
+      "showTime": "01:00:00",
+      "endTime": "01:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83b484b4db074c3d8cac9ceed31dbfdf.jpg"
+    },
+    {
+      "serverDate": "2026-12-26",
+      "showName": "Wion Pulse",
+      "description": "The host shares a detailed analysis of the latest news stories from various spheres including political and socio-economic issues from across the globe.",
+      "startDate": "2026-12-26T01:30:00",
+      "endDate": "2026-12-26T02:00:00",
+      "showTime": "01:30:00",
+      "endTime": "02:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4157044714c95d7754c6837de6e68389.jpg"
+    },
+    {
+      "serverDate": "2026-12-26",
+      "showName": "Top Stories",
+      "description": "The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.",
+      "startDate": "2026-12-26T02:00:00",
+      "endDate": "2026-12-26T02:30:00",
+      "showTime": "02:00:00",
+      "endTime": "02:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83b484b4db074c3d8cac9ceed31dbfdf.jpg"
+    },
+    {
+      "serverDate": "2026-12-26",
+      "showName": "WION Dispatch",
+      "description": "The host presents the latest political, social, sports and economic updates and speaks about the recent developments from around the world.",
       "startDate": "2026-12-26T02:30:00",
       "endDate": "2026-12-26T03:00:00",
       "showTime": "02:30:00",
       "endTime": "03:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83b484b4db074c3d8cac9ceed31dbfdf.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9b9f49a28b381de4e175f211dda7ac3b.jpg"
     },
     {
       "serverDate": "2026-12-26",
@@ -614,25 +614,25 @@
     },
     {
       "serverDate": "2026-12-26",
-      "showName": "WION Dispatch",
-      "description": "The host presents the latest political, social, sports and economic updates and speaks about the recent developments from around the world.",
+      "showName": "Race To Power",
+      "description": "The host sheds light on the latest global news updates and developments pertaining to politics, economy and sociocultural affairs.",
       "startDate": "2026-12-26T03:30:00",
       "endDate": "2026-12-26T04:00:00",
       "showTime": "03:30:00",
       "endTime": "04:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9b9f49a28b381de4e175f211dda7ac3b.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/10e3733dff1982eb432de85e962fe2f5.jpg"
     },
     {
       "serverDate": "2026-12-26",
-      "showName": "Top Stories",
-      "description": "The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.",
+      "showName": "Wion Defence Pulse",
+      "description": "The presenter provides an in-depth evaluation of global political and economic affairs. Key social stories from around the world are also examined during the broadcast.",
       "startDate": "2026-12-26T04:00:00",
       "endDate": "2026-12-26T04:30:00",
       "showTime": "04:00:00",
       "endTime": "04:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83b484b4db074c3d8cac9ceed31dbfdf.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/af80fedc83fcfafc067707cf89b3779d.jpg"
     },
     {
       "serverDate": "2026-12-26",
@@ -658,14 +658,14 @@
     },
     {
       "serverDate": "2026-12-26",
-      "showName": "The West Asia Post",
-      "description": "The host presents an in-depth analysis of the latest updates about the political and socio-economic developments of West Asia.",
+      "showName": "Top Stories",
+      "description": "The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.",
       "startDate": "2026-12-26T05:30:00",
       "endDate": "2026-12-26T06:00:00",
       "showTime": "05:30:00",
       "endTime": "06:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/447d7dd8f2f65979c0a8e391be304a00.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83b484b4db074c3d8cac9ceed31dbfdf.jpg"
     },
     {
       "serverDate": "2026-12-26",
