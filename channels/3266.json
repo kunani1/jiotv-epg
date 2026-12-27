@@ -666,6 +666,105 @@
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e29717fd56ca8a99d6ac2fae7bd7e914.jpg"
+    },
+    {
+      "serverDate": "2027-01-02",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2027-01-02T00:00:00",
+      "endDate": "2027-01-02T02:30:00",
+      "showTime": "00:00:00",
+      "endTime": "02:30:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2027-01-02",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2027-01-02T02:30:00",
+      "endDate": "2027-01-02T05:00:00",
+      "showTime": "02:30:00",
+      "endTime": "05:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2027-01-02",
+      "showName": "Super Hit Songs",
+      "description": "A comprehensive compilation of the greatest super hit songs is played back to back in order to entertain and enthrall the audience.",
+      "startDate": "2027-01-02T05:00:00",
+      "endDate": "2027-01-02T06:00:00",
+      "showTime": "05:00:00",
+      "endTime": "06:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/949b34978adfe429474560a8fa713c6a.jpg"
+    },
+    {
+      "serverDate": "2027-01-02",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2027-01-02T06:00:00",
+      "endDate": "2027-01-02T09:00:00",
+      "showTime": "06:00:00",
+      "endTime": "09:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2027-01-02",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2027-01-02T09:00:00",
+      "endDate": "2027-01-02T12:00:00",
+      "showTime": "09:00:00",
+      "endTime": "12:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2027-01-02",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2027-01-02T12:00:00",
+      "endDate": "2027-01-02T15:00:00",
+      "showTime": "12:00:00",
+      "endTime": "15:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2027-01-02",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2027-01-02T15:00:00",
+      "endDate": "2027-01-02T18:00:00",
+      "showTime": "15:00:00",
+      "endTime": "18:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2027-01-02",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2027-01-02T18:00:00",
+      "endDate": "2027-01-02T21:00:00",
+      "showTime": "18:00:00",
+      "endTime": "21:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2027-01-02",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2027-01-02T21:00:00",
+      "endDate": "2027-01-02T23:59:59",
+      "showTime": "21:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     }
   ]
 }
