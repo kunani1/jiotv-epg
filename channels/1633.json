@@ -229,44 +229,55 @@
     },
     {
       "serverDate": "2026-12-27",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Dharmika Phala",
+      "description": "An astrologer offers live predictions and insights for each zodiac sign, based on planetary movements and their impact on people's lives.",
       "startDate": "2026-12-27T13:00:00",
-      "endDate": "2026-12-27T15:00:00",
+      "endDate": "2026-12-27T14:00:00",
       "showTime": "13:00:00",
-      "endTime": "15:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "endTime": "14:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4c87226da3e5b00ba568b8339fa3bdcd.jpg"
     },
     {
       "serverDate": "2026-12-27",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Bari Comedy",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-27T14:00:00",
+      "endDate": "2026-12-27T15:00:00",
+      "showTime": "14:00:00",
+      "endTime": "15:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d8f7fc56a75774eaa8165a94014e81c8.jpg"
+    },
+    {
+      "serverDate": "2026-12-27",
+      "showName": "Dharma Yuddha",
+      "description": "After discovering that his brother has been targeted by a notorious criminal, a customs officer sets out to seek revenge. But things take a turn when he uncovers a dark secret about his family.",
       "startDate": "2026-12-27T15:00:00",
       "endDate": "2026-12-27T18:00:00",
       "showTime": "15:00:00",
       "endTime": "18:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3f81782a4d4d5f0ec195662a1352ae0a.jpg"
     },
     {
       "serverDate": "2026-12-27",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Neenu Nakkare Halu Sakkare",
+      "description": "Subbu goes on a hunt for a suitable wife. During his quest, he experiences a series of hilarious misadventures before he manages to find the right woman for himself.",
       "startDate": "2026-12-27T18:00:00",
-      "endDate": "2026-12-27T21:00:00",
+      "endDate": "2026-12-27T21:30:00",
       "showTime": "18:00:00",
-      "endTime": "21:00:00",
+      "endTime": "21:30:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c1e9286c3aebd52ec378e9850a0cf966.jpg"
     },
     {
       "serverDate": "2026-12-27",
       "showName": "Movie",
       "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-27T21:00:00",
+      "startDate": "2026-12-27T21:30:00",
       "endDate": "2026-12-27T23:59:59",
-      "showTime": "21:00:00",
+      "showTime": "21:30:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"

@@ -845,58 +845,91 @@
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Yoga Based Programme",
+      "description": "Yoga experts showcase various postures and meditation methods, offering practical tools for managing everyday stress and improving wellbeing.",
       "startDate": "2027-01-02T06:00:00",
-      "endDate": "2027-01-02T10:00:00",
+      "endDate": "2027-01-02T06:30:00",
       "showTime": "06:00:00",
+      "endTime": "06:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/da965292be0bc199409f051da787a7e7.jpg"
+    },
+    {
+      "serverDate": "2027-01-02",
+      "showName": "Madhurimalu",
+      "description": "A chef shares some kitchen secrets, simple dessert recipes and demonstrates how to whip up mouthwatering treats in an easy-to-understand manner.",
+      "startDate": "2027-01-02T06:30:00",
+      "endDate": "2027-01-02T07:00:00",
+      "showTime": "06:30:00",
+      "endTime": "07:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7f28e329e24e76a857892055f5ce6811.jpg"
+    },
+    {
+      "serverDate": "2027-01-02",
+      "showName": "Maharaju",
+      "description": "A young man cares for his brothers and makes several sacrifices to give them a better future. However, their ungrateful behaviour towards him brings him several challenges in life.",
+      "startDate": "2027-01-02T07:00:00",
+      "endDate": "2027-01-02T10:00:00",
+      "showTime": "07:00:00",
       "endTime": "10:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/26d0b88c4411f5e9676484d3dc44f4ee.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Chenchu Lakshmi",
+      "description": "Disguised as Narasimha, Lord Vishnu ventures into the forests after defeating the demon Hiranyakashipu. However, his life takes a turn after he falls in love with the daughter of a tribal chieftain.",
       "startDate": "2027-01-02T10:00:00",
-      "endDate": "2027-01-02T14:00:00",
+      "endDate": "2027-01-02T13:00:00",
       "showTime": "10:00:00",
-      "endTime": "14:00:00",
+      "endTime": "13:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ddcc82eed5e67b1838b69d62fe8500aa.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2027-01-02T14:00:00",
-      "endDate": "2027-01-02T18:00:00",
-      "showTime": "14:00:00",
-      "endTime": "18:00:00",
+      "showName": "Subhamastu",
+      "description": "Brothers Anna Rao and Chinna Rao dote on each other. However, when both their daughters, Kasturi and Saroja, wish to marry their driver Premchand, they turn into enemies.",
+      "startDate": "2027-01-02T13:00:00",
+      "endDate": "2027-01-02T16:00:00",
+      "showTime": "13:00:00",
+      "endTime": "16:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/50167ab2a97a94160f134923a3c87ec1.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2027-01-02T18:00:00",
+      "showName": "Ghatothkachudu",
+      "description": "When a girl's relatives hatch a lethal plot to seize her wealth, a supernatural being becomes her unexpected saviour and shield.",
+      "startDate": "2027-01-02T16:00:00",
+      "endDate": "2027-01-02T19:00:00",
+      "showTime": "16:00:00",
+      "endTime": "19:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/99023709d85b71927e4fa15ee53b0315.jpg"
+    },
+    {
+      "serverDate": "2027-01-02",
+      "showName": "Ka",
+      "description": "Abducted under mysterious circumstances, an unknown inquisitor uses a hypnotising device to target a man with a proclivity for reading others' letters.",
+      "startDate": "2027-01-02T19:00:00",
       "endDate": "2027-01-02T22:00:00",
-      "showTime": "18:00:00",
+      "showTime": "19:00:00",
       "endTime": "22:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8cfb0cd997ffffa571b7eebae7802bed.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Kalavari Samsaram",
+      "description": "Kodandaramaiah, the patriarch of a family, apprises his elder son about their dire financial status before passing away. The latter struggles to pay off the debts while maintaining the family's name.",
       "startDate": "2027-01-02T22:00:00",
       "endDate": "2027-01-02T23:59:59",
       "showTime": "22:00:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/2e3525e4889515b7c08768e5e3864051.jpg"
     }
   ]
 }
