@@ -485,11 +485,22 @@
       "showName": "Mike Tyson Invitational '26",
       "description": "Mike Tyson presents live boxing featuring top American amateurs. Alexis Tangaro and Mandy Hernandez headline.",
       "startDate": "2026-12-28T10:56:00",
-      "endDate": "2026-12-28T11:28:00",
+      "endDate": "2026-12-28T11:17:00",
       "showTime": "10:56:00",
-      "endTime": "11:28:00",
+      "endTime": "11:17:00",
       "showCategory": "Sports non-event",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1e9c9620e22b1a62ed00e4ca36b3417b.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Queen of the Ring",
+      "description": "Coverage from the premier women's boxing series, showcasing elite professional fighters in high-stakes matchups. The series delivers action-packed bouts featuring rising phenoms and former world champions battling for dominance in the ring.",
+      "startDate": "2026-12-28T11:17:00",
+      "endDate": "2026-12-28T11:28:00",
+      "showTime": "11:17:00",
+      "endTime": "11:28:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e0ce5f8554f2c195bf51de18ea84d721.jpg"
     },
     {
       "serverDate": "2026-12-28",
@@ -1035,22 +1046,33 @@
       "showName": "Sportswomen",
       "description": "The host shares the latest news and developments in the world of women's sports and highlights the notable achievements and performances of top athletes.",
       "startDate": "2027-01-01T11:27:00",
-      "endDate": "2027-01-01T13:30:00",
+      "endDate": "2027-01-01T11:48:00",
       "showTime": "11:27:00",
-      "endTime": "13:30:00",
+      "endTime": "11:48:00",
       "showCategory": "Sports non-event",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f85a8eb55e1deead0009f9090089c756.jpg"
     },
     {
       "serverDate": "2027-01-01",
-      "showName": "Sports Programme",
-      "description": "Bringing the best in television.",
-      "startDate": "2027-01-01T13:30:00",
+      "showName": "BSWW Women's Euro Beach Soccer League",
+      "description": "BSWW Women's Euro Beach Soccer League",
+      "startDate": "2027-01-01T11:48:00",
+      "endDate": "2027-01-01T13:13:00",
+      "showTime": "11:48:00",
+      "endTime": "13:13:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5e97fd1920e74415e7b853002345c9cf.jpg"
+    },
+    {
+      "serverDate": "2027-01-01",
+      "showName": "Spanish Women's Primera División Soccer",
+      "description": "From Ciutat Esportiva Dani Jarque in San Adrián de Besós, Barcelona, Spain.",
+      "startDate": "2027-01-01T13:13:00",
       "endDate": "2027-01-01T16:30:00",
-      "showTime": "13:30:00",
+      "showTime": "13:13:00",
       "endTime": "16:30:00",
-      "showCategory": "Sports non-event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5836d249d74e4decdc0db3c591a04b24.jpg"
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ee4be080e3cb92d98976aa904c4956ac.jpg"
     },
     {
       "serverDate": "2027-01-01",

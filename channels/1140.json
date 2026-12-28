@@ -8,6 +8,94 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/Suvarna_Plus.png",
   "programs": [
     {
+      "serverDate": "2026-12-27",
+      "showName": "Aacharya",
+      "description": "When he arrives in the city to earn a living, Yadhunandhan is helped by Mayakka, a gangster, who also gives him a place to live. When she is killed by a rival gang, Yadhunandhan decides to avenge her.",
+      "startDate": "2026-12-27T00:00:00",
+      "endDate": "2026-12-27T03:00:00",
+      "showTime": "00:00:00",
+      "endTime": "03:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b374701f9951c9ee1d3a6ad46ee2da20.jpg"
+    },
+    {
+      "serverDate": "2026-12-27",
+      "showName": "Lakshmi",
+      "description": "Lakshminarayana, a CBI officer, is drawn into a dangerous conspiracy when his wife Priya vanishes after discovering hidden weapons, leading him on a mission that uncovers shocking truths.",
+      "startDate": "2026-12-27T03:00:00",
+      "endDate": "2026-12-27T06:00:00",
+      "showTime": "03:00:00",
+      "endTime": "06:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4bf156d93d37ddf0f1ba077117ee5c88.jpg"
+    },
+    {
+      "serverDate": "2026-12-27",
+      "showName": "Rakshasudu",
+      "description": "After getting appointed as an inspector, Arun undertakes a mission to track down a notorious serial killer who targets teen girls.",
+      "startDate": "2026-12-27T06:00:00",
+      "endDate": "2026-12-27T09:00:00",
+      "showTime": "06:00:00",
+      "endTime": "09:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/03330a1ae16e88783c919d8dc6f64d16.jpg"
+    },
+    {
+      "serverDate": "2026-12-27",
+      "showName": "Maharaja",
+      "description": "Rajashekhar has two sons, Surya and Kiran, but Surya is adopted. Surya is very hardworking and makes many sacrifices for the family, thereby inciting jealousy in his brother Kiran's heart.",
+      "startDate": "2026-12-27T09:00:00",
+      "endDate": "2026-12-27T12:00:00",
+      "showTime": "09:00:00",
+      "endTime": "12:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/be07ed8ab8d059b51ac83df950acc1de.jpg"
+    },
+    {
+      "serverDate": "2026-12-27",
+      "showName": "Yaare Koogadali",
+      "description": "Two friends escape from a mental asylum where they were wrongfully confined. Later, as one of them finds love, his dark past resurfaces and threatens their newfound peace.",
+      "startDate": "2026-12-27T12:00:00",
+      "endDate": "2026-12-27T15:00:00",
+      "showTime": "12:00:00",
+      "endTime": "15:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7c12120512e200fe4adf84fb3725c3a1.jpg"
+    },
+    {
+      "serverDate": "2026-12-27",
+      "showName": "Ee Bandhana",
+      "description": "An old couple sacrifices everything, so their children live a happy life. However, they are forced to separate and subjected to ill-treatment and disrespect in their children's homes.",
+      "startDate": "2026-12-27T15:00:00",
+      "endDate": "2026-12-27T18:00:00",
+      "showTime": "15:00:00",
+      "endTime": "18:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fc5c21e1fa073425b0b47ce251bd01ea.jpg"
+    },
+    {
+      "serverDate": "2026-12-27",
+      "showName": "Gaja",
+      "description": "A cat and mouse chase ensues between Gaja and a rival faction leader over a few startling events. Gaja tries to protect his friend, Krishna, and his lover, Shwetha, who are being targeted.",
+      "startDate": "2026-12-27T18:00:00",
+      "endDate": "2026-12-27T21:00:00",
+      "showTime": "18:00:00",
+      "endTime": "21:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4deec1d70c425371921a8b98bf92e8b7.jpg"
+    },
+    {
+      "serverDate": "2026-12-27",
+      "showName": "Porki",
+      "description": "A ruthless man who earns money by working as a hitman falls in love with Anjali, a simple woman. Since he is a criminal, Anjali hesitates to confess her feelings to him.",
+      "startDate": "2026-12-27T21:00:00",
+      "endDate": "2026-12-27T23:59:59",
+      "showTime": "21:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8ab6c1b89092a1817c47d0a8147c350d.jpg"
+    },
+    {
       "serverDate": "2026-12-28",
       "showName": "Vikram",
       "description": "A special agent investigates a murder committed by a masked group of serial killers. However, a tangled maze of clues soon leads him to the drug kingpin of Chennai.",
@@ -529,88 +617,99 @@
       "showName": "Parking",
       "description": "A parking spot frays the relationship between two neighbours of different generations and world views. Soon, the two men find themselves in an escalating battle to have the space all to themselves.",
       "startDate": "2027-01-03T00:00:00",
-      "endDate": "2027-01-03T03:00:00",
+      "endDate": "2027-01-03T01:00:00",
       "showTime": "00:00:00",
-      "endTime": "03:00:00",
+      "endTime": "01:00:00",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/51ec5e6cd1425d43af06d8632312d64a.jpg"
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Phoonk 2",
+      "description": "Rajiv moves to a new place with his family which is close to the woods as well as the beach. His kids get disturbed through bizarre encounters which also haunts the rest.",
+      "startDate": "2027-01-03T01:00:00",
+      "endDate": "2027-01-03T03:00:00",
+      "showTime": "01:00:00",
+      "endTime": "03:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/409d9002ce0ebf48a8a18836276c0329.jpg"
+    },
+    {
+      "serverDate": "2027-01-03",
+      "showName": "Thamate",
+      "description": "Emotional relationships and life-changing decisions test the strength, courage and determination of individuals facing difficult circumstances and unexpected personal challenges.",
       "startDate": "2027-01-03T03:00:00",
       "endDate": "2027-01-03T06:00:00",
       "showTime": "03:00:00",
       "endTime": "06:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1b31d6f180dc095286192519f0749ac9.jpg"
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Parking",
+      "description": "A parking spot frays the relationship between two neighbours of different generations and world views. Soon, the two men find themselves in an escalating battle to have the space all to themselves.",
       "startDate": "2027-01-03T06:00:00",
       "endDate": "2027-01-03T09:00:00",
       "showTime": "06:00:00",
       "endTime": "09:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/51ec5e6cd1425d43af06d8632312d64a.jpg"
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Aaptharakshaka",
+      "description": "After Saraswathi brings home the ancient painting of Nagavalli, strange things start occurring in the house. The only person with a solution is Acharya Ramachandra, who is an experienced astrologer.",
       "startDate": "2027-01-03T09:00:00",
       "endDate": "2027-01-03T12:00:00",
       "showTime": "09:00:00",
       "endTime": "12:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e63c8caf187bad7acd9c0ccd9fd87bb6.jpg"
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Abhi",
+      "description": "Abhi, a college student in Bangalore, meets Bhanu who stays as a tenant in his house. Despite their differences, they fall in love, which soon sparks trouble in their lives.",
       "startDate": "2027-01-03T12:00:00",
       "endDate": "2027-01-03T15:00:00",
       "showTime": "12:00:00",
       "endTime": "15:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e3b0a53f6e311805e7272502225eba58.jpg"
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "777 Charlie",
+      "description": "Dharma, a broken man drowning in despair, finds his world transformed when he rescues Charlie, an abused pup. Later, they embark on a journey of hope and redemption.",
       "startDate": "2027-01-03T15:00:00",
       "endDate": "2027-01-03T18:00:00",
       "showTime": "15:00:00",
       "endTime": "18:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c6be66a644780829e2da3f9f6fc6374b.jpg"
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
+      "showName": "Yajamana",
+      "description": "Devi Shetty, a cruel gangster, is out to plunder a village's oil resources and ruin its inhabitants' livelihood. However, the son-in-law of the village head, Krishna, stands in his way.",
       "startDate": "2027-01-03T18:00:00",
-      "endDate": "2027-01-03T21:00:00",
+      "endDate": "2027-01-03T21:30:00",
       "showTime": "18:00:00",
-      "endTime": "21:00:00",
+      "endTime": "21:30:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a5169361f1e3551613716b06bae05c8b.jpg"
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2027-01-03T21:00:00",
+      "showName": "GST",
+      "description": "After the death of his mother, Lucky encounters a group of friendly ghosts. When he learns that the ghosts died due to financial crisis, he agrees to help them find peace by robbing a bank with them.",
+      "startDate": "2027-01-03T21:30:00",
       "endDate": "2027-01-03T23:59:59",
-      "showTime": "21:00:00",
+      "showTime": "21:30:00",
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3fc31f958502e7f91d1631e22d656e17.jpg"
     }
   ]
 }
