@@ -8,160 +8,6 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/Alankar_TV.png",
   "programs": [
     {
-      "serverDate": "2026-12-27",
-      "showName": "Ethu Ante Kalijuga Sesha",
-      "description": "Ethu Ante Kalijuga Sesha",
-      "startDate": "2026-12-27T00:00:00",
-      "endDate": "2026-12-27T01:00:00",
-      "showTime": "00:00:00",
-      "endTime": "01:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/79b2aa5f44e9e9ac9b4f072ebdeeaf85.jpg"
-    },
-    {
-      "serverDate": "2026-12-27",
-      "showName": "Baya Tu Marija",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-27T01:00:00",
-      "endDate": "2026-12-27T05:00:00",
-      "showTime": "01:00:00",
-      "endTime": "05:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4073189ee9cdfba4f53619ed2a7919ee.jpg"
-    },
-    {
-      "serverDate": "2026-12-27",
-      "showName": "Stars Choice",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-27T05:00:00",
-      "endDate": "2026-12-27T06:00:00",
-      "showTime": "05:00:00",
-      "endTime": "06:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4c1d74eeca38a81f116dd16d25f49f67.jpg"
-    },
-    {
-      "serverDate": "2026-12-27",
-      "showName": "Jatra Comedy Tadka",
-      "description": "The host interviews guests and presents stand-up comedy routines and satirical skits. The show also features comedy scenes from popular movies.",
-      "startDate": "2026-12-27T06:00:00",
-      "endDate": "2026-12-27T06:30:00",
-      "showTime": "06:00:00",
-      "endTime": "06:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/410e99862aceb1fefdd0a70df9807ae7.jpg"
-    },
-    {
-      "serverDate": "2026-12-27",
-      "showName": "Tele Shopping",
-      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
-      "startDate": "2026-12-27T06:30:00",
-      "endDate": "2026-12-27T07:00:00",
-      "showTime": "06:30:00",
-      "endTime": "07:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
-    },
-    {
-      "serverDate": "2026-12-27",
-      "showName": "Alankar Hits",
-      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
-      "startDate": "2026-12-27T07:00:00",
-      "endDate": "2026-12-27T07:30:00",
-      "showTime": "07:00:00",
-      "endTime": "07:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
-    },
-    {
-      "serverDate": "2026-12-27",
-      "showName": "Alankar Hits",
-      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
-      "startDate": "2026-12-27T07:30:00",
-      "endDate": "2026-12-27T08:00:00",
-      "showTime": "07:30:00",
-      "endTime": "08:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
-    },
-    {
-      "serverDate": "2026-12-27",
-      "showName": "Jaga Hatare Pagha",
-      "description": "A kind and compassionate man has a habit of helping others at the cost of his own happiness. He decides to provide his aid to those who have no interest in helping themselves.",
-      "startDate": "2026-12-27T08:00:00",
-      "endDate": "2026-12-27T11:00:00",
-      "showTime": "08:00:00",
-      "endTime": "11:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f54336a770fd601261320f5da08bece7.jpg"
-    },
-    {
-      "serverDate": "2026-12-27",
-      "showName": "Mahakali",
-      "description": "Mahakali",
-      "startDate": "2026-12-27T11:00:00",
-      "endDate": "2026-12-27T14:00:00",
-      "showTime": "11:00:00",
-      "endTime": "14:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/df8306820d7db574c01c784629aa0fc2.jpg"
-    },
-    {
-      "serverDate": "2026-12-27",
-      "showName": "Prema Ra Chaki Suna",
-      "description": "Prema Ra Chaki Suna",
-      "startDate": "2026-12-27T14:00:00",
-      "endDate": "2026-12-27T16:50:00",
-      "showTime": "14:00:00",
-      "endTime": "16:50:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/eb1d1679826a8cb325c2465fac807f43.jpg"
-    },
-    {
-      "serverDate": "2026-12-27",
-      "showName": "Tele Shopping",
-      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
-      "startDate": "2026-12-27T16:50:00",
-      "endDate": "2026-12-27T17:00:00",
-      "showTime": "16:50:00",
-      "endTime": "17:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
-    },
-    {
-      "serverDate": "2026-12-27",
-      "showName": "Swayambar",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2026-12-27T17:00:00",
-      "endDate": "2026-12-27T19:50:00",
-      "showTime": "17:00:00",
-      "endTime": "19:50:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3004fcd041b07c696b1dd425fa87164f.jpg"
-    },
-    {
-      "serverDate": "2026-12-27",
-      "showName": "Tele Shopping",
-      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
-      "startDate": "2026-12-27T19:50:00",
-      "endDate": "2026-12-27T20:00:00",
-      "showTime": "19:50:00",
-      "endTime": "20:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
-    },
-    {
-      "serverDate": "2026-12-27",
-      "showName": "Sita Chorihela Pancha Batire",
-      "description": "Sita Chorihela Pancha Batire",
-      "startDate": "2026-12-27T20:00:00",
-      "endDate": "2026-12-27T23:59:59",
-      "showTime": "20:00:00",
-      "endTime": "23:59:59",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7816c3b0501bfe03e2a605b5c869552a.jpg"
-    },
-    {
       "serverDate": "2026-12-28",
       "showName": "Sita Chorihela Pancha Batire",
       "description": "Sita Chorihela Pancha Batire",
@@ -219,68 +65,79 @@
     {
       "serverDate": "2026-12-28",
       "showName": "Alankar Hits",
-      "description": "A comprehensive compilation of some of the most popular songs recorded by renowned musicians and artists, played back to back.",
+      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
       "startDate": "2026-12-28T07:00:00",
-      "endDate": "2026-12-28T08:00:00",
+      "endDate": "2026-12-28T07:30:00",
       "showTime": "07:00:00",
-      "endTime": "08:00:00",
+      "endTime": "07:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0d77a3dfe6cec5c8273170c01a3cc3f2.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
     },
     {
       "serverDate": "2026-12-28",
-      "showName": "MORNING SHOW",
-      "description": "The host interacts with a renowned singer about his personal and professional life and requests him to sing some of his popular compositions.",
+      "showName": "Alankar Hits",
+      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
+      "startDate": "2026-12-28T07:30:00",
+      "endDate": "2026-12-28T08:00:00",
+      "showTime": "07:30:00",
+      "endTime": "08:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Om Namaha Shivaya",
+      "description": "Bringing the best in cinema.",
       "startDate": "2026-12-28T08:00:00",
       "endDate": "2026-12-28T11:00:00",
       "showTime": "08:00:00",
       "endTime": "11:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/74a98ad320f6580c64d0d9e97c6f6f2e.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/73be2350e9d1dc024efe386d56ee74f7.jpg"
     },
     {
       "serverDate": "2026-12-28",
-      "showName": "ALANKAR NOON SHOW",
-      "description": "Bringing the best in television.",
+      "showName": "Mantra Muugdha",
+      "description": "The curiosity of three friends leads to terror when they awaken a malevolent spirit within the walls of an abandoned palace.",
       "startDate": "2026-12-28T11:00:00",
-      "endDate": "2026-12-28T13:50:00",
+      "endDate": "2026-12-28T14:00:00",
       "showTime": "11:00:00",
-      "endTime": "13:50:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4e41ff8e892c125cc13ca5b2ba6b4536.jpg"
+      "endTime": "14:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/84c48f1bf065683de5ae79b92a7244ec.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Keun Dunia Ru Asila Bandhu",
+      "description": "An extraterrestrial being invades and lands on the planet Earth and brings change to the lives of all the people around him.",
+      "startDate": "2026-12-28T14:00:00",
+      "endDate": "2026-12-28T16:50:00",
+      "showTime": "14:00:00",
+      "endTime": "16:50:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b2a4ba758fa034ab3459b2c026bb80e1.jpg"
     },
     {
       "serverDate": "2026-12-28",
       "showName": "Tele Shopping",
       "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
-      "startDate": "2026-12-28T13:50:00",
-      "endDate": "2026-12-28T14:00:00",
-      "showTime": "13:50:00",
-      "endTime": "14:00:00",
+      "startDate": "2026-12-28T16:50:00",
+      "endDate": "2026-12-28T17:00:00",
+      "showTime": "16:50:00",
+      "endTime": "17:00:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
     },
     {
       "serverDate": "2026-12-28",
-      "showName": "ALANKAR MATINEE SHOW",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-28T14:00:00",
-      "endDate": "2026-12-28T17:00:00",
-      "showTime": "14:00:00",
-      "endTime": "17:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/551f0b391795f456fbf3028fdad7d78e.jpg"
-    },
-    {
-      "serverDate": "2026-12-28",
-      "showName": "ALANKAR EVENING SHOW",
-      "description": "Bringing the best in television.",
+      "showName": "Maa Petaru Mu Jagata Jita",
+      "description": "An evil man resorts to black magic to harm a pregnant woman. However, the situation drastically shifts when his ruthless tactics cease to work in his favour.",
       "startDate": "2026-12-28T17:00:00",
       "endDate": "2026-12-28T19:50:00",
       "showTime": "17:00:00",
       "endTime": "19:50:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/602efcbd249795d9cf0338ae212e3ac5.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d2ff7a5061324c806437d38a476227fa.jpg"
     },
     {
       "serverDate": "2026-12-28",
@@ -295,47 +152,47 @@
     },
     {
       "serverDate": "2026-12-28",
-      "showName": "JATRA JATRA",
-      "description": "Bringing the best in television.",
+      "showName": "Manisha Samayara Dasa",
+      "description": "Manisha Samayara Dasa",
       "startDate": "2026-12-28T20:00:00",
       "endDate": "2026-12-28T23:59:59",
       "showTime": "20:00:00",
       "endTime": "23:59:59",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/472c1b61588bb3c3bd4f9becc52282f0.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a2012887997009b2cddc65de14e76349.jpg"
     },
     {
       "serverDate": "2026-12-29",
-      "showName": "JATRA JATRA",
-      "description": "Bringing the best in television.",
+      "showName": "Manisha Samayara Dasa",
+      "description": "Manisha Samayara Dasa",
       "startDate": "2026-12-29T00:00:00",
       "endDate": "2026-12-29T01:00:00",
       "showTime": "00:00:00",
       "endTime": "01:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/472c1b61588bb3c3bd4f9becc52282f0.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a2012887997009b2cddc65de14e76349.jpg"
     },
     {
       "serverDate": "2026-12-29",
-      "showName": "MID NIGHT JATRA",
-      "description": "Talented theatre artists perform interesting and thought-provoking skits and engage in dance performances to keep the audience entertained at midnight.",
+      "showName": "He Iswara Kandiba Asha",
+      "description": "Bringing the best in television.",
       "startDate": "2026-12-29T01:00:00",
       "endDate": "2026-12-29T05:00:00",
       "showTime": "01:00:00",
       "endTime": "05:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1ae0256df7aa7376dce6fbcec7100089.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6606f3aa64b76fa32d1fc9357fcea9d5.jpg"
     },
     {
       "serverDate": "2026-12-29",
-      "showName": "Non Stop Masti",
+      "showName": "Stars Choice",
       "description": "Bringing the best in television.",
       "startDate": "2026-12-29T05:00:00",
       "endDate": "2026-12-29T06:00:00",
       "showTime": "05:00:00",
       "endTime": "06:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/895469cf565a3908d0e3298b3c1c477f.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4c1d74eeca38a81f116dd16d25f49f67.jpg"
     },
     {
       "serverDate": "2026-12-29",
@@ -362,68 +219,79 @@
     {
       "serverDate": "2026-12-29",
       "showName": "Alankar Hits",
-      "description": "A comprehensive compilation of some of the most popular songs recorded by renowned musicians and artists, played back to back.",
+      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
       "startDate": "2026-12-29T07:00:00",
-      "endDate": "2026-12-29T08:00:00",
+      "endDate": "2026-12-29T07:30:00",
       "showTime": "07:00:00",
-      "endTime": "08:00:00",
+      "endTime": "07:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0d77a3dfe6cec5c8273170c01a3cc3f2.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
     },
     {
       "serverDate": "2026-12-29",
-      "showName": "MORNING SHOW",
-      "description": "The host interacts with a renowned singer about his personal and professional life and requests him to sing some of his popular compositions.",
+      "showName": "Alankar Hits",
+      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
+      "startDate": "2026-12-29T07:30:00",
+      "endDate": "2026-12-29T08:00:00",
+      "showTime": "07:30:00",
+      "endTime": "08:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
+    },
+    {
+      "serverDate": "2026-12-29",
+      "showName": "Dil Tate Deichi",
+      "description": "Dil Tate Deichi",
       "startDate": "2026-12-29T08:00:00",
       "endDate": "2026-12-29T11:00:00",
       "showTime": "08:00:00",
       "endTime": "11:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/74a98ad320f6580c64d0d9e97c6f6f2e.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5b37092ebc82e15f01e76a02439dfdef.jpg"
     },
     {
       "serverDate": "2026-12-29",
-      "showName": "ALANKAR NOON SHOW",
-      "description": "Bringing the best in television.",
+      "showName": "Pade Akasha",
+      "description": "An IAS qualifier loses her position because of a disability but remains undeterred, emerging as a strong social activist and motivating numerous individuals with her perseverance.",
       "startDate": "2026-12-29T11:00:00",
-      "endDate": "2026-12-29T13:50:00",
-      "showTime": "11:00:00",
-      "endTime": "13:50:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4e41ff8e892c125cc13ca5b2ba6b4536.jpg"
-    },
-    {
-      "serverDate": "2026-12-29",
-      "showName": "Tele Shopping",
-      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
-      "startDate": "2026-12-29T13:50:00",
       "endDate": "2026-12-29T14:00:00",
-      "showTime": "13:50:00",
+      "showTime": "11:00:00",
       "endTime": "14:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/de7ba295869ed3db694444a30f123435.jpg"
     },
     {
       "serverDate": "2026-12-29",
       "showName": "ALANKAR MATINEE SHOW",
       "description": "Bringing the best in television.",
       "startDate": "2026-12-29T14:00:00",
-      "endDate": "2026-12-29T17:00:00",
+      "endDate": "2026-12-29T16:50:00",
       "showTime": "14:00:00",
-      "endTime": "17:00:00",
+      "endTime": "16:50:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/551f0b391795f456fbf3028fdad7d78e.jpg"
     },
     {
       "serverDate": "2026-12-29",
-      "showName": "ALANKAR EVENING SHOW",
-      "description": "Bringing the best in television.",
+      "showName": "Tele Shopping",
+      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
+      "startDate": "2026-12-29T16:50:00",
+      "endDate": "2026-12-29T17:00:00",
+      "showTime": "16:50:00",
+      "endTime": "17:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
+    },
+    {
+      "serverDate": "2026-12-29",
+      "showName": "Lagaam",
+      "description": "A migrant worker ekes out a living in a state different from his own. However, when a lockdown is imposed, he faces a hard and punishing journey to his native village.",
       "startDate": "2026-12-29T17:00:00",
       "endDate": "2026-12-29T19:50:00",
       "showTime": "17:00:00",
       "endTime": "19:50:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/602efcbd249795d9cf0338ae212e3ac5.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/05094b192782b90de09e6333de1626e5.jpg"
     },
     {
       "serverDate": "2026-12-29",
@@ -438,47 +306,47 @@
     },
     {
       "serverDate": "2026-12-29",
-      "showName": "JATRA JATRA",
-      "description": "Bringing the best in television.",
+      "showName": "Jane Chasa Puara Prema Kahani",
+      "description": "Jane Chasa Puara Prema Kahani",
       "startDate": "2026-12-29T20:00:00",
       "endDate": "2026-12-29T23:59:59",
       "showTime": "20:00:00",
       "endTime": "23:59:59",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/472c1b61588bb3c3bd4f9becc52282f0.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a93b7a12aa11927460346dcfc9c39b70.jpg"
     },
     {
       "serverDate": "2026-12-30",
-      "showName": "JATRA JATRA",
-      "description": "Bringing the best in television.",
+      "showName": "Jane Chasa Puara Prema Kahani",
+      "description": "Jane Chasa Puara Prema Kahani",
       "startDate": "2026-12-30T00:00:00",
       "endDate": "2026-12-30T01:00:00",
       "showTime": "00:00:00",
       "endTime": "01:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/472c1b61588bb3c3bd4f9becc52282f0.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a93b7a12aa11927460346dcfc9c39b70.jpg"
     },
     {
       "serverDate": "2026-12-30",
-      "showName": "MID NIGHT JATRA",
-      "description": "Talented theatre artists perform interesting and thought-provoking skits and engage in dance performances to keep the audience entertained at midnight.",
+      "showName": "Sneha Kangala",
+      "description": "Bringing the best in television.",
       "startDate": "2026-12-30T01:00:00",
       "endDate": "2026-12-30T05:00:00",
       "showTime": "01:00:00",
       "endTime": "05:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1ae0256df7aa7376dce6fbcec7100089.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/5026198ecff7ecfe5c3c4f7a0cc6da90.jpg"
     },
     {
       "serverDate": "2026-12-30",
-      "showName": "Non Stop Masti",
+      "showName": "Stars Choice",
       "description": "Bringing the best in television.",
       "startDate": "2026-12-30T05:00:00",
       "endDate": "2026-12-30T06:00:00",
       "showTime": "05:00:00",
       "endTime": "06:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/895469cf565a3908d0e3298b3c1c477f.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4c1d74eeca38a81f116dd16d25f49f67.jpg"
     },
     {
       "serverDate": "2026-12-30",
@@ -505,68 +373,79 @@
     {
       "serverDate": "2026-12-30",
       "showName": "Alankar Hits",
-      "description": "A comprehensive compilation of some of the most popular songs recorded by renowned musicians and artists, played back to back.",
+      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
       "startDate": "2026-12-30T07:00:00",
-      "endDate": "2026-12-30T08:00:00",
+      "endDate": "2026-12-30T07:30:00",
       "showTime": "07:00:00",
-      "endTime": "08:00:00",
+      "endTime": "07:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/0d77a3dfe6cec5c8273170c01a3cc3f2.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
     },
     {
       "serverDate": "2026-12-30",
-      "showName": "MORNING SHOW",
-      "description": "The host interacts with a renowned singer about his personal and professional life and requests him to sing some of his popular compositions.",
+      "showName": "Alankar Hits",
+      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
+      "startDate": "2026-12-30T07:30:00",
+      "endDate": "2026-12-30T08:00:00",
+      "showTime": "07:30:00",
+      "endTime": "08:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "E Mana Khoje Mana Tiye",
+      "description": "Bringing the best in cinema.",
       "startDate": "2026-12-30T08:00:00",
       "endDate": "2026-12-30T11:00:00",
       "showTime": "08:00:00",
       "endTime": "11:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/74a98ad320f6580c64d0d9e97c6f6f2e.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fe4f47838827f5b633dc48ff153b9395.jpg"
     },
     {
       "serverDate": "2026-12-30",
-      "showName": "ALANKAR NOON SHOW",
-      "description": "Bringing the best in television.",
+      "showName": "Bindusagar",
+      "description": "A young woman searching for her ancestry and a grieving father meet in Bhubaneswar. Together, they navigate their personal struggles while exploring the historic city in India.",
       "startDate": "2026-12-30T11:00:00",
-      "endDate": "2026-12-30T13:50:00",
+      "endDate": "2026-12-30T14:00:00",
       "showTime": "11:00:00",
-      "endTime": "13:50:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4e41ff8e892c125cc13ca5b2ba6b4536.jpg"
+      "endTime": "14:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/856b9d34ec0bd84a50d650dc04df4cdb.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Apekhya",
+      "description": "A young man goes against his father and pursues his ambition of becoming a superhero. Meanwhile, a girl with the same ambition faces the ravages of the film world.",
+      "startDate": "2026-12-30T14:00:00",
+      "endDate": "2026-12-30T16:50:00",
+      "showTime": "14:00:00",
+      "endTime": "16:50:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/a6cb1914b42160ebb4c7050fb10eefd1.jpg"
     },
     {
       "serverDate": "2026-12-30",
       "showName": "Tele Shopping",
       "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
-      "startDate": "2026-12-30T13:50:00",
-      "endDate": "2026-12-30T14:00:00",
-      "showTime": "13:50:00",
-      "endTime": "14:00:00",
+      "startDate": "2026-12-30T16:50:00",
+      "endDate": "2026-12-30T17:00:00",
+      "showTime": "16:50:00",
+      "endTime": "17:00:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
     },
     {
       "serverDate": "2026-12-30",
-      "showName": "ALANKAR MATINEE SHOW",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-30T14:00:00",
-      "endDate": "2026-12-30T17:00:00",
-      "showTime": "14:00:00",
-      "endTime": "17:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/551f0b391795f456fbf3028fdad7d78e.jpg"
-    },
-    {
-      "serverDate": "2026-12-30",
-      "showName": "ALANKAR EVENING SHOW",
-      "description": "Bringing the best in television.",
+      "showName": "Jhiata Badaligala",
+      "description": "Bringing the best in cinema.",
       "startDate": "2026-12-30T17:00:00",
       "endDate": "2026-12-30T19:50:00",
       "showTime": "17:00:00",
       "endTime": "19:50:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/602efcbd249795d9cf0338ae212e3ac5.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/faa23f0e3362e3d8135dc432bdc2c494.jpg"
     },
     {
       "serverDate": "2026-12-30",
@@ -581,113 +460,146 @@
     },
     {
       "serverDate": "2026-12-30",
-      "showName": "JATRA JATRA",
-      "description": "Bringing the best in television.",
+      "showName": "Amabasya Ra Atithi - Natya Samrat Prithviraj",
+      "description": "Talented artists take on the centre stage to deliver performances of intense drama alongside elegant dances and melodious songs.",
       "startDate": "2026-12-30T20:00:00",
       "endDate": "2026-12-30T23:59:59",
       "showTime": "20:00:00",
       "endTime": "23:59:59",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/472c1b61588bb3c3bd4f9becc52282f0.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/36425ae2686792999e536f41b038234c.jpg"
     },
     {
       "serverDate": "2026-12-31",
-      "showName": "JATRA JATRA",
-      "description": "Bringing the best in television.",
+      "showName": "Amabasya Ra Atithi - Natya Samrat Prithviraj",
+      "description": "Talented artists take on the centre stage to deliver performances of intense drama alongside elegant dances and melodious songs.",
       "startDate": "2026-12-31T00:00:00",
       "endDate": "2026-12-31T01:00:00",
       "showTime": "00:00:00",
       "endTime": "01:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/472c1b61588bb3c3bd4f9becc52282f0.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/36425ae2686792999e536f41b038234c.jpg"
     },
     {
       "serverDate": "2026-12-31",
-      "showName": "MID NIGHT JATRA",
-      "description": "Talented theatre artists perform interesting and thought-provoking skits and engage in dance performances to keep the audience entertained at midnight.",
+      "showName": "Kia Janithila Emiti Heba",
+      "description": "Bringing the best in television.",
       "startDate": "2026-12-31T01:00:00",
-      "endDate": "2026-12-31T04:00:00",
+      "endDate": "2026-12-31T05:00:00",
       "showTime": "01:00:00",
-      "endTime": "04:00:00",
+      "endTime": "05:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1ae0256df7aa7376dce6fbcec7100089.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b1b3a96de864c8b9e302111fb06e932d.jpg"
     },
     {
       "serverDate": "2026-12-31",
-      "showName": "Laxmi puran",
-      "description": "Devotees honour the Goddess Mahalaxmi through rituals and recitations of the Laxmi Purana, celebrating Manabasa Gurubara.",
-      "startDate": "2026-12-31T04:00:00",
+      "showName": "Stars Choice",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-31T05:00:00",
       "endDate": "2026-12-31T06:00:00",
-      "showTime": "04:00:00",
+      "showTime": "05:00:00",
       "endTime": "06:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/992d1c3151bafb780a4d5eaa433550e6.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4c1d74eeca38a81f116dd16d25f49f67.jpg"
     },
     {
       "serverDate": "2026-12-31",
-      "showName": "Laxmi puran",
-      "description": "Devotees honour the Goddess Mahalaxmi through rituals and recitations of the Laxmi Purana, celebrating Manabasa Gurubara.",
+      "showName": "Jatra Comedy Tadka",
+      "description": "The host interviews guests and presents stand-up comedy routines and satirical skits. The show also features comedy scenes from popular movies.",
       "startDate": "2026-12-31T06:00:00",
-      "endDate": "2026-12-31T08:00:00",
+      "endDate": "2026-12-31T06:30:00",
       "showTime": "06:00:00",
-      "endTime": "08:00:00",
+      "endTime": "06:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/992d1c3151bafb780a4d5eaa433550e6.jpg"
-    },
-    {
-      "serverDate": "2026-12-31",
-      "showName": "MORNING SHOW",
-      "description": "The host interacts with a renowned singer about his personal and professional life and requests him to sing some of his popular compositions.",
-      "startDate": "2026-12-31T08:00:00",
-      "endDate": "2026-12-31T11:00:00",
-      "showTime": "08:00:00",
-      "endTime": "11:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/74a98ad320f6580c64d0d9e97c6f6f2e.jpg"
-    },
-    {
-      "serverDate": "2026-12-31",
-      "showName": "ALANKAR NOON SHOW",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-31T11:00:00",
-      "endDate": "2026-12-31T13:50:00",
-      "showTime": "11:00:00",
-      "endTime": "13:50:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4e41ff8e892c125cc13ca5b2ba6b4536.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/410e99862aceb1fefdd0a70df9807ae7.jpg"
     },
     {
       "serverDate": "2026-12-31",
       "showName": "Tele Shopping",
       "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
-      "startDate": "2026-12-31T13:50:00",
-      "endDate": "2026-12-31T14:00:00",
-      "showTime": "13:50:00",
-      "endTime": "14:00:00",
+      "startDate": "2026-12-31T06:30:00",
+      "endDate": "2026-12-31T07:00:00",
+      "showTime": "06:30:00",
+      "endTime": "07:00:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
     },
     {
       "serverDate": "2026-12-31",
-      "showName": "ALANKAR MATINEE SHOW",
-      "description": "Bringing the best in television.",
-      "startDate": "2026-12-31T14:00:00",
-      "endDate": "2026-12-31T17:00:00",
-      "showTime": "14:00:00",
-      "endTime": "17:00:00",
+      "showName": "Alankar Hits",
+      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
+      "startDate": "2026-12-31T07:00:00",
+      "endDate": "2026-12-31T07:30:00",
+      "showTime": "07:00:00",
+      "endTime": "07:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/551f0b391795f456fbf3028fdad7d78e.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
     },
     {
       "serverDate": "2026-12-31",
-      "showName": "Laxmi puran",
-      "description": "Devotees honour the Goddess Mahalaxmi through rituals and recitations of the Laxmi Purana, celebrating Manabasa Gurubara.",
+      "showName": "Alankar Hits",
+      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
+      "startDate": "2026-12-31T07:30:00",
+      "endDate": "2026-12-31T08:00:00",
+      "showTime": "07:30:00",
+      "endTime": "08:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
+    },
+    {
+      "serverDate": "2026-12-31",
+      "showName": "Aeithi Sworga Aeithi Narka",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-31T08:00:00",
+      "endDate": "2026-12-31T11:00:00",
+      "showTime": "08:00:00",
+      "endTime": "11:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bea58e3e26dc63bdb41cdc9b1d13be1f.jpg"
+    },
+    {
+      "serverDate": "2026-12-31",
+      "showName": "To Binu Anya Gati Nahi 2",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-31T11:00:00",
+      "endDate": "2026-12-31T14:00:00",
+      "showTime": "11:00:00",
+      "endTime": "14:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-31",
+      "showName": "Chumki My Darling",
+      "description": "Bhabani Babu, a bitter old man, antagonizes his family and belittles them at every turn. Later, he receives a chance at redemption when he magically turns into a young man.",
+      "startDate": "2026-12-31T14:00:00",
+      "endDate": "2026-12-31T16:50:00",
+      "showTime": "14:00:00",
+      "endTime": "16:50:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/06fa35f237f8ad90f3cf2d09bc93980c.jpg"
+    },
+    {
+      "serverDate": "2026-12-31",
+      "showName": "Tele Shopping",
+      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
+      "startDate": "2026-12-31T16:50:00",
+      "endDate": "2026-12-31T17:00:00",
+      "showTime": "16:50:00",
+      "endTime": "17:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
+    },
+    {
+      "serverDate": "2026-12-31",
+      "showName": "Namaste Kamala Maa Go",
+      "description": "Bringing the best in cinema.",
       "startDate": "2026-12-31T17:00:00",
       "endDate": "2026-12-31T19:50:00",
       "showTime": "17:00:00",
       "endTime": "19:50:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/992d1c3151bafb780a4d5eaa433550e6.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/842094d1f39fcc16fbe7caaa20750c32.jpg"
     },
     {
       "serverDate": "2026-12-31",
@@ -702,58 +614,58 @@
     },
     {
       "serverDate": "2026-12-31",
-      "showName": "JATRA JATRA",
-      "description": "Bringing the best in television.",
+      "showName": "Debadasi Jiba Nata Mandapa",
+      "description": "Debadasi Jiba Nata Mandapa",
       "startDate": "2026-12-31T20:00:00",
       "endDate": "2026-12-31T23:59:59",
       "showTime": "20:00:00",
       "endTime": "23:59:59",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/472c1b61588bb3c3bd4f9becc52282f0.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f9b7ae553060abf4a9caf06c52d45ee9.jpg"
     },
     {
       "serverDate": "2027-01-01",
-      "showName": "JATRA JATRA",
-      "description": "Bringing the best in television.",
+      "showName": "Debadasi Jiba Nata Mandapa",
+      "description": "Debadasi Jiba Nata Mandapa",
       "startDate": "2027-01-01T00:00:00",
       "endDate": "2027-01-01T01:00:00",
       "showTime": "00:00:00",
       "endTime": "01:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/472c1b61588bb3c3bd4f9becc52282f0.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f9b7ae553060abf4a9caf06c52d45ee9.jpg"
     },
     {
       "serverDate": "2027-01-01",
-      "showName": "MID NIGHT JATRA",
-      "description": "Talented theatre artists perform interesting and thought-provoking skits and engage in dance performances to keep the audience entertained at midnight.",
+      "showName": "Saitaan",
+      "description": "Saitaan",
       "startDate": "2027-01-01T01:00:00",
       "endDate": "2027-01-01T05:00:00",
       "showTime": "01:00:00",
       "endTime": "05:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1ae0256df7aa7376dce6fbcec7100089.jpg"
+      "showCategory": "Short Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/630e22c01d4a2c3ae75a42858ddfbaf9.jpg"
     },
     {
       "serverDate": "2027-01-01",
-      "showName": "Kichikathakichi Geeta",
+      "showName": "Stars Choice",
       "description": "Bringing the best in television.",
       "startDate": "2027-01-01T05:00:00",
       "endDate": "2027-01-01T06:00:00",
       "showTime": "05:00:00",
       "endTime": "06:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6bb32def7200a824933080c15f9737d9.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4c1d74eeca38a81f116dd16d25f49f67.jpg"
     },
     {
       "serverDate": "2027-01-01",
-      "showName": "Alankar Hits",
-      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
+      "showName": "Jatra Comedy Tadka",
+      "description": "The host interviews guests and presents stand-up comedy routines and satirical skits. The show also features comedy scenes from popular movies.",
       "startDate": "2027-01-01T06:00:00",
       "endDate": "2027-01-01T06:30:00",
       "showTime": "06:00:00",
       "endTime": "06:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/410e99862aceb1fefdd0a70df9807ae7.jpg"
     },
     {
       "serverDate": "2027-01-01",
@@ -768,69 +680,80 @@
     },
     {
       "serverDate": "2027-01-01",
-      "showName": "MORNING SHOW",
-      "description": "The host interacts with a renowned singer about his personal and professional life and requests him to sing some of his popular compositions.",
+      "showName": "Alankar Hits",
+      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
       "startDate": "2027-01-01T07:00:00",
-      "endDate": "2027-01-01T10:00:00",
+      "endDate": "2027-01-01T07:30:00",
       "showTime": "07:00:00",
-      "endTime": "10:00:00",
+      "endTime": "07:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/74a98ad320f6580c64d0d9e97c6f6f2e.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
     },
     {
       "serverDate": "2027-01-01",
-      "showName": "Tele Shopping",
-      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
-      "startDate": "2027-01-01T10:00:00",
-      "endDate": "2027-01-01T10:30:00",
-      "showTime": "10:00:00",
-      "endTime": "10:30:00",
+      "showName": "Alankar Hits",
+      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
+      "startDate": "2027-01-01T07:30:00",
+      "endDate": "2027-01-01T08:00:00",
+      "showTime": "07:30:00",
+      "endTime": "08:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
     },
     {
       "serverDate": "2027-01-01",
-      "showName": "Tele Shopping",
-      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
-      "startDate": "2027-01-01T10:30:00",
+      "showName": "Happy Lucky",
+      "description": "Two brothers diverge on separate paths in life after their father's demise. However, their worlds collide when they fall for two sisters, sparking unforeseen changes.",
+      "startDate": "2027-01-01T08:00:00",
       "endDate": "2027-01-01T11:00:00",
-      "showTime": "10:30:00",
+      "showTime": "08:00:00",
       "endTime": "11:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/de35c54c8342ad956d079906785fe117.jpg"
     },
     {
       "serverDate": "2027-01-01",
-      "showName": "Movie",
-      "description": "Bringing the best in television.",
+      "showName": "Bara Badhu",
+      "description": "Two friends devise a plan to escape their unemployed status. However, their desperate attempt for a better future turns them into pawns in an intense village power struggle.",
       "startDate": "2027-01-01T11:00:00",
       "endDate": "2027-01-01T14:00:00",
       "showTime": "11:00:00",
       "endTime": "14:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/15e7d9d34571c2d5826d275429a6f138.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f34a30a5bb0b1fbc55630a181865dfcd.jpg"
     },
     {
       "serverDate": "2027-01-01",
-      "showName": "Movie",
-      "description": "Bringing the best in television.",
+      "showName": "Chari Chorani",
+      "description": "Bringing the best in cinema.",
       "startDate": "2027-01-01T14:00:00",
-      "endDate": "2027-01-01T17:00:00",
+      "endDate": "2027-01-01T16:50:00",
       "showTime": "14:00:00",
+      "endTime": "16:50:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f233eafea09a1b9b452d0ffa1e31fc34.jpg"
+    },
+    {
+      "serverDate": "2027-01-01",
+      "showName": "Tele Shopping",
+      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
+      "startDate": "2027-01-01T16:50:00",
+      "endDate": "2027-01-01T17:00:00",
+      "showTime": "16:50:00",
       "endTime": "17:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/15e7d9d34571c2d5826d275429a6f138.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
     },
     {
       "serverDate": "2027-01-01",
-      "showName": "ALANKAR EVENING SHOW",
-      "description": "Bringing the best in television.",
+      "showName": "Tu Mo Love Story 2",
+      "description": "Raj and Bhumika miss their cruise and find themselves stranded on an uncharted island. As they grow closer and eventually fall in love, they remain unaware of the challenges that lie ahead.",
       "startDate": "2027-01-01T17:00:00",
       "endDate": "2027-01-01T19:50:00",
       "showTime": "17:00:00",
       "endTime": "19:50:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/602efcbd249795d9cf0338ae212e3ac5.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/930e042caeb8c2e0888401a2bd8ff7f0.jpg"
     },
     {
       "serverDate": "2027-01-01",
@@ -845,58 +768,58 @@
     },
     {
       "serverDate": "2027-01-01",
-      "showName": "JATRA JATRA",
+      "showName": "Kete Dukha Dabu De Re Kalia",
       "description": "Bringing the best in television.",
       "startDate": "2027-01-01T20:00:00",
       "endDate": "2027-01-01T23:59:59",
       "showTime": "20:00:00",
       "endTime": "23:59:59",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/472c1b61588bb3c3bd4f9becc52282f0.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bbfd6a7e90fce54cf8bf6d5b0dfe8a53.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "JATRA JATRA",
+      "showName": "Kete Dukha Dabu De Re Kalia",
       "description": "Bringing the best in television.",
       "startDate": "2027-01-02T00:00:00",
       "endDate": "2027-01-02T01:00:00",
       "showTime": "00:00:00",
       "endTime": "01:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/472c1b61588bb3c3bd4f9becc52282f0.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bbfd6a7e90fce54cf8bf6d5b0dfe8a53.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "MID NIGHT JATRA",
-      "description": "Talented theatre artists perform interesting and thought-provoking skits and engage in dance performances to keep the audience entertained at midnight.",
+      "showName": "Bandha Padichi Se Bandhu Premare",
+      "description": "Bringing the best in television.",
       "startDate": "2027-01-02T01:00:00",
       "endDate": "2027-01-02T05:00:00",
       "showTime": "01:00:00",
       "endTime": "05:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1ae0256df7aa7376dce6fbcec7100089.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f2f429c17c02c17ee8982b07de89ebd1.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Kichikathakichi Geeta",
+      "showName": "Stars Choice",
       "description": "Bringing the best in television.",
       "startDate": "2027-01-02T05:00:00",
       "endDate": "2027-01-02T06:00:00",
       "showTime": "05:00:00",
       "endTime": "06:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6bb32def7200a824933080c15f9737d9.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4c1d74eeca38a81f116dd16d25f49f67.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Alankar Hits",
-      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
+      "showName": "Jatra Comedy Tadka",
+      "description": "The host interviews guests and presents stand-up comedy routines and satirical skits. The show also features comedy scenes from popular movies.",
       "startDate": "2027-01-02T06:00:00",
       "endDate": "2027-01-02T06:30:00",
       "showTime": "06:00:00",
       "endTime": "06:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/410e99862aceb1fefdd0a70df9807ae7.jpg"
     },
     {
       "serverDate": "2027-01-02",
@@ -911,69 +834,80 @@
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "MORNING SHOW",
-      "description": "The host interacts with a renowned singer about his personal and professional life and requests him to sing some of his popular compositions.",
+      "showName": "Alankar Hits",
+      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
       "startDate": "2027-01-02T07:00:00",
-      "endDate": "2027-01-02T10:00:00",
+      "endDate": "2027-01-02T07:30:00",
       "showTime": "07:00:00",
-      "endTime": "10:00:00",
+      "endTime": "07:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/74a98ad320f6580c64d0d9e97c6f6f2e.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Tele Shopping",
-      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
-      "startDate": "2027-01-02T10:00:00",
-      "endDate": "2027-01-02T10:30:00",
-      "showTime": "10:00:00",
-      "endTime": "10:30:00",
+      "showName": "Alankar Hits",
+      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
+      "startDate": "2027-01-02T07:30:00",
+      "endDate": "2027-01-02T08:00:00",
+      "showTime": "07:30:00",
+      "endTime": "08:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Tele Shopping",
-      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
-      "startDate": "2027-01-02T10:30:00",
+      "showName": "Tu Mo Girl Friend",
+      "description": "A man falls in love with his boss's sister. However, chaos ensues when the couple decides to marry each other and face the wrath of her brother and the entire family.",
+      "startDate": "2027-01-02T08:00:00",
       "endDate": "2027-01-02T11:00:00",
-      "showTime": "10:30:00",
+      "showTime": "08:00:00",
       "endTime": "11:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fb0b91097baf2c0075e5e1afac51bbb0.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Movie",
-      "description": "Bringing the best in television.",
+      "showName": "Sambhu",
+      "description": "When a goon misbehaves with his lover, a man kills him. However, when a gangster vows to avenge the murder, he finds support in the student community.",
       "startDate": "2027-01-02T11:00:00",
       "endDate": "2027-01-02T14:00:00",
       "showTime": "11:00:00",
       "endTime": "14:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/15e7d9d34571c2d5826d275429a6f138.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/226ff5200ccb4443394062db9b30c144.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Movie",
-      "description": "Bringing the best in television.",
+      "showName": "Alankar Noon Show - Bohu Amar Rajanikant",
+      "description": "Bringing the best in cinema.",
       "startDate": "2027-01-02T14:00:00",
-      "endDate": "2027-01-02T17:00:00",
+      "endDate": "2027-01-02T16:50:00",
       "showTime": "14:00:00",
+      "endTime": "16:50:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6ab0c4365c31ea41f936b344150fdf2b.jpg"
+    },
+    {
+      "serverDate": "2027-01-02",
+      "showName": "Tele Shopping",
+      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
+      "startDate": "2027-01-02T16:50:00",
+      "endDate": "2027-01-02T17:00:00",
+      "showTime": "16:50:00",
       "endTime": "17:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/15e7d9d34571c2d5826d275429a6f138.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "ALANKAR EVENING SHOW",
-      "description": "Bringing the best in television.",
+      "showName": "Daha Balunga",
+      "description": "Omkar, a mischievous college student, falls in love with an affluent man's daughter. His life turns upside-down after his girlfriend's father kills his parents.",
       "startDate": "2027-01-02T17:00:00",
       "endDate": "2027-01-02T19:50:00",
       "showTime": "17:00:00",
       "endTime": "19:50:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/602efcbd249795d9cf0338ae212e3ac5.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7589d047c489cd7173804d9dee66f231.jpg"
     },
     {
       "serverDate": "2027-01-02",
@@ -988,58 +922,58 @@
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "JATRA JATRA",
-      "description": "Bringing the best in television.",
+      "showName": "Banchibaku Haba Eka Eka",
+      "description": "Banchibaku Haba Eka Eka",
       "startDate": "2027-01-02T20:00:00",
       "endDate": "2027-01-02T23:59:59",
       "showTime": "20:00:00",
       "endTime": "23:59:59",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/472c1b61588bb3c3bd4f9becc52282f0.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "JATRA JATRA",
-      "description": "Bringing the best in television.",
+      "showName": "Banchibaku Haba Eka Eka",
+      "description": "Banchibaku Haba Eka Eka",
       "startDate": "2027-01-03T00:00:00",
       "endDate": "2027-01-03T01:00:00",
       "showTime": "00:00:00",
       "endTime": "01:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/472c1b61588bb3c3bd4f9becc52282f0.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "MID NIGHT JATRA",
-      "description": "Talented theatre artists perform interesting and thought-provoking skits and engage in dance performances to keep the audience entertained at midnight.",
+      "showName": "Brahmastra",
+      "description": "Bringing the best in television.",
       "startDate": "2027-01-03T01:00:00",
       "endDate": "2027-01-03T05:00:00",
       "showTime": "01:00:00",
       "endTime": "05:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1ae0256df7aa7376dce6fbcec7100089.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/01df9234c1ac52a719d23d9af92dbe1c.jpg"
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Kichikathakichi Geeta",
+      "showName": "Stars Choice",
       "description": "Bringing the best in television.",
       "startDate": "2027-01-03T05:00:00",
       "endDate": "2027-01-03T06:00:00",
       "showTime": "05:00:00",
       "endTime": "06:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6bb32def7200a824933080c15f9737d9.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4c1d74eeca38a81f116dd16d25f49f67.jpg"
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Alankar Hits",
-      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
+      "showName": "Jatra Comedy Tadka",
+      "description": "The host interviews guests and presents stand-up comedy routines and satirical skits. The show also features comedy scenes from popular movies.",
       "startDate": "2027-01-03T06:00:00",
       "endDate": "2027-01-03T06:30:00",
       "showTime": "06:00:00",
       "endTime": "06:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/410e99862aceb1fefdd0a70df9807ae7.jpg"
     },
     {
       "serverDate": "2027-01-03",
@@ -1054,69 +988,58 @@
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "MORNING SHOW",
-      "description": "The host interacts with a renowned singer about his personal and professional life and requests him to sing some of his popular compositions.",
+      "showName": "Alankar Hits",
+      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
       "startDate": "2027-01-03T07:00:00",
-      "endDate": "2027-01-03T10:00:00",
+      "endDate": "2027-01-03T07:30:00",
       "showTime": "07:00:00",
-      "endTime": "10:00:00",
+      "endTime": "07:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/74a98ad320f6580c64d0d9e97c6f6f2e.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Tele Shopping",
-      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
-      "startDate": "2027-01-03T10:00:00",
-      "endDate": "2027-01-03T10:30:00",
-      "showTime": "10:00:00",
-      "endTime": "10:30:00",
+      "showName": "Alankar Hits",
+      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
+      "startDate": "2027-01-03T07:30:00",
+      "endDate": "2027-01-03T08:00:00",
+      "showTime": "07:30:00",
+      "endTime": "08:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Tele Shopping",
-      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
-      "startDate": "2027-01-03T10:30:00",
+      "showName": "Bahudibe Mo Jaga Balia",
+      "description": "Two siblings set out on a quest for revenge for the death of their father, only to be killed by their evil uncle. Years later, the two are reincarnated to seek justice.",
+      "startDate": "2027-01-03T08:00:00",
       "endDate": "2027-01-03T11:00:00",
-      "showTime": "10:30:00",
+      "showTime": "08:00:00",
       "endTime": "11:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/67ac086ed9602bc2f0bb8faa14ff6d28.jpg"
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "ALANKAR NOON SHOW",
-      "description": "Bringing the best in television.",
+      "showName": "Aliali Rajajema",
+      "description": "Ankita, a spoiled, rich young woman, encounters Swagat, an ethical finance officer at her company. She finds herself drawn to him, but he declines her proposal, and puts forth a condition.",
       "startDate": "2027-01-03T11:00:00",
-      "endDate": "2027-01-03T13:50:00",
-      "showTime": "11:00:00",
-      "endTime": "13:50:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4e41ff8e892c125cc13ca5b2ba6b4536.jpg"
-    },
-    {
-      "serverDate": "2027-01-03",
-      "showName": "Tele Shopping",
-      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
-      "startDate": "2027-01-03T13:50:00",
       "endDate": "2027-01-03T14:00:00",
-      "showTime": "13:50:00",
+      "showTime": "11:00:00",
       "endTime": "14:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/21c6b93e5c6ba5634f7462e594672222.jpg"
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "ALANKAR MATINEE SHOW",
-      "description": "Bringing the best in television.",
+      "showName": "Local Toka Love Chokha",
+      "description": "Radhe, a cheerful romantic, falls for Bhumi immediately after he sees her. However, her strict father rejects him and arranges for her to be married to someone else.",
       "startDate": "2027-01-03T14:00:00",
       "endDate": "2027-01-03T16:50:00",
       "showTime": "14:00:00",
       "endTime": "16:50:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/551f0b391795f456fbf3028fdad7d78e.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c995c16ee15056e3f59d48b6bf37bb75.jpg"
     },
     {
       "serverDate": "2027-01-03",
@@ -1131,14 +1054,14 @@
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "ALANKAR EVENING SHOW",
-      "description": "Bringing the best in television.",
+      "showName": "Gote Sua Gote Sari",
+      "description": "Lalu, a simple boy who belongs to a barber's family in Bargarh, falls in love with Priti, a girl from the neighbourhood, who is studying to be a doctor.",
       "startDate": "2027-01-03T17:00:00",
       "endDate": "2027-01-03T19:50:00",
       "showTime": "17:00:00",
       "endTime": "19:50:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/602efcbd249795d9cf0338ae212e3ac5.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6e0b84f8b159bbd60da624ce167ad13a.jpg"
     },
     {
       "serverDate": "2027-01-03",
@@ -1153,10 +1076,175 @@
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "JATRA JATRA",
-      "description": "Bringing the best in television.",
+      "showName": "Pua Janma Kari Papa Karichi",
+      "description": "Pua Janma Kari Papa Karichi",
       "startDate": "2027-01-03T20:00:00",
       "endDate": "2027-01-03T23:59:59",
+      "showTime": "20:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4257f88c3a937991ec54bc0985ab5d12.jpg"
+    },
+    {
+      "serverDate": "2027-01-04",
+      "showName": "Pua Janma Kari Papa Karichi",
+      "description": "Pua Janma Kari Papa Karichi",
+      "startDate": "2027-01-04T00:00:00",
+      "endDate": "2027-01-04T01:00:00",
+      "showTime": "00:00:00",
+      "endTime": "01:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4257f88c3a937991ec54bc0985ab5d12.jpg"
+    },
+    {
+      "serverDate": "2027-01-04",
+      "showName": "Baramashi Bohu",
+      "description": "Bringing the best in television.",
+      "startDate": "2027-01-04T01:00:00",
+      "endDate": "2027-01-04T05:00:00",
+      "showTime": "01:00:00",
+      "endTime": "05:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3b4f6ebe1b284258998e0f7fcf70b7a5.jpg"
+    },
+    {
+      "serverDate": "2027-01-04",
+      "showName": "Stars Choice",
+      "description": "Bringing the best in television.",
+      "startDate": "2027-01-04T05:00:00",
+      "endDate": "2027-01-04T06:00:00",
+      "showTime": "05:00:00",
+      "endTime": "06:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4c1d74eeca38a81f116dd16d25f49f67.jpg"
+    },
+    {
+      "serverDate": "2027-01-04",
+      "showName": "Alankar Hits",
+      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
+      "startDate": "2027-01-04T06:00:00",
+      "endDate": "2027-01-04T06:30:00",
+      "showTime": "06:00:00",
+      "endTime": "06:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
+    },
+    {
+      "serverDate": "2027-01-04",
+      "showName": "Alankar Hits",
+      "description": "A comprehensive compilation of popular songs composed by renowned musical artists is played back to back to enthrall the audience.",
+      "startDate": "2027-01-04T06:30:00",
+      "endDate": "2027-01-04T07:00:00",
+      "showTime": "06:30:00",
+      "endTime": "07:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/674afa8dc18a35bcadf4eb9e2a358f1e.jpg"
+    },
+    {
+      "serverDate": "2027-01-04",
+      "showName": "MORNING SHOW",
+      "description": "The host interacts with a renowned singer about his personal and professional life and requests him to sing some of his popular compositions.",
+      "startDate": "2027-01-04T07:00:00",
+      "endDate": "2027-01-04T10:00:00",
+      "showTime": "07:00:00",
+      "endTime": "10:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/74a98ad320f6580c64d0d9e97c6f6f2e.jpg"
+    },
+    {
+      "serverDate": "2027-01-04",
+      "showName": "Tele Shopping",
+      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
+      "startDate": "2027-01-04T10:00:00",
+      "endDate": "2027-01-04T10:30:00",
+      "showTime": "10:00:00",
+      "endTime": "10:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
+    },
+    {
+      "serverDate": "2027-01-04",
+      "showName": "Tele Shopping",
+      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
+      "startDate": "2027-01-04T10:30:00",
+      "endDate": "2027-01-04T11:00:00",
+      "showTime": "10:30:00",
+      "endTime": "11:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
+    },
+    {
+      "serverDate": "2027-01-04",
+      "showName": "ALANKAR NOON SHOW",
+      "description": "Bringing the best in television.",
+      "startDate": "2027-01-04T11:00:00",
+      "endDate": "2027-01-04T13:50:00",
+      "showTime": "11:00:00",
+      "endTime": "13:50:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4e41ff8e892c125cc13ca5b2ba6b4536.jpg"
+    },
+    {
+      "serverDate": "2027-01-04",
+      "showName": "Tele Shopping",
+      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
+      "startDate": "2027-01-04T13:50:00",
+      "endDate": "2027-01-04T14:00:00",
+      "showTime": "13:50:00",
+      "endTime": "14:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
+    },
+    {
+      "serverDate": "2027-01-04",
+      "showName": "ALANKAR MATINEE SHOW",
+      "description": "Bringing the best in television.",
+      "startDate": "2027-01-04T14:00:00",
+      "endDate": "2027-01-04T16:50:00",
+      "showTime": "14:00:00",
+      "endTime": "16:50:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/551f0b391795f456fbf3028fdad7d78e.jpg"
+    },
+    {
+      "serverDate": "2027-01-04",
+      "showName": "Tele Shopping",
+      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
+      "startDate": "2027-01-04T16:50:00",
+      "endDate": "2027-01-04T17:00:00",
+      "showTime": "16:50:00",
+      "endTime": "17:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
+    },
+    {
+      "serverDate": "2027-01-04",
+      "showName": "ALANKAR EVENING SHOW",
+      "description": "Bringing the best in television.",
+      "startDate": "2027-01-04T17:00:00",
+      "endDate": "2027-01-04T19:50:00",
+      "showTime": "17:00:00",
+      "endTime": "19:50:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/602efcbd249795d9cf0338ae212e3ac5.jpg"
+    },
+    {
+      "serverDate": "2027-01-04",
+      "showName": "Tele Shopping",
+      "description": "The host provides the features and specifications of a wide range of products which can be purchased from the comforts of one's home.",
+      "startDate": "2027-01-04T19:50:00",
+      "endDate": "2027-01-04T20:00:00",
+      "showTime": "19:50:00",
+      "endTime": "20:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ad0e13ea98570622706f1b7daa8aaa09.jpg"
+    },
+    {
+      "serverDate": "2027-01-04",
+      "showName": "JATRA JATRA",
+      "description": "Bringing the best in television.",
+      "startDate": "2027-01-04T20:00:00",
+      "endDate": "2027-01-04T23:59:59",
       "showTime": "20:00:00",
       "endTime": "23:59:59",
       "showCategory": "Series",
