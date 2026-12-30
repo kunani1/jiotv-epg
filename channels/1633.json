@@ -8,6 +8,116 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/Public_Movies.png",
   "programs": [
     {
+      "serverDate": "2026-12-28",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-28T00:00:00",
+      "endDate": "2026-12-28T03:00:00",
+      "showTime": "00:00:00",
+      "endTime": "03:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-28T03:00:00",
+      "endDate": "2026-12-28T06:00:00",
+      "showTime": "03:00:00",
+      "endTime": "06:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-28T06:00:00",
+      "endDate": "2026-12-28T09:00:00",
+      "showTime": "06:00:00",
+      "endTime": "09:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-28T09:00:00",
+      "endDate": "2026-12-28T13:00:00",
+      "showTime": "09:00:00",
+      "endTime": "13:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Dharmika Phala",
+      "description": "An astrologer offers live predictions and insights for each zodiac sign, based on planetary movements and their impact on people's lives.",
+      "startDate": "2026-12-28T13:00:00",
+      "endDate": "2026-12-28T14:00:00",
+      "showTime": "13:00:00",
+      "endTime": "14:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4c87226da3e5b00ba568b8339fa3bdcd.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Bari Comedy",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-28T14:00:00",
+      "endDate": "2026-12-28T15:00:00",
+      "showTime": "14:00:00",
+      "endTime": "15:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d8f7fc56a75774eaa8165a94014e81c8.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Thaliya Aane",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-28T15:00:00",
+      "endDate": "2026-12-28T18:00:00",
+      "showTime": "15:00:00",
+      "endTime": "18:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b984b1b420b4483252eaa3b7ea16230d.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Ekalavya",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-28T18:00:00",
+      "endDate": "2026-12-28T21:30:00",
+      "showTime": "18:00:00",
+      "endTime": "21:30:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/60c50c660dfc119dbab8255916de085a.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Nagaradalli Nayakaru",
+      "description": "Four young men are enamoured by their next-door neighbour. She is in town to investigate the mysterious circumstances surrounding the death of her brother.",
+      "startDate": "2026-12-28T21:30:00",
+      "endDate": "2026-12-28T23:47:00",
+      "showTime": "21:30:00",
+      "endTime": "23:47:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b5eed6e94b02101e2a0b32fc5ee3e636.jpg"
+    },
+    {
+      "serverDate": "2026-12-28",
+      "showName": "Bari Comedy",
+      "description": "Bringing the best in television.",
+      "startDate": "2026-12-28T23:47:00",
+      "endDate": "2026-12-28T23:59:59",
+      "showTime": "23:47:00",
+      "endTime": "23:59:59",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d8f7fc56a75774eaa8165a94014e81c8.jpg"
+    },
+    {
       "serverDate": "2026-12-29",
       "showName": "Ahuthi",
       "description": "Bringing the best in cinema.",

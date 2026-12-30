@@ -207,14 +207,58 @@
     },
     {
       "serverDate": "2026-12-30",
-      "showName": "Test Cricket",
-      "description": "Professional players from two cricket teams compete against each other to emerge victorious in a Test match to win the title.",
+      "showName": "WWE's Greatest Moments",
+      "description": "Showcasing iconic events that have shaped WWE history and thrilled fans for decades, from legendary heroes to shocking betrayals and epic battles.",
       "startDate": "2026-12-30T13:00:00",
-      "endDate": "2026-12-30T21:00:00",
+      "endDate": "2026-12-30T13:30:00",
       "showTime": "13:00:00",
-      "endTime": "21:00:00",
+      "endTime": "13:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6800244e2e6ffd670af1383cba03865b.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Big Bash League Cricket",
+      "description": "Professional cricket teams compete against each other in the Big Bash League in order to bag the coveted title and emerge victorious.",
+      "startDate": "2026-12-30T13:30:00",
+      "endDate": "2026-12-30T17:30:00",
+      "showTime": "13:30:00",
+      "endTime": "17:30:00",
       "showCategory": "Sports event",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ee23bb5a1e43b7c9ec23806e4492e003.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/06ec13c40ce8b76a6dff731f1fac08ab.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Playing With Purpose",
+      "description": "Playing With Purpose",
+      "startDate": "2026-12-30T17:30:00",
+      "endDate": "2026-12-30T18:00:00",
+      "showTime": "17:30:00",
+      "endTime": "18:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9a49e3eb0b5d86a09aaa77f85f3a8b72.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "TNA Impact",
+      "description": "Professional wrestlers compete against some of the renowned names in one of the most recognised wrestling competitions in order to win.",
+      "startDate": "2026-12-30T18:00:00",
+      "endDate": "2026-12-30T20:00:00",
+      "showTime": "18:00:00",
+      "endTime": "20:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/68269e53c4de0665b993e5dfa1d621a8.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Dutch League : Mid Season Review",
+      "description": "Dutch League : Mid Season Review",
+      "startDate": "2026-12-30T20:00:00",
+      "endDate": "2026-12-30T21:00:00",
+      "showTime": "20:00:00",
+      "endTime": "21:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1e460e5f1a772eb12c467a4356e5b200.jpg"
     },
     {
       "serverDate": "2026-12-30",
