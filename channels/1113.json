@@ -694,8 +694,19 @@
       "showName": "Movie",
       "description": "Bringing the best in cinema.",
       "startDate": "2027-01-06T00:00:00",
-      "endDate": "2027-01-06T03:00:00",
+      "endDate": "2027-01-06T00:30:00",
       "showTime": "00:00:00",
+      "endTime": "00:30:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2027-01-06",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2027-01-06T00:30:00",
+      "endDate": "2027-01-06T03:00:00",
+      "showTime": "00:30:00",
       "endTime": "03:00:00",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
@@ -703,13 +714,24 @@
     {
       "serverDate": "2027-01-06",
       "showName": "Movie",
-      "description": "Bringing the best in television.",
+      "description": "Bringing the best in cinema.",
       "startDate": "2027-01-06T03:00:00",
-      "endDate": "2027-01-06T06:00:00",
+      "endDate": "2027-01-06T04:30:00",
       "showTime": "03:00:00",
+      "endTime": "04:30:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2027-01-06",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2027-01-06T04:30:00",
+      "endDate": "2027-01-06T06:00:00",
+      "showTime": "04:30:00",
       "endTime": "06:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f31bbe589d5ef1338381fb7acd157018.jpg"
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
     },
     {
       "serverDate": "2027-01-06",
