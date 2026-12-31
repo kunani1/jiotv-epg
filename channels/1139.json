@@ -8,6 +8,116 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/Asianet_Plus.png",
   "programs": [
     {
+      "serverDate": "2026-12-30",
+      "showName": "Aathmakatha",
+      "description": "Kochubaby and Mary, a visually impaired duo, fall in love and get married. Unfortunately, she dies in an accident, and he struggles to look after their only daughter.",
+      "startDate": "2026-12-30T00:00:00",
+      "endDate": "2026-12-30T02:00:00",
+      "showTime": "00:00:00",
+      "endTime": "02:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d3b1eee1038d098f8b1949ae6d1ff529.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Kadamba",
+      "description": "Velu, an ironsmith, strives to make a living. He wants to get his daughter married into a good family. Trouble starts when she falls in love with someone else.",
+      "startDate": "2026-12-30T02:00:00",
+      "endDate": "2026-12-30T04:00:00",
+      "showTime": "02:00:00",
+      "endTime": "04:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Ardhanaari",
+      "description": "Manjula, a transgender woman in Kerala, faces daily challenges in a conservative society. Her journey of self-acceptance and resilience unfolds against evolving social norms.",
+      "startDate": "2026-12-30T04:00:00",
+      "endDate": "2026-12-30T06:00:00",
+      "showTime": "04:00:00",
+      "endTime": "06:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b74a1e662792fb9f1b98a56fbb654b5e.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Arjunan Pillayum Anchu Makkalum",
+      "description": "A father realises his mistake after his son, whom he loves dearly, kicks him out of the house. At the time, his daughters decide to help him out despite being neglected.",
+      "startDate": "2026-12-30T06:00:00",
+      "endDate": "2026-12-30T09:00:00",
+      "showTime": "06:00:00",
+      "endTime": "09:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ae2ca3349caae7dca82870b063614b3b.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Nagarangalil Chennu Raparkam",
+      "description": "Conflicts arise between the heir to a wealthy rural family and his overprotective father. However, hilarity ensues after the heir runs away to the city and gets involved in a series of mishaps.",
+      "startDate": "2026-12-30T09:00:00",
+      "endDate": "2026-12-30T12:00:00",
+      "showTime": "09:00:00",
+      "endTime": "12:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ce99a928820a5cf47a1f92488200d6bb.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Oothikachiya Ponnu",
+      "description": "Struggling saleswoman Sukumari's life transforms after a chance encounter with wealthy businessman Vishwanathan, offering unexpected opportunities.",
+      "startDate": "2026-12-30T12:00:00",
+      "endDate": "2026-12-30T15:00:00",
+      "showTime": "12:00:00",
+      "endTime": "15:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/78da4b6f7b1ad6d3a453bb59f18d1bbb.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Karyasthan",
+      "description": "After a past incident, two powerful clans of Krishnapuram remain estranged until one day, a man with a mysterious past decides to bring the families together.",
+      "startDate": "2026-12-30T15:00:00",
+      "endDate": "2026-12-30T18:30:00",
+      "showTime": "15:00:00",
+      "endTime": "18:30:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3c9f39563555cd1b6465bce15354467e.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Kottaram Veettile Apputtan",
+      "description": "Apputtan, a rich man, gives Ambili, a young woman, the financial help she needs to become a doctor. However, he soon finds himself falling in love with her.",
+      "startDate": "2026-12-30T18:30:00",
+      "endDate": "2026-12-30T22:00:00",
+      "showTime": "18:30:00",
+      "endTime": "22:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1c7a140cae225a5ec82e1c1b31ca142d.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Mahabharath",
+      "description": "The Kauravas and Pandavas, two rival families, battle for supremacy in Hastinapur. With Krishna's support, the Pandavas strive to emerge victorious.",
+      "startDate": "2026-12-30T22:00:00",
+      "endDate": "2026-12-30T22:30:00",
+      "showTime": "22:00:00",
+      "endTime": "22:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/31a4e51e96e7d969d56399362289834a.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Chakkikotha Chankaran",
+      "description": "Pradeep marries Roshni without his family's consent. However, Roshni decides to move to her friend Shailaja's house with Pradeep, unaware that she is Pradeep's sister-in-law.",
+      "startDate": "2026-12-30T22:30:00",
+      "endDate": "2026-12-30T23:59:59",
+      "showTime": "22:30:00",
+      "endTime": "23:59:59",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/248508a463db03dbe1e4f3d46c3e7696.jpg"
+    },
+    {
       "serverDate": "2026-12-31",
       "showName": "Chakkikotha Chankaran",
       "description": "Pradeep marries Roshni without his family's consent. However, Roshni decides to move to her friend Shailaja's house with Pradeep, unaware that she is Pradeep's sister-in-law.",

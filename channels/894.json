@@ -8,6 +8,116 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/KTV_HD.png",
   "programs": [
     {
+      "serverDate": "2026-12-30",
+      "showName": "Aval Peyar Tamilarasi",
+      "description": "Thamizharasi is the granddaughter of a puppeteer, who develops feelings for Jyothi, the grandson of a rich landlord. However, Thamizharasi's life turns upside down when Jyothi rapes her.",
+      "startDate": "2026-12-30T00:00:00",
+      "endDate": "2026-12-30T01:30:00",
+      "showTime": "00:00:00",
+      "endTime": "01:30:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3841da9f720376b9789fb97198645ca1.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Nyayam",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2026-12-30T01:30:00",
+      "endDate": "2026-12-30T04:00:00",
+      "showTime": "01:30:00",
+      "endTime": "04:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3a422e79943f6e07cf5065236cbcc154.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Killadi Mappillai",
+      "description": "Rajaram rejects the girl chosen by his father since he loves Shanthi. However, he must first take up the Herculean task of impressing Shanthi's parents so that they will permit him to marry her.",
+      "startDate": "2026-12-30T04:00:00",
+      "endDate": "2026-12-30T06:00:00",
+      "showTime": "04:00:00",
+      "endTime": "06:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/02b600aeba5d0bafcbd4e2cdbc44e2b6.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Teleshopping",
+      "description": "The host showcases a range of products manufactured by a reputed brand that can be purchased from the comfort of one's home.",
+      "startDate": "2026-12-30T06:00:00",
+      "endDate": "2026-12-30T07:00:00",
+      "showTime": "06:00:00",
+      "endTime": "07:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4b01d8611dba3f2ba30755e4862705d1.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Poovellam Kettu Paar",
+      "description": "Janaki meets Krishna and falls in love with him. When they discover that their respective fathers are enemies, they decide to get married only after resolving their conflict.",
+      "startDate": "2026-12-30T07:00:00",
+      "endDate": "2026-12-30T10:00:00",
+      "showTime": "07:00:00",
+      "endTime": "10:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4c8a9fb88b77643942f9e2ce5991aeb4.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Charulatha",
+      "description": "Charu and Latha, a pair of conjoined twins, are in love with the same man. When an operation to separate them goes awry leading to Latha's death, she returns as a ghost to haunt Charu and her lover.",
+      "startDate": "2026-12-30T10:00:00",
+      "endDate": "2026-12-30T13:00:00",
+      "showTime": "10:00:00",
+      "endTime": "13:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8bbdb8922e14e105b08b46512c6f3b23.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Poomagal Oorvalam",
+      "description": "Sarvanan, adopted by a childless couple, falls in love with Kavitha, the daughter of a caste-obsessed Sengodan. Soon, Sarvanan tries to change Sengodan's attitude in order to marry Kavitha.",
+      "startDate": "2026-12-30T13:00:00",
+      "endDate": "2026-12-30T16:00:00",
+      "showTime": "13:00:00",
+      "endTime": "16:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7a3268c822aea45fe781720a83b14136.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Engeyum Kadhal",
+      "description": "Kayal, a cellist in Paris, falls in love with Kamal at first sight and saves him from possible death. However, she gets disheartened when she learns that he does not reciprocate her feelings.",
+      "startDate": "2026-12-30T16:00:00",
+      "endDate": "2026-12-30T19:00:00",
+      "showTime": "16:00:00",
+      "endTime": "19:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/736ce473d15575b38c4e42c40313533b.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Kushi",
+      "description": "After separation due to a misconception between two college friends, their egos contain them from reuniting despite being romantically involved.",
+      "startDate": "2026-12-30T19:00:00",
+      "endDate": "2026-12-30T22:00:00",
+      "showTime": "19:00:00",
+      "endTime": "22:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ee8ecbd39dd6a4ab328ff2331d5c506b.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Un Samayal Arayil",
+      "description": "Kalidasan and Gowri bond over their shared love for food, but self-doubt leads them to send younger substitutes, sparking confusion and unexpected events.",
+      "startDate": "2026-12-30T22:00:00",
+      "endDate": "2026-12-30T23:59:59",
+      "showTime": "22:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/38f76c4454f06e460eb8bd7ad3afe7af.jpg"
+    },
+    {
       "serverDate": "2026-12-31",
       "showName": "Un Samayal Arayil",
       "description": "Kalidasan and Gowri bond over their shared love for food, but self-doubt leads them to send younger substitutes, sparking confusion and unexpected events.",
