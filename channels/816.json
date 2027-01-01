@@ -801,6 +801,17 @@
     },
     {
       "serverDate": "2027-01-02",
+      "showName": "We Bare Bears",
+      "description": "Three brother bears, Grizzly, Panda, and Ice, awkwardly navigate life in the San Francisco Bay Area as they try to fit into modern human society.",
+      "startDate": "2027-01-02T06:00:00",
+      "endDate": "2027-01-02T07:00:00",
+      "showTime": "06:00:00",
+      "endTime": "07:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e8fd212d38e9722b488ed9bee3fd6602.jpg"
+    },
+    {
+      "serverDate": "2027-01-02",
       "showName": "Looney Tunes Cartoons",
       "description": "Bugs Bunny, Daffy Duck, Porky Pig, Sylvester, Tweety, Road Runner and many others go through a series of funny misadventures.",
       "startDate": "2027-01-02T07:00:00",
@@ -1134,9 +1145,9 @@
       "showName": "We Bare Bears",
       "description": "Three brother bears, Grizzly, Panda, and Ice, awkwardly navigate life in the San Francisco Bay Area as they try to fit into modern human society.",
       "startDate": "2027-01-03T05:00:00",
-      "endDate": "2027-01-03T06:00:00",
+      "endDate": "2027-01-03T07:00:00",
       "showTime": "05:00:00",
-      "endTime": "06:00:00",
+      "endTime": "07:00:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/e8fd212d38e9722b488ed9bee3fd6602.jpg"
     },

@@ -1065,56 +1065,23 @@
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Top Stories",
-      "description": "The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.",
+      "showName": "Gravitas",
+      "description": "The host provides a concise overview and in-depth analysis of social, political and economic news stories from around the world.",
       "startDate": "2027-01-02T00:00:00",
       "endDate": "2027-01-02T00:30:00",
       "showTime": "00:00:00",
       "endTime": "00:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83b484b4db074c3d8cac9ceed31dbfdf.jpg"
-    },
-    {
-      "serverDate": "2027-01-02",
-      "showName": "Wion Live Broadcast from USA",
-      "description": "The host presents the latest news updates and developments pertaining to significant social, political and economic events from the USA, live.",
-      "startDate": "2027-01-02T00:30:00",
-      "endDate": "2027-01-02T01:00:00",
-      "showTime": "00:30:00",
-      "endTime": "01:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/705a4fde088cdcd35a890d3e6ddfc253.jpg"
-    },
-    {
-      "serverDate": "2027-01-02",
-      "showName": "Wion Pulse",
-      "description": "The host shares a detailed analysis of the latest news stories from various spheres including political and socio-economic issues from across the globe.",
-      "startDate": "2027-01-02T01:00:00",
-      "endDate": "2027-01-02T01:30:00",
-      "showTime": "01:00:00",
-      "endTime": "01:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4157044714c95d7754c6837de6e68389.jpg"
-    },
-    {
-      "serverDate": "2027-01-02",
-      "showName": "Gravitas",
-      "description": "The host provides a concise overview and in-depth analysis of social, political and economic news stories from around the world.",
-      "startDate": "2027-01-02T01:30:00",
-      "endDate": "2027-01-02T02:00:00",
-      "showTime": "01:30:00",
-      "endTime": "02:00:00",
-      "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c0a350da47977c6b183cd0ca05f3322f.jpg"
     },
     {
       "serverDate": "2027-01-02",
       "showName": "Gravitas",
       "description": "The host provides a concise overview and in-depth analysis of social, political and economic news stories from around the world.",
-      "startDate": "2027-01-02T02:00:00",
-      "endDate": "2027-01-02T02:30:00",
-      "showTime": "02:00:00",
-      "endTime": "02:30:00",
+      "startDate": "2027-01-02T00:30:00",
+      "endDate": "2027-01-02T01:00:00",
+      "showTime": "00:30:00",
+      "endTime": "01:00:00",
       "showCategory": "Series",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c0a350da47977c6b183cd0ca05f3322f.jpg"
     },
@@ -1122,12 +1089,45 @@
       "serverDate": "2027-01-02",
       "showName": "Top Stories",
       "description": "The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.",
+      "startDate": "2027-01-02T01:00:00",
+      "endDate": "2027-01-02T01:30:00",
+      "showTime": "01:00:00",
+      "endTime": "01:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83b484b4db074c3d8cac9ceed31dbfdf.jpg"
+    },
+    {
+      "serverDate": "2027-01-02",
+      "showName": "Wion Pulse",
+      "description": "The host shares a detailed analysis of the latest news stories from various spheres including political and socio-economic issues from across the globe.",
+      "startDate": "2027-01-02T01:30:00",
+      "endDate": "2027-01-02T02:00:00",
+      "showTime": "01:30:00",
+      "endTime": "02:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4157044714c95d7754c6837de6e68389.jpg"
+    },
+    {
+      "serverDate": "2027-01-02",
+      "showName": "Top Stories",
+      "description": "The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.",
+      "startDate": "2027-01-02T02:00:00",
+      "endDate": "2027-01-02T02:30:00",
+      "showTime": "02:00:00",
+      "endTime": "02:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83b484b4db074c3d8cac9ceed31dbfdf.jpg"
+    },
+    {
+      "serverDate": "2027-01-02",
+      "showName": "WION Dispatch",
+      "description": "The host presents the latest political, social, sports and economic updates and speaks about the recent developments from around the world.",
       "startDate": "2027-01-02T02:30:00",
       "endDate": "2027-01-02T03:00:00",
       "showTime": "02:30:00",
       "endTime": "03:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83b484b4db074c3d8cac9ceed31dbfdf.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9b9f49a28b381de4e175f211dda7ac3b.jpg"
     },
     {
       "serverDate": "2027-01-02",
@@ -1142,25 +1142,25 @@
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "WION Dispatch",
-      "description": "The host presents the latest political, social, sports and economic updates and speaks about the recent developments from around the world.",
+      "showName": "Race To Power",
+      "description": "The host sheds light on the latest global news updates and developments pertaining to politics, economy and sociocultural affairs.",
       "startDate": "2027-01-02T03:30:00",
       "endDate": "2027-01-02T04:00:00",
       "showTime": "03:30:00",
       "endTime": "04:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9b9f49a28b381de4e175f211dda7ac3b.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/10e3733dff1982eb432de85e962fe2f5.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Top Stories",
-      "description": "The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.",
+      "showName": "Wion Defence Pulse",
+      "description": "The presenter provides an in-depth evaluation of global political and economic affairs. Key social stories from around the world are also examined during the broadcast.",
       "startDate": "2027-01-02T04:00:00",
       "endDate": "2027-01-02T04:30:00",
       "showTime": "04:00:00",
       "endTime": "04:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83b484b4db074c3d8cac9ceed31dbfdf.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/af80fedc83fcfafc067707cf89b3779d.jpg"
     },
     {
       "serverDate": "2027-01-02",
@@ -1824,14 +1824,14 @@
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "World at War",
-      "description": "The host sheds light on various uprisings and instances of unrest by discussing its effects on government and the public.",
+      "showName": "Charla",
+      "description": "Charla",
       "startDate": "2027-01-03T10:30:00",
       "endDate": "2027-01-03T11:00:00",
       "showTime": "10:30:00",
       "endTime": "11:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8919c0b9debb471677e2d673d75b3863.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
     },
     {
       "serverDate": "2027-01-03",
@@ -1846,14 +1846,14 @@
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "The West Asia Post",
-      "description": "The host presents an in-depth analysis of the latest updates about the political and socio-economic developments of West Asia.",
+      "showName": "World at War",
+      "description": "The host sheds light on various uprisings and instances of unrest by discussing its effects on government and the public.",
       "startDate": "2027-01-03T11:30:00",
       "endDate": "2027-01-03T12:00:00",
       "showTime": "11:30:00",
       "endTime": "12:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/447d7dd8f2f65979c0a8e391be304a00.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8919c0b9debb471677e2d673d75b3863.jpg"
     },
     {
       "serverDate": "2027-01-03",
@@ -1868,14 +1868,14 @@
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Wion Wideangle",
-      "description": "The presenter shares insights into international socio-political issues, current events and historical facts through on-the-ground reports and footage.",
+      "showName": "Wion Business Masters",
+      "description": "The host interacts with prominent business leaders across the country, who share their valuable insights and experiences in their respective industries.",
       "startDate": "2027-01-03T12:30:00",
       "endDate": "2027-01-03T13:00:00",
       "showTime": "12:30:00",
       "endTime": "13:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fc1edae07dfb22fb2aeee38d422b22c6.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3cc3d6fccf81db26f819d85710907e14.jpg"
     },
     {
       "serverDate": "2027-01-03",
@@ -1890,14 +1890,14 @@
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Wion Wings",
-      "description": "The host offers information on the features and engineering of various aeroplanes and enlightens viewers with facts from the industry.",
+      "showName": "Wion Defence Pulse",
+      "description": "The presenter provides an in-depth evaluation of global political and economic affairs. Key social stories from around the world are also examined during the broadcast.",
       "startDate": "2027-01-03T13:30:00",
       "endDate": "2027-01-03T14:00:00",
       "showTime": "13:30:00",
       "endTime": "14:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1958b4f93edc39bc9fe4e2667da77150.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/af80fedc83fcfafc067707cf89b3779d.jpg"
     },
     {
       "serverDate": "2027-01-03",
@@ -1912,14 +1912,14 @@
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Tech it Out",
-      "description": "The host sheds light on the latest updates and developments regarding new and upcoming inventions from the world of technology.",
+      "showName": "World at War",
+      "description": "The host sheds light on various uprisings and instances of unrest by discussing its effects on government and the public.",
       "startDate": "2027-01-03T14:30:00",
       "endDate": "2027-01-03T15:00:00",
       "showTime": "14:30:00",
       "endTime": "15:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fa958a896622136b700d694c11b87572.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8919c0b9debb471677e2d673d75b3863.jpg"
     },
     {
       "serverDate": "2027-01-03",
@@ -1934,14 +1934,14 @@
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Wion E-Club",
-      "description": "The host presents a detailed summary of the latest updates, events and developments taking place across the entertainment industry.",
+      "showName": "Finance Forward",
+      "description": "Finance Forward",
       "startDate": "2027-01-03T15:30:00",
       "endDate": "2027-01-03T16:00:00",
       "showTime": "15:30:00",
       "endTime": "16:00:00",
-      "showCategory": "Special",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/093aa545ee32eb2a0370aa8762ae1b0a.jpg"
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/795e751394db7f2ef70e29afd01d9b28.jpg"
     },
     {
       "serverDate": "2027-01-03",
@@ -1978,14 +1978,14 @@
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "World of Africa",
-      "description": "The host presents a detailed summary of the latest social, political and economic updates from various regions across Africa.",
+      "showName": "The West Asia Post",
+      "description": "The host presents an in-depth analysis of the latest updates about the political and socio-economic developments of West Asia.",
       "startDate": "2027-01-03T17:30:00",
       "endDate": "2027-01-03T18:00:00",
       "showTime": "17:30:00",
       "endTime": "18:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cc7564349eb59101470047595abf0125.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/447d7dd8f2f65979c0a8e391be304a00.jpg"
     },
     {
       "serverDate": "2027-01-03",
@@ -2044,14 +2044,14 @@
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "The West Asia Post",
-      "description": "The host presents an in-depth analysis of the latest updates about the political and socio-economic developments of West Asia.",
+      "showName": "Wion Wideangle",
+      "description": "The presenter shares insights into international socio-political issues, current events and historical facts through on-the-ground reports and footage.",
       "startDate": "2027-01-03T20:30:00",
       "endDate": "2027-01-03T21:00:00",
       "showTime": "20:30:00",
       "endTime": "21:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/447d7dd8f2f65979c0a8e391be304a00.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fc1edae07dfb22fb2aeee38d422b22c6.jpg"
     },
     {
       "serverDate": "2027-01-03",
@@ -2088,36 +2088,36 @@
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Top Stories",
-      "description": "The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.",
+      "showName": "The West Asia Post",
+      "description": "The host presents an in-depth analysis of the latest updates about the political and socio-economic developments of West Asia.",
       "startDate": "2027-01-03T22:30:00",
       "endDate": "2027-01-03T23:00:00",
       "showTime": "22:30:00",
       "endTime": "23:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83b484b4db074c3d8cac9ceed31dbfdf.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/447d7dd8f2f65979c0a8e391be304a00.jpg"
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Sunday Primetime Special News",
-      "description": "The host presents a round-up of the latest social, political news and updates that are making headlines around the world for a variety of different reasons.",
+      "showName": "Top Stories",
+      "description": "The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.",
       "startDate": "2027-01-03T23:00:00",
       "endDate": "2027-01-03T23:30:00",
       "showTime": "23:00:00",
       "endTime": "23:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c3a243982ff472d8163a71574af0f0cb.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83b484b4db074c3d8cac9ceed31dbfdf.jpg"
     },
     {
       "serverDate": "2027-01-03",
-      "showName": "Wion Wideangle",
-      "description": "The presenter shares insights into international socio-political issues, current events and historical facts through on-the-ground reports and footage.",
+      "showName": "World of Africa",
+      "description": "The host presents a detailed summary of the latest social, political and economic updates from various regions across Africa.",
       "startDate": "2027-01-03T23:30:00",
       "endDate": "2027-01-03T23:59:59",
       "showTime": "23:30:00",
       "endTime": "23:59:59",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fc1edae07dfb22fb2aeee38d422b22c6.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cc7564349eb59101470047595abf0125.jpg"
     },
     {
       "serverDate": "2027-01-04",
