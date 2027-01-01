@@ -8,6 +8,127 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/Dsports_HD.png",
   "programs": [
     {
+      "serverDate": "2026-12-30",
+      "showName": "Big Bash League Cricket",
+      "description": "Professional cricket teams compete against each other in the Big Bash League in order to bag the coveted title and emerge victorious.",
+      "startDate": "2026-12-30T00:00:00",
+      "endDate": "2026-12-30T03:30:00",
+      "showTime": "00:00:00",
+      "endTime": "03:30:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/06ec13c40ce8b76a6dff731f1fac08ab.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "TNA Wrestling",
+      "description": "Behind the scenes of the TNA Wrestling tour.",
+      "startDate": "2026-12-30T03:30:00",
+      "endDate": "2026-12-30T04:30:00",
+      "showTime": "03:30:00",
+      "endTime": "04:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d94ecdf5eac05d0b0ca559551b9b648a.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Test Cricket",
+      "description": "Professional players from two cricket teams compete against each other to emerge victorious in a Test match to win the title.",
+      "startDate": "2026-12-30T04:30:00",
+      "endDate": "2026-12-30T12:30:00",
+      "showTime": "04:30:00",
+      "endTime": "12:30:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ee23bb5a1e43b7c9ec23806e4492e003.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "One-Day International Cricket",
+      "description": "An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.",
+      "startDate": "2026-12-30T12:30:00",
+      "endDate": "2026-12-30T13:00:00",
+      "showTime": "12:30:00",
+      "endTime": "13:00:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1f81b549f97054d6d8a4bb59e2751d09.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "WWE's Greatest Moments",
+      "description": "Showcasing iconic events that have shaped WWE history and thrilled fans for decades, from legendary heroes to shocking betrayals and epic battles.",
+      "startDate": "2026-12-30T13:00:00",
+      "endDate": "2026-12-30T13:30:00",
+      "showTime": "13:00:00",
+      "endTime": "13:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6800244e2e6ffd670af1383cba03865b.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Big Bash League Cricket",
+      "description": "Professional cricket teams compete against each other in the Big Bash League in order to bag the coveted title and emerge victorious.",
+      "startDate": "2026-12-30T13:30:00",
+      "endDate": "2026-12-30T17:30:00",
+      "showTime": "13:30:00",
+      "endTime": "17:30:00",
+      "showCategory": "Sports event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/06ec13c40ce8b76a6dff731f1fac08ab.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Playing With Purpose",
+      "description": "Playing With Purpose",
+      "startDate": "2026-12-30T17:30:00",
+      "endDate": "2026-12-30T18:00:00",
+      "showTime": "17:30:00",
+      "endTime": "18:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9a49e3eb0b5d86a09aaa77f85f3a8b72.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "TNA Impact",
+      "description": "Professional wrestlers compete against some of the renowned names in one of the most recognised wrestling competitions in order to win.",
+      "startDate": "2026-12-30T18:00:00",
+      "endDate": "2026-12-30T20:00:00",
+      "showTime": "18:00:00",
+      "endTime": "20:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/68269e53c4de0665b993e5dfa1d621a8.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "Dutch League : Mid Season Review",
+      "description": "Dutch League : Mid Season Review",
+      "startDate": "2026-12-30T20:00:00",
+      "endDate": "2026-12-30T21:00:00",
+      "showTime": "20:00:00",
+      "endTime": "21:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1e460e5f1a772eb12c467a4356e5b200.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "TNA Xplosion",
+      "description": "Professional wrestlers from all around the world compete against each other in the TNA Xplosion in order to win the coveted title.",
+      "startDate": "2026-12-30T21:00:00",
+      "endDate": "2026-12-30T22:00:00",
+      "showTime": "21:00:00",
+      "endTime": "22:00:00",
+      "showCategory": "Sports non-event",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fea02a52c36d9dff12909db79b26770d.jpg"
+    },
+    {
+      "serverDate": "2026-12-30",
+      "showName": "AEW Collision",
+      "description": "Popular pro-wrestlers from the AEW Roster compete against each other in fights every Saturday to win the championship title.",
+      "startDate": "2026-12-30T22:00:00",
+      "endDate": "2026-12-30T23:59:59",
+      "showTime": "22:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ff02d924ee4ae092009da120672aaa1f.jpg"
+    },
+    {
       "serverDate": "2026-12-31",
       "showName": "Marathon",
       "description": "The host presents marathon coverage, showcasing runners' journeys and race highlights.",
