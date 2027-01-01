@@ -155,22 +155,11 @@
       "showName": "Raja Huli",
       "description": "Raja agrees to help a friend confess his love to a woman but discovers she is his ex-girlfriend. When she falls for Raja instead, complications ensue.",
       "startDate": "2027-01-01T02:02:00",
-      "endDate": "2027-01-01T03:00:00",
-      "showTime": "02:02:00",
-      "endTime": "03:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/600fbbde97d691427018c6fe2ba79cd5.jpg"
-    },
-    {
-      "serverDate": "2027-01-01",
-      "showName": "Movie",
-      "description": "Bringing the best in cinema.",
-      "startDate": "2027-01-01T03:00:00",
       "endDate": "2027-01-01T06:19:00",
-      "showTime": "03:00:00",
+      "showTime": "02:02:00",
       "endTime": "06:19:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/600fbbde97d691427018c6fe2ba79cd5.jpg"
     },
     {
       "serverDate": "2027-01-01",
@@ -853,6 +842,94 @@
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2027-01-07",
+      "showName": "Movie",
+      "description": "Bringing the best in cinema.",
+      "startDate": "2027-01-07T00:00:00",
+      "endDate": "2027-01-07T03:00:00",
+      "showTime": "00:00:00",
+      "endTime": "03:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/14cafecc850fae205a7b815f5c923261.jpg"
+    },
+    {
+      "serverDate": "2027-01-07",
+      "showName": "Movie",
+      "description": "Movie to be announced.",
+      "startDate": "2027-01-07T03:00:00",
+      "endDate": "2027-01-07T06:00:00",
+      "showTime": "03:00:00",
+      "endTime": "06:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f31bbe589d5ef1338381fb7acd157018.jpg"
+    },
+    {
+      "serverDate": "2027-01-07",
+      "showName": "Movie",
+      "description": "Movie to be announced.",
+      "startDate": "2027-01-07T06:00:00",
+      "endDate": "2027-01-07T09:00:00",
+      "showTime": "06:00:00",
+      "endTime": "09:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f31bbe589d5ef1338381fb7acd157018.jpg"
+    },
+    {
+      "serverDate": "2027-01-07",
+      "showName": "Movie",
+      "description": "Movie to be announced.",
+      "startDate": "2027-01-07T09:00:00",
+      "endDate": "2027-01-07T12:00:00",
+      "showTime": "09:00:00",
+      "endTime": "12:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f31bbe589d5ef1338381fb7acd157018.jpg"
+    },
+    {
+      "serverDate": "2027-01-07",
+      "showName": "Movie",
+      "description": "Movie to be announced.",
+      "startDate": "2027-01-07T12:00:00",
+      "endDate": "2027-01-07T15:00:00",
+      "showTime": "12:00:00",
+      "endTime": "15:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f31bbe589d5ef1338381fb7acd157018.jpg"
+    },
+    {
+      "serverDate": "2027-01-07",
+      "showName": "Movie",
+      "description": "Movie to be announced.",
+      "startDate": "2027-01-07T15:00:00",
+      "endDate": "2027-01-07T18:00:00",
+      "showTime": "15:00:00",
+      "endTime": "18:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f31bbe589d5ef1338381fb7acd157018.jpg"
+    },
+    {
+      "serverDate": "2027-01-07",
+      "showName": "Movie",
+      "description": "Movie to be announced.",
+      "startDate": "2027-01-07T18:00:00",
+      "endDate": "2027-01-07T21:00:00",
+      "showTime": "18:00:00",
+      "endTime": "21:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f31bbe589d5ef1338381fb7acd157018.jpg"
+    },
+    {
+      "serverDate": "2027-01-07",
+      "showName": "Movie",
+      "description": "Movie to be announced.",
+      "startDate": "2027-01-07T21:00:00",
+      "endDate": "2027-01-07T23:59:59",
+      "showTime": "21:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f31bbe589d5ef1338381fb7acd157018.jpg"
     }
   ]
 }
