@@ -8,367 +8,103 @@
   "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/Maa_Gold.png",
   "programs": [
     {
-      "serverDate": "2026-12-31",
-      "showName": "Yentavaadu Gaani",
-      "description": "An undercover cop's life turns upside down when his daughter is kidnapped during a vital mission. However, his traumatic past returns for one last showdown!",
-      "startDate": "2026-12-31T00:00:00",
-      "endDate": "2026-12-31T02:00:00",
-      "showTime": "00:00:00",
-      "endTime": "02:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/1b793ec94f60cb2e01255ddc5ece9116.jpg"
-    },
-    {
-      "serverDate": "2026-12-31",
-      "showName": "Promo",
-      "description": "A compilation of promotional events and snippets of various programmes is presented.",
-      "startDate": "2026-12-31T02:00:00",
-      "endDate": "2026-12-31T02:30:00",
-      "showTime": "02:00:00",
-      "endTime": "02:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d7aecab60af7ff6de2a253ed6d1037c2.jpg"
-    },
-    {
-      "serverDate": "2026-12-31",
-      "showName": "Pothe Poni",
-      "description": "In a clash between the police and the Naxals, a young man, Chaitanya, gets shot. His girlfriend, Shanti, sets out to end this senseless violence and get justice for Chaitanya.",
-      "startDate": "2026-12-31T02:30:00",
-      "endDate": "2026-12-31T05:00:00",
-      "showTime": "02:30:00",
-      "endTime": "05:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fae19312660e6a6c006b8fed515aca30.jpg"
-    },
-    {
-      "serverDate": "2026-12-31",
-      "showName": "Dollar Dreams",
-      "description": "Seven young individuals, each aspiring for success, face a difficult choice, whether to migrate to the United States in pursuit of opportunities or build their future in their homeland.",
-      "startDate": "2026-12-31T05:00:00",
-      "endDate": "2026-12-31T07:00:00",
-      "showTime": "05:00:00",
-      "endTime": "07:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c0ec6fb3cdad3cfc66bfc102ad77fc63.jpg"
-    },
-    {
-      "serverDate": "2026-12-31",
-      "showName": "Promo",
-      "description": "A compilation of promotional events and snippets of various programmes is presented.",
-      "startDate": "2026-12-31T07:00:00",
-      "endDate": "2026-12-31T07:30:00",
-      "showTime": "07:00:00",
-      "endTime": "07:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d7aecab60af7ff6de2a253ed6d1037c2.jpg"
-    },
-    {
-      "serverDate": "2026-12-31",
-      "showName": "Promo",
-      "description": "A compilation of promotional events and snippets of various programmes is presented.",
-      "startDate": "2026-12-31T07:30:00",
-      "endDate": "2026-12-31T08:00:00",
-      "showTime": "07:30:00",
-      "endTime": "08:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d7aecab60af7ff6de2a253ed6d1037c2.jpg"
-    },
-    {
-      "serverDate": "2026-12-31",
-      "showName": "Thoota",
-      "description": "Raghu's life takes a dramatic turn when he falls for Lekha, leading him into a world of love, betrayal and danger, as his relationship pulls him deeper into the underworld.",
-      "startDate": "2026-12-31T08:00:00",
-      "endDate": "2026-12-31T11:00:00",
-      "showTime": "08:00:00",
-      "endTime": "11:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ef858b46ba632883b3747b9cbba9c3b7.jpg"
-    },
-    {
-      "serverDate": "2026-12-31",
-      "showName": "Seema Raja",
-      "description": "Seema Raja, the generous and carefree prince of Singampatti, becomes a responsible king and the saviour of his people after his grand-uncle reveals to him the history of his heroic heritage.",
-      "startDate": "2026-12-31T11:00:00",
-      "endDate": "2026-12-31T14:00:00",
-      "showTime": "11:00:00",
-      "endTime": "14:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/37f66d638a03b111f7826e8e651305b8.jpg"
-    },
-    {
-      "serverDate": "2026-12-31",
-      "showName": "Raja Rani",
-      "description": "Two people enter an arranged marriage to please their parents, living as strangers under one roof. However, an unforeseen event prompts them to reassess their relationship and emotions.",
-      "startDate": "2026-12-31T14:00:00",
-      "endDate": "2026-12-31T17:00:00",
-      "showTime": "14:00:00",
-      "endTime": "17:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b75720a2a47ac4b14517dd0f9685ba01.jpg"
-    },
-    {
-      "serverDate": "2026-12-31",
-      "showName": "Vishwaroopam 2",
-      "description": "Wisam Ahmad Kashmiri, a RAW agent, tries to prevent a terrorist organisation from executing a deadly mission against three countries.",
-      "startDate": "2026-12-31T17:00:00",
-      "endDate": "2026-12-31T20:00:00",
-      "showTime": "17:00:00",
-      "endTime": "20:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/83745f20efc0b8307ffaa823bc1872f4.jpg"
-    },
-    {
-      "serverDate": "2026-12-31",
-      "showName": "Nippu",
-      "description": "Surya decides to help his friend, Sriram, who is accused of murdering his girlfriend, Vaishnavi. In order to do so, however, he must deal with Vaishnavi's father and his nemesis, Raja Goud.",
-      "startDate": "2026-12-31T20:00:00",
-      "endDate": "2026-12-31T23:00:00",
-      "showTime": "20:00:00",
-      "endTime": "23:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/aa020752747db075c5369aa20812bae0.jpg"
-    },
-    {
-      "serverDate": "2026-12-31",
-      "showName": "Mirchi",
-      "description": "Manasa falls in love with Jai after he helps her and manages to win the hearts of her family with his good deeds. However, she is unaware that he belongs to a rival family.",
-      "startDate": "2026-12-31T23:00:00",
-      "endDate": "2026-12-31T23:59:59",
-      "showTime": "23:00:00",
-      "endTime": "23:59:59",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6967139c5c97bc3a98086e23c343cf69.jpg"
-    },
-    {
-      "serverDate": "2027-01-01",
-      "showName": "Mirchi",
-      "description": "Manasa falls in love with Jai after he helps her and manages to win the hearts of her family with his good deeds. However, she is unaware that he belongs to a rival family.",
-      "startDate": "2027-01-01T00:00:00",
-      "endDate": "2027-01-01T02:00:00",
-      "showTime": "00:00:00",
-      "endTime": "02:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6967139c5c97bc3a98086e23c343cf69.jpg"
-    },
-    {
-      "serverDate": "2027-01-01",
-      "showName": "Promo",
-      "description": "A compilation of promotional events and snippets of various programmes is presented.",
-      "startDate": "2027-01-01T02:00:00",
-      "endDate": "2027-01-01T02:30:00",
-      "showTime": "02:00:00",
-      "endTime": "02:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d7aecab60af7ff6de2a253ed6d1037c2.jpg"
-    },
-    {
-      "serverDate": "2027-01-01",
-      "showName": "Ballem",
-      "description": "A carefree young man loses his heart to a beautiful woman. However, a powerful local leader also desires her and is willing to go to dangerous extremes to win her affection.",
-      "startDate": "2027-01-01T02:30:00",
-      "endDate": "2027-01-01T05:00:00",
-      "showTime": "02:30:00",
-      "endTime": "05:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/062552b0248d84de10741fb8893f8434.jpg"
-    },
-    {
-      "serverDate": "2027-01-01",
-      "showName": "Kai Raja Kai",
-      "description": "Kai Raja Kai",
-      "startDate": "2027-01-01T05:00:00",
-      "endDate": "2027-01-01T07:00:00",
-      "showTime": "05:00:00",
-      "endTime": "07:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d314bc4cf325c61fc1371f31d4fa3c83.jpg"
-    },
-    {
-      "serverDate": "2027-01-01",
-      "showName": "Promo",
-      "description": "A compilation of promotional events and snippets of various programmes is presented.",
-      "startDate": "2027-01-01T07:00:00",
-      "endDate": "2027-01-01T07:30:00",
-      "showTime": "07:00:00",
-      "endTime": "07:30:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d7aecab60af7ff6de2a253ed6d1037c2.jpg"
-    },
-    {
-      "serverDate": "2027-01-01",
-      "showName": "Promo",
-      "description": "A compilation of promotional events and snippets of various programmes is presented.",
-      "startDate": "2027-01-01T07:30:00",
-      "endDate": "2027-01-01T08:00:00",
-      "showTime": "07:30:00",
-      "endTime": "08:00:00",
-      "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d7aecab60af7ff6de2a253ed6d1037c2.jpg"
-    },
-    {
-      "serverDate": "2027-01-01",
-      "showName": "Gowtham S.S.C.",
-      "description": "Gautam is not a favourite of his father because his brothers lead a responsible life, while he has no plans for his future. But with the help of two well-wishers, he decides to turn his life around.",
-      "startDate": "2027-01-01T08:00:00",
-      "endDate": "2027-01-01T11:00:00",
-      "showTime": "08:00:00",
-      "endTime": "11:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/3888fe712dc76024413b6424e752e070.jpg"
-    },
-    {
-      "serverDate": "2027-01-01",
-      "showName": "Gully Rowdy",
-      "description": "A young man tries to find a balance between his love interest and friends. Meanwhile, his friends convince him to stay rowdy.",
-      "startDate": "2027-01-01T11:00:00",
-      "endDate": "2027-01-01T14:00:00",
-      "showTime": "11:00:00",
-      "endTime": "14:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b065d8be6ed9b1a72d8866938ebdb898.jpg"
-    },
-    {
-      "serverDate": "2027-01-01",
-      "showName": "Saamy 2",
-      "description": "Ramaswamy, who works as a front-end receptionist for Union Minister Viswanathan, decides to pursue civil service. Soon, Viswanathan's daughter falls in love with him after he saves her from gangsters.",
-      "startDate": "2027-01-01T14:00:00",
-      "endDate": "2027-01-01T17:00:00",
-      "showTime": "14:00:00",
-      "endTime": "17:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bdd4d3d29bb87c7582742d54dcbf9d97.jpg"
-    },
-    {
-      "serverDate": "2027-01-01",
-      "showName": "Yevadu",
-      "description": "Satya gets a different face after he is almost killed, but a new face multiplies his problems. His ordeal begins when he leaves the hospital and has to deal with his lover's murderer.",
-      "startDate": "2027-01-01T17:00:00",
-      "endDate": "2027-01-01T20:00:00",
-      "showTime": "17:00:00",
-      "endTime": "20:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/8730bb2f290ea36b235a89a21a3f80f1.jpg"
-    },
-    {
-      "serverDate": "2027-01-01",
-      "showName": "24",
-      "description": "Sethuraman, a scientist, invents a time-travelling gadget that his evil twin Athreya wants to get hold of. Soon, a bitter battle arises between Sethuraman's son and Athreya.",
-      "startDate": "2027-01-01T20:00:00",
-      "endDate": "2027-01-01T23:00:00",
-      "showTime": "20:00:00",
-      "endTime": "23:00:00",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/20a55affae11be67266eddab8c0332ae.jpg"
-    },
-    {
-      "serverDate": "2027-01-01",
-      "showName": "Amayakudu",
-      "description": "Krishna, an innocent man, falls in love with Divya, a happy-go-lucky girl and his sister's friend. However, after tragedy strikes, he is forced to make a choice between his lover and family.",
-      "startDate": "2027-01-01T23:00:00",
-      "endDate": "2027-01-01T23:59:59",
-      "showTime": "23:00:00",
-      "endTime": "23:59:59",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/137e712dd850aeda0606501b6e1d0893.jpg"
-    },
-    {
       "serverDate": "2027-01-02",
-      "showName": "Gautham S.S.C",
-      "description": "Growing up in a family of achievers, a carefree bachelor is thrown out of his house for his wayward ways. Determined to earn their respect, the man sets out on a journey of self-transformation.",
+      "showName": "Avunu Nijame",
+      "description": "Abhiruchi, a village girl, flees after seeing a political assassination. However, she finds shelter with underworld boss Abhiram, unexpectedly kindling a dangerous romance.",
       "startDate": "2027-01-02T00:00:00",
       "endDate": "2027-01-02T02:00:00",
       "showTime": "00:00:00",
       "endTime": "02:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f717f58cd3aea9bcfbc1380476fc5cc5.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/988d6109950ed2ae0b8c3cc04b998638.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Fun Time",
-      "description": "Bringing the best in television.",
+      "showName": "Promo",
+      "description": "A compilation of promotional events and snippets of various programmes is presented.",
       "startDate": "2027-01-02T02:00:00",
       "endDate": "2027-01-02T02:30:00",
       "showTime": "02:00:00",
       "endTime": "02:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9b198448b8810cbab284b6ad9be89cbc.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d7aecab60af7ff6de2a253ed6d1037c2.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Attagari Pettanam",
-      "description": "A rich man falls in love with a poor girl and marries her against his mother's wishes. However, when familial discord strikes them, his wife decides to leave.",
+      "showName": "Remo",
+      "description": "SK, an aspiring actor, falls in love with Kavya, a doctor. However, she is engaged to another man and SK tries to sabotage their relationship by making her fall for him.",
       "startDate": "2027-01-02T02:30:00",
       "endDate": "2027-01-02T05:00:00",
       "showTime": "02:30:00",
       "endTime": "05:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/6c98a7b5535ae90d7c43d6709d4536e8.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/987050b22c8787045145f659114c172f.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Kanya kumari",
-      "description": "Kanyakumari, a girl who aspires to become a software engineer, falls in love with Tirupati, a farmer. She soon finds herself confronted with a dilemma, having to choose between love and ambition.",
+      "showName": "Kanyakumari Express",
+      "description": "A policeman's enemies die one by one while he investigates a case. When everyone starts to suspect him, he tries to solve the mystery behind the murders.",
       "startDate": "2027-01-02T05:00:00",
       "endDate": "2027-01-02T07:00:00",
       "showTime": "05:00:00",
       "endTime": "07:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d4dbdd05d52cdd34ea119242d1cb7bcf.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f60ec39328fa059dd6fd6bfcbe003e77.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Slot - Addiction Killer",
-      "description": "Bringing the best in television.",
+      "showName": "Promo",
+      "description": "A compilation of promotional events and snippets of various programmes is presented.",
       "startDate": "2027-01-02T07:00:00",
       "endDate": "2027-01-02T07:30:00",
       "showTime": "07:00:00",
       "endTime": "07:30:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/537586471473a3803b75964eb07c9d0f.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d7aecab60af7ff6de2a253ed6d1037c2.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Fun Time",
-      "description": "Bringing the best in television.",
+      "showName": "Promo",
+      "description": "A compilation of promotional events and snippets of various programmes is presented.",
       "startDate": "2027-01-02T07:30:00",
       "endDate": "2027-01-02T08:00:00",
       "showTime": "07:30:00",
       "endTime": "08:00:00",
       "showCategory": "Series",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9b198448b8810cbab284b6ad9be89cbc.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d7aecab60af7ff6de2a253ed6d1037c2.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "SREE RAMADASU",
-      "description": "SREE RAMADASU",
+      "showName": "Raja Rani",
+      "description": "Two people enter an arranged marriage to please their parents, living as strangers under one roof. However, an unforeseen event prompts them to reassess their relationship and emotions.",
       "startDate": "2027-01-02T08:00:00",
       "endDate": "2027-01-02T11:00:00",
       "showTime": "08:00:00",
       "endTime": "11:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cc46d16d808c7afeeba9f390e0817696.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/b75720a2a47ac4b14517dd0f9685ba01.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Kalki",
-      "description": "Kalki, an intelligent police officer, is assigned to investigate the mysterious murder of Sekhar, the brother of Narsappa, who rules the Kollapuram village.",
+      "showName": "Thoota",
+      "description": "Raghu's life takes a dramatic turn when he falls for Lekha, leading him into a world of love, betrayal and danger, as his relationship pulls him deeper into the underworld.",
       "startDate": "2027-01-02T11:00:00",
       "endDate": "2027-01-02T14:00:00",
       "showTime": "11:00:00",
       "endTime": "14:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fca85d4959eaa60be8c2fa23b9dfd263.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ef858b46ba632883b3747b9cbba9c3b7.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Aabra Ka Daabra",
-      "description": "A young student sets out on a quest for a magic potion that can bring back his missing father. He faces several hardships while trying to find and rescue his father.",
+      "showName": "College Days",
+      "description": "The lives of a group of young medical students take a sudden turn when one of them kills Ananthu, a classmate, and the entire event gets recorded on camera.",
       "startDate": "2027-01-02T14:00:00",
       "endDate": "2027-01-02T17:00:00",
       "showTime": "14:00:00",
       "endTime": "17:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d860bf3e05c2f9b6a85bd1c0de44650d.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/943bebbcaa8c808922bdbe93831a99e8.jpg"
     },
     {
       "serverDate": "2027-01-02",
@@ -383,25 +119,25 @@
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Nirmala Convent",
-      "description": "Samuel, the son of a poor farmer, falls in love with Shanti, who belongs to an elite class. When Samuel proposes to Shanti, her father asks him to attain popularity and he accepts the challenge.",
+      "showName": "Ayyaare",
+      "description": "While Venkatesh and Anjali decide to get married, Anjali's father suddenly reverses his decision after seeking the advice of a priest, prompting Venkatesh to find out the reason.",
       "startDate": "2027-01-02T20:00:00",
       "endDate": "2027-01-02T23:00:00",
       "showTime": "20:00:00",
       "endTime": "23:00:00",
       "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/cee467539ac1a0ad2640c2b6ab7a91ba.jpg"
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/f554f54275ec941779ac8d56d9b6a325.jpg"
     },
     {
       "serverDate": "2027-01-02",
-      "showName": "Kalki",
-      "description": "Kalki, an intelligent police officer, is assigned to investigate the mysterious murder of Sekhar, the brother of Narsappa, who rules the Kollapuram village.",
+      "showName": "Vivekam",
+      "description": "Take a look at the life of a politician, who ends up being assassinated under mysterious circumstances before an election.",
       "startDate": "2027-01-02T23:00:00",
       "endDate": "2027-01-02T23:59:59",
       "showTime": "23:00:00",
       "endTime": "23:59:59",
-      "showCategory": "Feature Film",
-      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/fca85d4959eaa60be8c2fa23b9dfd263.jpg"
+      "showCategory": "TV Movie",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/4b486da4cb0cd92bb0002a0a36c6dad7.jpg"
     },
     {
       "serverDate": "2027-01-03",
@@ -1062,6 +798,138 @@
       "endTime": "23:59:59",
       "showCategory": "Feature Film",
       "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ca7edfaa59e258bb800666803f819b38.jpg"
+    },
+    {
+      "serverDate": "2027-01-08",
+      "showName": "Rajini",
+      "description": "Rajini Murugan, an out of work man, falls for Karthika, but her father objects to their relationship due to a misconception. Later, the situation improves after Rajini inherits his grandfather's property.",
+      "startDate": "2027-01-08T00:00:00",
+      "endDate": "2027-01-08T02:00:00",
+      "showTime": "00:00:00",
+      "endTime": "02:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ca7edfaa59e258bb800666803f819b38.jpg"
+    },
+    {
+      "serverDate": "2027-01-08",
+      "showName": "Fun Time",
+      "description": "Bringing the best in television.",
+      "startDate": "2027-01-08T02:00:00",
+      "endDate": "2027-01-08T02:30:00",
+      "showTime": "02:00:00",
+      "endTime": "02:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9b198448b8810cbab284b6ad9be89cbc.jpg"
+    },
+    {
+      "serverDate": "2027-01-08",
+      "showName": "Marketlo Prajaswamyam",
+      "description": "Wealthy leaders eyeing a party ticket bribe the top politicians, while workers who toil at the grassroots level to strengthen the political outfit's foundation are ignored, leading to complete chaos.",
+      "startDate": "2027-01-08T02:30:00",
+      "endDate": "2027-01-08T05:00:00",
+      "showTime": "02:30:00",
+      "endTime": "05:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/c498ba7d5b6c397249c9a1c3e08b582c.jpg"
+    },
+    {
+      "serverDate": "2027-01-08",
+      "showName": "Party",
+      "description": "After crossing a local don, two college friends are ordered to pay a hefty ransom. Desperate to escape his wrath, they land jobs at a software firm to scrape together the cash.",
+      "startDate": "2027-01-08T05:00:00",
+      "endDate": "2027-01-08T07:00:00",
+      "showTime": "05:00:00",
+      "endTime": "07:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/bed4b241b1f61166734f2557c77030b4.jpg"
+    },
+    {
+      "serverDate": "2027-01-08",
+      "showName": "Slot - Addiction Killer",
+      "description": "Bringing the best in television.",
+      "startDate": "2027-01-08T07:00:00",
+      "endDate": "2027-01-08T07:30:00",
+      "showTime": "07:00:00",
+      "endTime": "07:30:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/537586471473a3803b75964eb07c9d0f.jpg"
+    },
+    {
+      "serverDate": "2027-01-08",
+      "showName": "Fun Time",
+      "description": "Bringing the best in television.",
+      "startDate": "2027-01-08T07:30:00",
+      "endDate": "2027-01-08T08:00:00",
+      "showTime": "07:30:00",
+      "endTime": "08:00:00",
+      "showCategory": "Series",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/9b198448b8810cbab284b6ad9be89cbc.jpg"
+    },
+    {
+      "serverDate": "2027-01-08",
+      "showName": "Keedaa Cola",
+      "description": "A hapless yet hilarious group hatches a get-rich-quick scheme by planting a cockroach in a soft drink bottle. But will their outrageous plan lead to fortune or total disaster?",
+      "startDate": "2027-01-08T08:00:00",
+      "endDate": "2027-01-08T10:30:00",
+      "showTime": "08:00:00",
+      "endTime": "10:30:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ea42c2fd6b7af009ac5e9c4ec334ceaf.jpg"
+    },
+    {
+      "serverDate": "2027-01-08",
+      "showName": "Vijayadasami",
+      "description": "Disowned by his family, a young man relocates to the city and falls in love with the daughter of a rich businessman. Eventually, he decides to return to his village and challenge his evil brothers.",
+      "startDate": "2027-01-08T10:30:00",
+      "endDate": "2027-01-08T14:00:00",
+      "showTime": "10:30:00",
+      "endTime": "14:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/d6c01380ad9d5c33b592d4a0abf7d877.jpg"
+    },
+    {
+      "serverDate": "2027-01-08",
+      "showName": "Ayogya",
+      "description": "Karnan is a corrupt police inspector who frequently bends the rules to suit his own needs. However, he realigns his morals and tries to do the right thing after a life-changing event.",
+      "startDate": "2027-01-08T14:00:00",
+      "endDate": "2027-01-08T17:00:00",
+      "showTime": "14:00:00",
+      "endTime": "17:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ba6fe439b7156b0cbf7d6ac2927da943.jpg"
+    },
+    {
+      "serverDate": "2027-01-08",
+      "showName": "Inkokkadu",
+      "description": "Love invents a lethal drug and gives it to terrorist outfits, who use it to kill Indian officials in Kuala Lumpur. When RAW officers find a love emblem tattoo on his neck, they start investigating.",
+      "startDate": "2027-01-08T17:00:00",
+      "endDate": "2027-01-08T20:00:00",
+      "showTime": "17:00:00",
+      "endTime": "20:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/eea6b6b8f20ad5c86aa70c959a879a6f.jpg"
+    },
+    {
+      "serverDate": "2027-01-08",
+      "showName": "Bujjigadu -- Made in Chennai",
+      "description": "Kumaran, a devoted Rajinikanth fan, eagerly awaits the return of his childhood friend, Chitti, after having had a fallout with her twelve years ago.",
+      "startDate": "2027-01-08T20:00:00",
+      "endDate": "2027-01-08T23:00:00",
+      "showTime": "20:00:00",
+      "endTime": "23:00:00",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/00e8867db3cdf69697024918dbd6a879.jpg"
+    },
+    {
+      "serverDate": "2027-01-08",
+      "showName": "Keedaa Cola",
+      "description": "A hapless yet hilarious group hatches a get-rich-quick scheme by planting a cockroach in a soft drink bottle. But will their outrageous plan lead to fortune or total disaster?",
+      "startDate": "2027-01-08T23:00:00",
+      "endDate": "2027-01-08T23:59:59",
+      "showTime": "23:00:00",
+      "endTime": "23:59:59",
+      "showCategory": "Feature Film",
+      "thumbnailUrl": "https://jiotvimages.cdn.jio.com/epgdata/ea42c2fd6b7af009ac5e9c4ec334ceaf.jpg"
     }
   ]
 }
